@@ -1,0 +1,12 @@
+[
+  'iphone 14 case cover',
+  'iphone 14 pro max case',
+  'iphone 14 pro cover case',
+  'iphone 14 plus cover case',
+  'iphone 14 128+gb',
+  'iphone 14 128gb',
+  'iphone 14 pro max 256',
+  'iphone 14 charging cable',
+  'iphone 14 pro back cover',
+  'iphone 14 plus case'
+]

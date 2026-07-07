@@ -1,0 +1,3194 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: amazon.spec.js >> amazon search
+- Location: tests/amazon.spec.js:3:6
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: page.waitForURL: Test timeout of 30000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until "load"
+  navigated to "https://www.amazon.in/s?k=iphone+14+case+cover&crid=1VKULAD8GTI3F&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=nb_sb_ss_mvt-t11-ranker_1_20"
+============================================================
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation "Shortcuts menu" [ref=e3]:
+    - heading "Skip to" [level=2] [ref=e4]
+    - list "Skip to" [ref=e5]:
+      - listitem [ref=e6]:
+        - link "main content" [ref=e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+      - listitem [ref=e8]:
+        - link "Results" [ref=e9] [cursor=pointer]:
+          - /url: .s-asin a:has(h2)
+    - separator [ref=e10]
+    - heading "Keyboard shortcuts" [level=2] [ref=e11]
+    - list "Keyboard shortcuts" [ref=e12]:
+      - listitem [ref=e13]:
+        - link "Search, alt, forward slash" [ref=e14] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e15]:
+            - generic [ref=e16]: Search
+            - generic [ref=e17]:
+              - generic [ref=e18]: alt
+              - generic [ref=e19]: +
+              - generic [ref=e20]: /
+      - listitem [ref=e21]:
+        - link "Cart, shift, alt, c" [ref=e22] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e23]:
+            - generic [ref=e24]: Cart
+            - generic [ref=e25]:
+              - generic [ref=e26]: shift
+              - generic [ref=e27]: +
+              - generic [ref=e28]: alt
+              - generic [ref=e29]: +
+              - generic [ref=e30]: C
+      - listitem [ref=e31]:
+        - link "Home, shift, alt, h" [ref=e32] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e33]:
+            - generic [ref=e34]: Home
+            - generic [ref=e35]:
+              - generic [ref=e36]: shift
+              - generic [ref=e37]: +
+              - generic [ref=e38]: alt
+              - generic [ref=e39]: +
+              - generic [ref=e40]: H
+      - listitem [ref=e41]:
+        - link "Your orders, shift, alt, o" [ref=e42] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e43]:
+            - generic [ref=e44]: Orders
+            - generic [ref=e45]:
+              - generic [ref=e46]: shift
+              - generic [ref=e47]: +
+              - generic [ref=e48]: alt
+              - generic [ref=e49]: +
+              - generic [ref=e50]: O
+      - listitem [ref=e51]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: Show/Hide shortcuts
+            - generic [ref=e55]:
+              - generic [ref=e56]: shift
+              - generic [ref=e57]: +
+              - generic [ref=e58]: alt
+              - generic [ref=e59]: +
+              - generic [ref=e60]: Z
+    - generic [ref=e66]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=e67]:
+    - navigation "Primary" [ref=e68]:
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - link "Amazon.in" [ref=e72] [cursor=pointer]:
+            - /url: /ref=nav_logo
+            - generic: .in
+          - button "Delivering to Belgaum 590001 Update location" [ref=e75] [cursor=pointer]:
+            - generic [ref=e77]:
+              - generic [ref=e78]: Delivering to Belgaum 590001
+              - generic [ref=e79]: Update location
+        - search [ref=e82]:
+          - generic [ref=e85]:
+            - generic [ref=e87]: All
+            - combobox "Select the department you want to search in" [ref=e89] [cursor=pointer]:
+              - option "All Categories" [selected]
+              - option "Alexa Skills"
+              - option "Amazon Devices"
+              - option "Amazon Fashion"
+              - option "Amazon Fresh"
+              - option "Amazon Pharmacy"
+              - option "Appliances"
+              - option "Apps & Games"
+              - option "Audible Audiobooks"
+              - option "Baby"
+              - option "Beauty"
+              - option "Books"
+              - option "Car & Motorbike"
+              - option "Clothing & Accessories"
+              - option "Collectibles"
+              - option "Computers & Accessories"
+              - option "Deals"
+              - option "Electronics"
+              - option "Furniture"
+              - option "Garden & Outdoors"
+              - option "Gift Cards"
+              - option "Grocery & Gourmet Foods"
+              - option "Health & Personal Care"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Jewellery"
+              - option "Kindle Store"
+              - option "Luggage & Bags"
+              - option "Luxury Beauty"
+              - option "Movies & TV Shows"
+              - option "MP3 Music"
+              - option "Music"
+              - option "Musical Instruments"
+              - option "Office Products"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Shoes & Handbags"
+              - option "Software"
+              - option "Sports, Fitness & Outdoors"
+              - option "Subscribe & Save"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Under ₹500"
+              - option "Video Games"
+              - option "Watches"
+          - searchbox "Search Amazon.in" [ref=e92]: iphone 14 case cover
+          - generic "Go" [ref=e95] [cursor=pointer]:
+            - button "Go" [ref=e96]
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=e100] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+              - generic [ref=e103]:
+                - img "India" [ref=e104]
+                - generic [ref=e105]: EN
+            - button "Expand to Change Language or Country" [ref=e106] [cursor=pointer]
+          - generic [ref=e107]:
+            - link "Hello, sign in Account & Lists" [ref=e108] [cursor=pointer]:
+              - /url: https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%3Fk%3Diphone%2B14%2Bcase%2Bcover%26crid%3D1VKULAD8GTI3F%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26ref%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=e110]: Hello, sign in
+              - generic [ref=e111]: Account & Lists
+            - button "Expand Account and Lists" [ref=e112] [cursor=pointer]
+          - link "Returns & Orders" [ref=e113] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=e114]: Returns
+            - generic [ref=e115]: "& Orders"
+          - link "0 items in cart" [ref=e116] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=e118]: "0"
+            - generic [ref=e121]: Cart
+      - generic [ref=e122]:
+        - button "Open All Categories Menu" [ref=e124] [cursor=pointer]:
+          - generic [ref=e126]: All
+        - list [ref=e130]:
+          - listitem [ref=e131]:
+            - link "Fresh" [ref=e133] [cursor=pointer]:
+              - /url: /fresh?ref_=nav_cs_fresh
+          - listitem [ref=e134]:
+            - link "MX Player" [ref=e136] [cursor=pointer]:
+              - /url: /minitv?ref_=nav_avod_desktop_topnav
+          - listitem [ref=e137]:
+            - link "Sell" [ref=e139] [cursor=pointer]:
+              - /url: /b/32702023031?node=32702023031&ld=AZINSOANavDesktop_T3&ref_=nav_cs_sell_T3
+          - listitem [ref=e140]:
+            - link "Bestsellers" [ref=e142] [cursor=pointer]:
+              - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+          - listitem [ref=e143]:
+            - link "Today's Deals" [ref=e145] [cursor=pointer]:
+              - /url: /deals?ref_=nav_cs_gb
+          - listitem [ref=e146]:
+            - generic [ref=e147]:
+              - link "Prime" [ref=e148] [cursor=pointer]:
+                - /url: /prime?ref_=nav_cs_primelink_nonmember
+              - button "Prime Details" [ref=e149] [cursor=pointer]
+          - listitem [ref=e150]:
+            - link "Mobiles" [ref=e152] [cursor=pointer]:
+              - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+          - listitem [ref=e153]:
+            - link "New Releases" [ref=e155] [cursor=pointer]:
+              - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+          - listitem [ref=e156]:
+            - link "Customer Service" [ref=e158] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+          - listitem [ref=e159]:
+            - link "Amazon Pay" [ref=e161] [cursor=pointer]:
+              - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+          - listitem [ref=e162]:
+            - link "Electronics" [ref=e164] [cursor=pointer]:
+              - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+          - listitem [ref=e165]:
+            - link "Home & Kitchen" [ref=e167] [cursor=pointer]:
+              - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+          - listitem [ref=e168]:
+            - link "Fashion" [ref=e170] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+          - listitem [ref=e171]:
+            - link "Computers" [ref=e173] [cursor=pointer]:
+              - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+          - listitem [ref=e174]:
+            - link "Toys & Games" [ref=e176] [cursor=pointer]:
+              - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+          - listitem [ref=e177]:
+            - link "Car & Motorbike" [ref=e179] [cursor=pointer]:
+              - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+          - listitem [ref=e180]:
+            - link "Beauty & Personal Care" [ref=e182] [cursor=pointer]:
+              - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+          - listitem [ref=e183]:
+            - link "Gift Cards" [ref=e185] [cursor=pointer]:
+              - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+          - listitem [ref=e186]:
+            - link "Home Improvement" [ref=e188] [cursor=pointer]:
+              - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+          - listitem [ref=e189]:
+            - link "Grocery & Gourmet Foods" [ref=e191] [cursor=pointer]:
+              - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+          - listitem [ref=e192]:
+            - link "Health, Household & Personal Care" [ref=e194] [cursor=pointer]:
+              - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+          - listitem [ref=e195]:
+            - link "Video Games" [ref=e197] [cursor=pointer]:
+              - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+          - listitem [ref=e198]:
+            - link "Custom Products" [ref=e200] [cursor=pointer]:
+              - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+          - listitem [ref=e201]:
+            - link "Sports, Fitness & Outdoors" [ref=e203] [cursor=pointer]:
+              - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+          - listitem [ref=e204]:
+            - link "Baby" [ref=e206] [cursor=pointer]:
+              - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+          - listitem [ref=e207]:
+            - link "Pet Supplies" [ref=e209] [cursor=pointer]:
+              - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+          - listitem [ref=e210]:
+            - link "Audible" [ref=e212] [cursor=pointer]:
+              - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+          - listitem [ref=e213]:
+            - link "AmazonBasics" [ref=e215] [cursor=pointer]:
+              - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+          - listitem [ref=e216]:
+            - link "Subscribe & Save" [ref=e218] [cursor=pointer]:
+              - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+          - listitem [ref=e219]:
+            - link "Books" [ref=e221] [cursor=pointer]:
+              - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+          - listitem [ref=e222]:
+            - link "Kindle eBooks" [ref=e224] [cursor=pointer]:
+              - /url: /Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books
+          - listitem [ref=e225]:
+            - link "Flights" [ref=e227] [cursor=pointer]:
+              - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+        - link "PD26_Event" [ref=e231] [cursor=pointer]:
+          - /url: /events/primeday/?_encoding=UTF8&ref_=nav_swm_event&pf_rd_p=63a908bd-6cbd-4def-a079-3c7e9b6f3f3c&pf_rd_s=nav-sitewide-msg&pf_rd_t=4201&pf_rd_i=navbar-4201&pf_rd_m=A21TJRUUN4KGV&pf_rd_r=BEJE559ASWYGH5BBH88N
+          - img "PD26_Event" [ref=e232]
+      - dialog [ref=e233]
+  - generic [ref=e235]:
+    - 'heading "1-16 of over 50,000 results for \"iphone 14 case cover\" Sort by: Featured" [level=1] [ref=e238]':
+      - generic [ref=e239]:
+        - heading "1-16 of over 50,000 results for \"iphone 14 case cover\"" [level=2] [ref=e244]
+        - generic [ref=e249]:
+          - generic [ref=e250]: "Sort by:"
+          - combobox "Sort by:" [ref=e251]:
+            - option "Featured" [selected]
+            - 'option "Price: Low to High"'
+            - 'option "Price: High to Low"'
+            - option "Avg. Customer Review"
+            - option "Newest Arrivals"
+            - option "Best Sellers"
+          - generic [ref=e254] [cursor=pointer]: Sort by:Featured
+    - generic [ref=e256]:
+      - generic [ref=e258]:
+        - generic [ref=e260]:
+          - generic "Sponsored ad from Ringke" [ref=e263]:
+            - generic [ref=e264]:
+              - generic [ref=e269]:
+                - link [ref=e270] [cursor=pointer]:
+                  - /url: https://aax-eu-zaz.amazon.in/x/c/JMMDcw3MBOuVndZ81bYjwi4AAAGfHIBOQQoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBNchRs/clv1c_ek-wBYf3Usba3nwmGD1egM-zf4kGn1urgp_4KGOwi2avrFmZ-pQcmYJ-MkVXDcC9PgJ9i1XnFQ7yesItOyKH2FCYSAFqRCAgLTVyLWRoxcgHAyCNOqYLk_SWoXtxlmoBtzI2Dj55rF_ZOnuvNhcvW11TotdM1lTpuuT8ZydKzg8VQQclLuVEP24F87yYCHVdlz3PStpbf0ZI3uexvTzgkjEpsXUfJG0drHIE-SU9pdIC40bjiK6HzM54DIxRy_2Ng5JufI4I8ymcyPPjY_CMBMOtjbmTozdzu_xzLz9ADwuYdorzhnadsWzLcO5mCrx2e9BQEiGrFd48mwljugBZ-HIwERQ5bRvBQo5PdZlq2lJW2GKV-D7-vMuOx8NVABXd3cE0dZIfvq-WmDV-PnSXPAUk62cFZRC3seoRL_BebNQBEb2gjfb3fv2Tb_RR_-4RvN1R4fQxZMTtgPIg-WJlyKL3dIUGbtqNOscpZT-ZSLJ7WKIm5NBDyBDLO6-48bsiR02HJsmB_g8ixPuRnZVnqYSOJDDhBREFcNAMBCmQj_P0LukeLhvt5LKdqn5Npk5QyNBnirsyOyypIE1RIFpiBFLb88_tcSNuHLhoNQ7Q14Ztp1N9Pxy470GVl6HatZ2h2uYZLNxwO3iKcvNG9461tS389qf24nWg2hLQ54ysbZBzXhuhzC-V3uF_g2VCMOAFSPoentGS1jLNgYpHVIoRcuOYFmuEmcJd6nVPbje7Y9iJxtjTZT3dtJs7HgEi5PPVVCEnNfA4RP19M8EaIZDFXgcSmGggiHVYMyd4rTR4EzyardjR-gWh1Al6rYo6c-eyci7XNcevuR12uU1AH2V43jCLAobcxl2uRuG0roOF2N2XJAIb_St_2bAZb3x_wn410RNga-Bp8X_V8og7UK55tVcmtzngBtTJ0RmdVz5dQSkY7VqbBNDaO7EFvX2PeuFVd8x_UGmyTya_3uNgmh3FERNgiBhTE3MsAT0Rt36_00nR3kHB0mzXrkW6PmyZhO5MFC10xKmCDRV2kau9VA7FhwvnlZVFDAGjB0n-CbYCwrQvDar7k7YvV0m1nxuHbEOmaVpAwzPSucHZWX5ONcJ2Hdv80XuF2rE2HbFkGZ3rdjHlcSm2Q18cyEGjbAD53HQxAHNG1BX6Jv8bDQmE8HUjAhPMKtgcYBGN9tx4vyFzuPA_uSpntU2YY5BSj0JkgI4JAvTDNxeGu6y-2MW3acrMtMRf91F2HzNMCUMuIOBRa9fdJ93uA89JoKt5VUqyvr4PyMo8pLJiuhYvnoe6a1vU-nadlwyVzRDiUO9V-MgQm4tPN0iViXEKcW-FeGD-iWy4H8KbeUHVNqiF80qFyQ52C2RjPRg1EbrqrFL--O53zBE7d4HllaHh3s7FqczMgLsIfN7I3B7Sh_M3LhxWMTnj1W7GOygvXOfAeI4_0gPy-V-yTUh2CPDjm0AzNMZA2DlbV-IbQHk18GggP3mV6FHj2nqw6C2sF5udf1V8YPGtHySFBMyaiccQ013BXxH6o4yaa8qD-zLmmZxOjL2tZ124W2n5PKZTp8BiJFNl-zCch6mGpABtgGj1-hCcXrSz1bVu62wg/https://www.amazon.in/dp/B0B9Z9BNLR/?_encoding=UTF8&_encoding=UTF8&aref=0HxWPDY5WL&pd_rd_i=B0B9Z9BNLR&ref_=sxts_sparkle_sbv&ref_=sbx_be_s_sparkle_ssd_bkg&qid=1782889598&pd_rd_w=9a4Zp&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ikb16&pd_rd_r=32aefb27-d897-4341-b75a-b29e1b52cece
+                - generic [ref=e271]:
+                  - link [ref=e272] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/JMMDcw3MBOuVndZ81bYjwi4AAAGfHIBOQQoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBNchRs/clv1c_ek-wBYf3Usba3nwmGD1egM-zf4kGn1urgp_4KGOwi2avrFmZ-pQcmYJ-MkVXDcC9PgJ9i1XnFQ7yesItOyKH2FCYSAFqRCAgLTVyLWRoxcgHAyCNOqYLk_SWoXtxlmoBtzI2Dj55rF_ZOnuvNhcvW11TotdM1lTpuuT8ZydKzg8VQQclLuVEP24F87yYCHVdlz3PStpbf0ZI3uexvTzgkjEpsXUfJG0drHIE-SU9pdIC40bjiK6HzM54DIxRy_2Ng5JufI4I8ymcyPPjY_CMBMOtjbmTozdzu_xzLz9ADwuYdorzhnadsWzLcO5mCrx2e9BQEiGrFd48mwljugBZ-HIwERQ5bRvBQo5PdZlq2lJW2GKV-D7-vMuOx8NVABXd3cE0dZIfvq-WmDV-PnSXPAUk62cFZRC3seoRL_BebNQBEb2gjfb3fv2Tb_RR_-4RvN1R4fQxZMTtgPIg-WJlyKL3dIUGbtqNOscpZT-ZSLJ7WKIm5NBDyBDLO6-48bsiR02HJsmB_g8ixPuRnZVnqYSOJDDhBREFcNAMBCmQj_P0LukeLhvt5LKdqn5Npk5QyNBnirsyOyypIE1RIFpiBFLb88_tcSNuHLhoNQ7Q14Ztp1N9Pxy470GVl6HatZ2h2uYZLNxwO3iKcvNG9461tS389qf24nWg2hLQ54ysbZBzXhuhzC-V3uF_g2VCMOAFSPoentGS1jLNgYpHVIoRcuOYFmuEmcJd6nVPbje7Y9iJxtjTZT3dtJs7HgEi5PPVVCEnNfA4RP19M8EaIZDFXgcSmGggiHVYMyd4rTR4EzyardjR-gWh1Al6rYo6c-eyci7XNcevuR12uU1AH2V43jCLAobcxl2uRuG0roOF2N2XJAIb_St_2bAZb3x_wn410RNga-Bp8X_V8og7UK55tVcmtzngBtTJ0RmdVz5dQSkY7VqbBNDaO7EFvX2PeuFVd8x_UGmyTya_3uNgmh3FERNgiBhTE3MsAT0Rt36_00nR3kHB0mzXrkW6PmyZhO5MFC10xKmCDRV2kau9VA7FhwvnlZVFDAGjB0n-CbYCwrQvDar7k7YvV0m1nxuHbEOmaVpAwzPSucHZWX5ONcJ2Hdv80XuF2rE2HbFkGZ3rdjHlcSm2Q18cyEGjbAD53HQxAHNG1BX6Jv8bDQmE8HUjAhPMKtgcYBGN9tx4vyFzuPA_uSpntU2YY5BSj0JkgI4JAvTDNxeGu6y-2MW3acrMtMRf91F2HzNMCUMuIOBRa9fdJ93uA89JoKt5VUqyvr4PyMo8pLJiuhYvnoe6a1vU-nadlwyVzRDiUO9V-MgQm4tPN0iViXEKcW-FeGD-iWy4H8KbeUHVNqiF80qFyQ52C2RjPRg1EbrqrFL--O53zBE7d4HllaHh3s7FqczMgLsIfN7I3B7Sh_M3LhxWMTnj1W7GOygvXOfAeI4_0gPy-V-yTUh2CPDjm0AzNMZA2DlbV-IbQHk18GggP3mV6FHj2nqw6C2sF5udf1V8YPGtHySFBMyaiccQ013BXxH6o4yaa8qD-zLmmZxOjL2tZ124W2n5PKZTp8BiJFNl-zCch6mGpABtgGj1-hCcXrSz1bVu62wg/https://www.amazon.in/dp/B0B9Z9BNLR/?_encoding=UTF8&_encoding=UTF8&aref=0HxWPDY5WL&pd_rd_i=B0B9Z9BNLR&ref_=sxts_sparkle_sbv&ref_=sbx_be_s_sparkle_ssd_bkg&qid=1782889598&pd_rd_w=9a4Zp&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ikb16&pd_rd_r=32aefb27-d897-4341-b75a-b29e1b52cece
+                  - generic [ref=e273]:
+                    - link [ref=e274] [cursor=pointer]:
+                      - /url: https://aax-eu-zaz.amazon.in/x/c/JMMDcw3MBOuVndZ81bYjwi4AAAGfHIBOQQoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBNchRs/clv1c_ek-wBYf3Usba3nwmGD1egM-zf4kGn1urgp_4KGOwi2avrFmZ-pQcmYJ-MkVXDcC9PgJ9i1XnFQ7yesItOyKH2FCYSAFqRCAgLTVyLWRoxcgHAyCNOqYLk_SWoXtxlmoBtzI2Dj55rF_ZOnuvNhcvW11TotdM1lTpuuT8ZydKzg8VQQclLuVEP24F87yYCHVdlz3PStpbf0ZI3uexvTzgkjEpsXUfJG0drHIE-SU9pdIC40bjiK6HzM54DIxRy_2Ng5JufI4I8ymcyPPjY_CMBMOtjbmTozdzu_xzLz9ADwuYdorzhnadsWzLcO5mCrx2e9BQEiGrFd48mwljugBZ-HIwERQ5bRvBQo5PdZlq2lJW2GKV-D7-vMuOx8NVABXd3cE0dZIfvq-WmDV-PnSXPAUk62cFZRC3seoRL_BebNQBEb2gjfb3fv2Tb_RR_-4RvN1R4fQxZMTtgPIg-WJlyKL3dIUGbtqNOscpZT-ZSLJ7WKIm5NBDyBDLO6-48bsiR02HJsmB_g8ixPuRnZVnqYSOJDDhBREFcNAMBCmQj_P0LukeLhvt5LKdqn5Npk5QyNBnirsyOyypIE1RIFpiBFLb88_tcSNuHLhoNQ7Q14Ztp1N9Pxy470GVl6HatZ2h2uYZLNxwO3iKcvNG9461tS389qf24nWg2hLQ54ysbZBzXhuhzC-V3uF_g2VCMOAFSPoentGS1jLNgYpHVIoRcuOYFmuEmcJd6nVPbje7Y9iJxtjTZT3dtJs7HgEi5PPVVCEnNfA4RP19M8EaIZDFXgcSmGggiHVYMyd4rTR4EzyardjR-gWh1Al6rYo6c-eyci7XNcevuR12uU1AH2V43jCLAobcxl2uRuG0roOF2N2XJAIb_St_2bAZb3x_wn410RNga-Bp8X_V8og7UK55tVcmtzngBtTJ0RmdVz5dQSkY7VqbBNDaO7EFvX2PeuFVd8x_UGmyTya_3uNgmh3FERNgiBhTE3MsAT0Rt36_00nR3kHB0mzXrkW6PmyZhO5MFC10xKmCDRV2kau9VA7FhwvnlZVFDAGjB0n-CbYCwrQvDar7k7YvV0m1nxuHbEOmaVpAwzPSucHZWX5ONcJ2Hdv80XuF2rE2HbFkGZ3rdjHlcSm2Q18cyEGjbAD53HQxAHNG1BX6Jv8bDQmE8HUjAhPMKtgcYBGN9tx4vyFzuPA_uSpntU2YY5BSj0JkgI4JAvTDNxeGu6y-2MW3acrMtMRf91F2HzNMCUMuIOBRa9fdJ93uA89JoKt5VUqyvr4PyMo8pLJiuhYvnoe6a1vU-nadlwyVzRDiUO9V-MgQm4tPN0iViXEKcW-FeGD-iWy4H8KbeUHVNqiF80qFyQ52C2RjPRg1EbrqrFL--O53zBE7d4HllaHh3s7FqczMgLsIfN7I3B7Sh_M3LhxWMTnj1W7GOygvXOfAeI4_0gPy-V-yTUh2CPDjm0AzNMZA2DlbV-IbQHk18GggP3mV6FHj2nqw6C2sF5udf1V8YPGtHySFBMyaiccQ013BXxH6o4yaa8qD-zLmmZxOjL2tZ124W2n5PKZTp8BiJFNl-zCch6mGpABtgGj1-hCcXrSz1bVu62wg/https://www.amazon.in/dp/B0B9Z9BNLR/?_encoding=UTF8&_encoding=UTF8&aref=0HxWPDY5WL&pd_rd_i=B0B9Z9BNLR&ref_=sxts_sparkle_sbv&ref_=sbx_be_s_sparkle_ssd_bkg&qid=1782889598&pd_rd_w=9a4Zp&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ikb16&pd_rd_r=32aefb27-d897-4341-b75a-b29e1b52cece
+                    - generic [ref=e275]:
+                      - link [ref=e276] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JMMDcw3MBOuVndZ81bYjwi4AAAGfHIBOQQoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBNchRs/clv1c_ek-wBYf3Usba3nwmGD1egM-zf4kGn1urgp_4KGOwi2avrFmZ-pQcmYJ-MkVXDcC9PgJ9i1XnFQ7yesItOyKH2FCYSAFqRCAgLTVyLWRoxcgHAyCNOqYLk_SWoXtxlmoBtzI2Dj55rF_ZOnuvNhcvW11TotdM1lTpuuT8ZydKzg8VQQclLuVEP24F87yYCHVdlz3PStpbf0ZI3uexvTzgkjEpsXUfJG0drHIE-SU9pdIC40bjiK6HzM54DIxRy_2Ng5JufI4I8ymcyPPjY_CMBMOtjbmTozdzu_xzLz9ADwuYdorzhnadsWzLcO5mCrx2e9BQEiGrFd48mwljugBZ-HIwERQ5bRvBQo5PdZlq2lJW2GKV-D7-vMuOx8NVABXd3cE0dZIfvq-WmDV-PnSXPAUk62cFZRC3seoRL_BebNQBEb2gjfb3fv2Tb_RR_-4RvN1R4fQxZMTtgPIg-WJlyKL3dIUGbtqNOscpZT-ZSLJ7WKIm5NBDyBDLO6-48bsiR02HJsmB_g8ixPuRnZVnqYSOJDDhBREFcNAMBCmQj_P0LukeLhvt5LKdqn5Npk5QyNBnirsyOyypIE1RIFpiBFLb88_tcSNuHLhoNQ7Q14Ztp1N9Pxy470GVl6HatZ2h2uYZLNxwO3iKcvNG9461tS389qf24nWg2hLQ54ysbZBzXhuhzC-V3uF_g2VCMOAFSPoentGS1jLNgYpHVIoRcuOYFmuEmcJd6nVPbje7Y9iJxtjTZT3dtJs7HgEi5PPVVCEnNfA4RP19M8EaIZDFXgcSmGggiHVYMyd4rTR4EzyardjR-gWh1Al6rYo6c-eyci7XNcevuR12uU1AH2V43jCLAobcxl2uRuG0roOF2N2XJAIb_St_2bAZb3x_wn410RNga-Bp8X_V8og7UK55tVcmtzngBtTJ0RmdVz5dQSkY7VqbBNDaO7EFvX2PeuFVd8x_UGmyTya_3uNgmh3FERNgiBhTE3MsAT0Rt36_00nR3kHB0mzXrkW6PmyZhO5MFC10xKmCDRV2kau9VA7FhwvnlZVFDAGjB0n-CbYCwrQvDar7k7YvV0m1nxuHbEOmaVpAwzPSucHZWX5ONcJ2Hdv80XuF2rE2HbFkGZ3rdjHlcSm2Q18cyEGjbAD53HQxAHNG1BX6Jv8bDQmE8HUjAhPMKtgcYBGN9tx4vyFzuPA_uSpntU2YY5BSj0JkgI4JAvTDNxeGu6y-2MW3acrMtMRf91F2HzNMCUMuIOBRa9fdJ93uA89JoKt5VUqyvr4PyMo8pLJiuhYvnoe6a1vU-nadlwyVzRDiUO9V-MgQm4tPN0iViXEKcW-FeGD-iWy4H8KbeUHVNqiF80qFyQ52C2RjPRg1EbrqrFL--O53zBE7d4HllaHh3s7FqczMgLsIfN7I3B7Sh_M3LhxWMTnj1W7GOygvXOfAeI4_0gPy-V-yTUh2CPDjm0AzNMZA2DlbV-IbQHk18GggP3mV6FHj2nqw6C2sF5udf1V8YPGtHySFBMyaiccQ013BXxH6o4yaa8qD-zLmmZxOjL2tZ124W2n5PKZTp8BiJFNl-zCch6mGpABtgGj1-hCcXrSz1bVu62wg/https://www.amazon.in/dp/B0B9Z9BNLR/?_encoding=UTF8&_encoding=UTF8&aref=0HxWPDY5WL&pd_rd_i=B0B9Z9BNLR&ref_=sxts_sparkle_sbv&ref_=sbx_be_s_sparkle_ssd_bkg&qid=1782889598&pd_rd_w=9a4Zp&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ikb16&pd_rd_r=32aefb27-d897-4341-b75a-b29e1b52cece
+                      - generic [ref=e277]:
+                        - link [ref=e278] [cursor=pointer]:
+                          - /url: https://aax-eu-zaz.amazon.in/x/c/JMMDcw3MBOuVndZ81bYjwi4AAAGfHIBOQQoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBNchRs/clv1c_ek-wBYf3Usba3nwmGD1egM-zf4kGn1urgp_4KGOwi2avrFmZ-pQcmYJ-MkVXDcC9PgJ9i1XnFQ7yesItOyKH2FCYSAFqRCAgLTVyLWRoxcgHAyCNOqYLk_SWoXtxlmoBtzI2Dj55rF_ZOnuvNhcvW11TotdM1lTpuuT8ZydKzg8VQQclLuVEP24F87yYCHVdlz3PStpbf0ZI3uexvTzgkjEpsXUfJG0drHIE-SU9pdIC40bjiK6HzM54DIxRy_2Ng5JufI4I8ymcyPPjY_CMBMOtjbmTozdzu_xzLz9ADwuYdorzhnadsWzLcO5mCrx2e9BQEiGrFd48mwljugBZ-HIwERQ5bRvBQo5PdZlq2lJW2GKV-D7-vMuOx8NVABXd3cE0dZIfvq-WmDV-PnSXPAUk62cFZRC3seoRL_BebNQBEb2gjfb3fv2Tb_RR_-4RvN1R4fQxZMTtgPIg-WJlyKL3dIUGbtqNOscpZT-ZSLJ7WKIm5NBDyBDLO6-48bsiR02HJsmB_g8ixPuRnZVnqYSOJDDhBREFcNAMBCmQj_P0LukeLhvt5LKdqn5Npk5QyNBnirsyOyypIE1RIFpiBFLb88_tcSNuHLhoNQ7Q14Ztp1N9Pxy470GVl6HatZ2h2uYZLNxwO3iKcvNG9461tS389qf24nWg2hLQ54ysbZBzXhuhzC-V3uF_g2VCMOAFSPoentGS1jLNgYpHVIoRcuOYFmuEmcJd6nVPbje7Y9iJxtjTZT3dtJs7HgEi5PPVVCEnNfA4RP19M8EaIZDFXgcSmGggiHVYMyd4rTR4EzyardjR-gWh1Al6rYo6c-eyci7XNcevuR12uU1AH2V43jCLAobcxl2uRuG0roOF2N2XJAIb_St_2bAZb3x_wn410RNga-Bp8X_V8og7UK55tVcmtzngBtTJ0RmdVz5dQSkY7VqbBNDaO7EFvX2PeuFVd8x_UGmyTya_3uNgmh3FERNgiBhTE3MsAT0Rt36_00nR3kHB0mzXrkW6PmyZhO5MFC10xKmCDRV2kau9VA7FhwvnlZVFDAGjB0n-CbYCwrQvDar7k7YvV0m1nxuHbEOmaVpAwzPSucHZWX5ONcJ2Hdv80XuF2rE2HbFkGZ3rdjHlcSm2Q18cyEGjbAD53HQxAHNG1BX6Jv8bDQmE8HUjAhPMKtgcYBGN9tx4vyFzuPA_uSpntU2YY5BSj0JkgI4JAvTDNxeGu6y-2MW3acrMtMRf91F2HzNMCUMuIOBRa9fdJ93uA89JoKt5VUqyvr4PyMo8pLJiuhYvnoe6a1vU-nadlwyVzRDiUO9V-MgQm4tPN0iViXEKcW-FeGD-iWy4H8KbeUHVNqiF80qFyQ52C2RjPRg1EbrqrFL--O53zBE7d4HllaHh3s7FqczMgLsIfN7I3B7Sh_M3LhxWMTnj1W7GOygvXOfAeI4_0gPy-V-yTUh2CPDjm0AzNMZA2DlbV-IbQHk18GggP3mV6FHj2nqw6C2sF5udf1V8YPGtHySFBMyaiccQ013BXxH6o4yaa8qD-zLmmZxOjL2tZ124W2n5PKZTp8BiJFNl-zCch6mGpABtgGj1-hCcXrSz1bVu62wg/https://www.amazon.in/dp/B0B9Z9BNLR/?_encoding=UTF8&_encoding=UTF8&aref=0HxWPDY5WL&pd_rd_i=B0B9Z9BNLR&ref_=sxts_sparkle_sbv&ref_=sbx_be_s_sparkle_ssd_bkg&qid=1782889598&pd_rd_w=9a4Zp&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ikb16&pd_rd_r=32aefb27-d897-4341-b75a-b29e1b52cece
+                        - generic [ref=e279]:
+                          - link [ref=e280] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JMMDcw3MBOuVndZ81bYjwi4AAAGfHIBOQQoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBNchRs/clv1c_ek-wBYf3Usba3nwmGD1egM-zf4kGn1urgp_4KGOwi2avrFmZ-pQcmYJ-MkVXDcC9PgJ9i1XnFQ7yesItOyKH2FCYSAFqRCAgLTVyLWRoxcgHAyCNOqYLk_SWoXtxlmoBtzI2Dj55rF_ZOnuvNhcvW11TotdM1lTpuuT8ZydKzg8VQQclLuVEP24F87yYCHVdlz3PStpbf0ZI3uexvTzgkjEpsXUfJG0drHIE-SU9pdIC40bjiK6HzM54DIxRy_2Ng5JufI4I8ymcyPPjY_CMBMOtjbmTozdzu_xzLz9ADwuYdorzhnadsWzLcO5mCrx2e9BQEiGrFd48mwljugBZ-HIwERQ5bRvBQo5PdZlq2lJW2GKV-D7-vMuOx8NVABXd3cE0dZIfvq-WmDV-PnSXPAUk62cFZRC3seoRL_BebNQBEb2gjfb3fv2Tb_RR_-4RvN1R4fQxZMTtgPIg-WJlyKL3dIUGbtqNOscpZT-ZSLJ7WKIm5NBDyBDLO6-48bsiR02HJsmB_g8ixPuRnZVnqYSOJDDhBREFcNAMBCmQj_P0LukeLhvt5LKdqn5Npk5QyNBnirsyOyypIE1RIFpiBFLb88_tcSNuHLhoNQ7Q14Ztp1N9Pxy470GVl6HatZ2h2uYZLNxwO3iKcvNG9461tS389qf24nWg2hLQ54ysbZBzXhuhzC-V3uF_g2VCMOAFSPoentGS1jLNgYpHVIoRcuOYFmuEmcJd6nVPbje7Y9iJxtjTZT3dtJs7HgEi5PPVVCEnNfA4RP19M8EaIZDFXgcSmGggiHVYMyd4rTR4EzyardjR-gWh1Al6rYo6c-eyci7XNcevuR12uU1AH2V43jCLAobcxl2uRuG0roOF2N2XJAIb_St_2bAZb3x_wn410RNga-Bp8X_V8og7UK55tVcmtzngBtTJ0RmdVz5dQSkY7VqbBNDaO7EFvX2PeuFVd8x_UGmyTya_3uNgmh3FERNgiBhTE3MsAT0Rt36_00nR3kHB0mzXrkW6PmyZhO5MFC10xKmCDRV2kau9VA7FhwvnlZVFDAGjB0n-CbYCwrQvDar7k7YvV0m1nxuHbEOmaVpAwzPSucHZWX5ONcJ2Hdv80XuF2rE2HbFkGZ3rdjHlcSm2Q18cyEGjbAD53HQxAHNG1BX6Jv8bDQmE8HUjAhPMKtgcYBGN9tx4vyFzuPA_uSpntU2YY5BSj0JkgI4JAvTDNxeGu6y-2MW3acrMtMRf91F2HzNMCUMuIOBRa9fdJ93uA89JoKt5VUqyvr4PyMo8pLJiuhYvnoe6a1vU-nadlwyVzRDiUO9V-MgQm4tPN0iViXEKcW-FeGD-iWy4H8KbeUHVNqiF80qFyQ52C2RjPRg1EbrqrFL--O53zBE7d4HllaHh3s7FqczMgLsIfN7I3B7Sh_M3LhxWMTnj1W7GOygvXOfAeI4_0gPy-V-yTUh2CPDjm0AzNMZA2DlbV-IbQHk18GggP3mV6FHj2nqw6C2sF5udf1V8YPGtHySFBMyaiccQ013BXxH6o4yaa8qD-zLmmZxOjL2tZ124W2n5PKZTp8BiJFNl-zCch6mGpABtgGj1-hCcXrSz1bVu62wg/https://www.amazon.in/dp/B0B9Z9BNLR/?_encoding=UTF8&_encoding=UTF8&aref=0HxWPDY5WL&pd_rd_i=B0B9Z9BNLR&ref_=sxts_sparkle_sbv&ref_=sbx_be_s_sparkle_ssd_bkg&qid=1782889598&pd_rd_w=9a4Zp&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ikb16&pd_rd_r=32aefb27-d897-4341-b75a-b29e1b52cece
+                          - link "Sponsored video from Ringke, click to learn more about offerings from Ringke on Amazon." [ref=e281] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JMMDcw3MBOuVndZ81bYjwi4AAAGfHIBOQQoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBNchRs/clv1c_ek-wBYf3Usba3nwmGD1egM-zf4kGn1urgp_4KGOwi2avrFmZ-pQcmYJ-MkVXDcC9PgJ9i1XnFQ7yesItOyKH2FCYSAFqRCAgLTVyLWRoxcgHAyCNOqYLk_SWoXtxlmoBtzI2Dj55rF_ZOnuvNhcvW11TotdM1lTpuuT8ZydKzg8VQQclLuVEP24F87yYCHVdlz3PStpbf0ZI3uexvTzgkjEpsXUfJG0drHIE-SU9pdIC40bjiK6HzM54DIxRy_2Ng5JufI4I8ymcyPPjY_CMBMOtjbmTozdzu_xzLz9ADwuYdorzhnadsWzLcO5mCrx2e9BQEiGrFd48mwljugBZ-HIwERQ5bRvBQo5PdZlq2lJW2GKV-D7-vMuOx8NVABXd3cE0dZIfvq-WmDV-PnSXPAUk62cFZRC3seoRL_BebNQBEb2gjfb3fv2Tb_RR_-4RvN1R4fQxZMTtgPIg-WJlyKL3dIUGbtqNOscpZT-ZSLJ7WKIm5NBDyBDLO6-48bsiR02HJsmB_g8ixPuRnZVnqYSOJDDhBREFcNAMBCmQj_P0LukeLhvt5LKdqn5Npk5QyNBnirsyOyypIE1RIFpiBFLb88_tcSNuHLhoNQ7Q14Ztp1N9Pxy470GVl6HatZ2h2uYZLNxwO3iKcvNG9461tS389qf24nWg2hLQ54ysbZBzXhuhzC-V3uF_g2VCMOAFSPoentGS1jLNgYpHVIoRcuOYFmuEmcJd6nVPbje7Y9iJxtjTZT3dtJs7HgEi5PPVVCEnNfA4RP19M8EaIZDFXgcSmGggiHVYMyd4rTR4EzyardjR-gWh1Al6rYo6c-eyci7XNcevuR12uU1AH2V43jCLAobcxl2uRuG0roOF2N2XJAIb_St_2bAZb3x_wn410RNga-Bp8X_V8og7UK55tVcmtzngBtTJ0RmdVz5dQSkY7VqbBNDaO7EFvX2PeuFVd8x_UGmyTya_3uNgmh3FERNgiBhTE3MsAT0Rt36_00nR3kHB0mzXrkW6PmyZhO5MFC10xKmCDRV2kau9VA7FhwvnlZVFDAGjB0n-CbYCwrQvDar7k7YvV0m1nxuHbEOmaVpAwzPSucHZWX5ONcJ2Hdv80XuF2rE2HbFkGZ3rdjHlcSm2Q18cyEGjbAD53HQxAHNG1BX6Jv8bDQmE8HUjAhPMKtgcYBGN9tx4vyFzuPA_uSpntU2YY5BSj0JkgI4JAvTDNxeGu6y-2MW3acrMtMRf91F2HzNMCUMuIOBRa9fdJ93uA89JoKt5VUqyvr4PyMo8pLJiuhYvnoe6a1vU-nadlwyVzRDiUO9V-MgQm4tPN0iViXEKcW-FeGD-iWy4H8KbeUHVNqiF80qFyQ52C2RjPRg1EbrqrFL--O53zBE7d4HllaHh3s7FqczMgLsIfN7I3B7Sh_M3LhxWMTnj1W7GOygvXOfAeI4_0gPy-V-yTUh2CPDjm0AzNMZA2DlbV-IbQHk18GggP3mV6FHj2nqw6C2sF5udf1V8YPGtHySFBMyaiccQ013BXxH6o4yaa8qD-zLmmZxOjL2tZ124W2n5PKZTp8BiJFNl-zCch6mGpABtgGj1-hCcXrSz1bVu62wg/https://www.amazon.in/dp/B0B9Z9BNLR/?_encoding=UTF8&_encoding=UTF8&aref=0HxWPDY5WL&pd_rd_i=B0B9Z9BNLR&ref_=sxts_sparkle_sbv&ref_=sbx_be_s_sparkle_ssd_vid&qid=1782889598&pd_rd_w=9a4Zp&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ikb16&pd_rd_r=32aefb27-d897-4341-b75a-b29e1b52cece
+                            - generic "Sponsored video from Ringke, click to learn more about offerings from Ringke on Amazon." [ref=e282]
+                          - generic [ref=e284]:
+                            - button "Pause Sponsored Video" [ref=e285] [cursor=pointer]:
+                              - img [ref=e286]
+                            - button "Mute Sponsored Video" [pressed] [ref=e291] [cursor=pointer]:
+                              - img [ref=e292]
+                  - generic [ref=e302]:
+                    - link "Ringke Fusion-X Compatible with iPhone 14 Case Cover Military Camo Hard Back Flexible TPU Bumper Scratch Resistant Shockproof Protection iPhone 14 Back Cover - Camo Black" [ref=e306] [cursor=pointer]:
+                      - /url: https://aax-eu-zaz.amazon.in/x/c/JMMDcw3MBOuVndZ81bYjwi4AAAGfHIBOQQoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBNchRs/clv1c_ek-wBYf3Usba3nwmGD1egM-zf4kGn1urgp_4KGOwi2avrFmZ-pQcmYJ-MkVXDcC9PgJ9i1XnFQ7yesItOyKH2FCYSAFqRCAgLTVyLWRoxcgHAyCNOqYLk_SWoXtxlmoBtzI2Dj55rF_ZOnuvNhcvW11TotdM1lTpuuT8ZydKzg8VQQclLuVEP24F87yYCHVdlz3PStpbf0ZI3uexvTzgkjEpsXUfJG0drHIE-SU9pdIC40bjiK6HzM54DIxRy_2Ng5JufI4I8ymcyPPjY_CMBMOtjbmTozdzu_xzLz9ADwuYdorzhnadsWzLcO5mCrx2e9BQEiGrFd48mwljugBZ-HIwERQ5bRvBQo5PdZlq2lJW2GKV-D7-vMuOx8NVABXd3cE0dZIfvq-WmDV-PnSXPAUk62cFZRC3seoRL_BebNQBEb2gjfb3fv2Tb_RR_-4RvN1R4fQxZMTtgPIg-WJlyKL3dIUGbtqNOscpZT-ZSLJ7WKIm5NBDyBDLO6-48bsiR02HJsmB_g8ixPuRnZVnqYSOJDDhBREFcNAMBCmQj_P0LukeLhvt5LKdqn5Npk5QyNBnirsyOyypIE1RIFpiBFLb88_tcSNuHLhoNQ7Q14Ztp1N9Pxy470GVl6HatZ2h2uYZLNxwO3iKcvNG9461tS389qf24nWg2hLQ54ysbZBzXhuhzC-V3uF_g2VCMOAFSPoentGS1jLNgYpHVIoRcuOYFmuEmcJd6nVPbje7Y9iJxtjTZT3dtJs7HgEi5PPVVCEnNfA4RP19M8EaIZDFXgcSmGggiHVYMyd4rTR4EzyardjR-gWh1Al6rYo6c-eyci7XNcevuR12uU1AH2V43jCLAobcxl2uRuG0roOF2N2XJAIb_St_2bAZb3x_wn410RNga-Bp8X_V8og7UK55tVcmtzngBtTJ0RmdVz5dQSkY7VqbBNDaO7EFvX2PeuFVd8x_UGmyTya_3uNgmh3FERNgiBhTE3MsAT0Rt36_00nR3kHB0mzXrkW6PmyZhO5MFC10xKmCDRV2kau9VA7FhwvnlZVFDAGjB0n-CbYCwrQvDar7k7YvV0m1nxuHbEOmaVpAwzPSucHZWX5ONcJ2Hdv80XuF2rE2HbFkGZ3rdjHlcSm2Q18cyEGjbAD53HQxAHNG1BX6Jv8bDQmE8HUjAhPMKtgcYBGN9tx4vyFzuPA_uSpntU2YY5BSj0JkgI4JAvTDNxeGu6y-2MW3acrMtMRf91F2HzNMCUMuIOBRa9fdJ93uA89JoKt5VUqyvr4PyMo8pLJiuhYvnoe6a1vU-nadlwyVzRDiUO9V-MgQm4tPN0iViXEKcW-FeGD-iWy4H8KbeUHVNqiF80qFyQ52C2RjPRg1EbrqrFL--O53zBE7d4HllaHh3s7FqczMgLsIfN7I3B7Sh_M3LhxWMTnj1W7GOygvXOfAeI4_0gPy-V-yTUh2CPDjm0AzNMZA2DlbV-IbQHk18GggP3mV6FHj2nqw6C2sF5udf1V8YPGtHySFBMyaiccQ013BXxH6o4yaa8qD-zLmmZxOjL2tZ124W2n5PKZTp8BiJFNl-zCch6mGpABtgGj1-hCcXrSz1bVu62wg/https://amazon.in/stores/page/BD2E858B-D6DF-430B-A477-E04B5B6E4D49/?_encoding=UTF8&aref=0HxWPDY5WL&pd_rd_plhdr=t&pd_rd_i=B0B9Z9BNLR&ref_=sbx_be_s_sparkle_ssd_asin&store_ref=SBV_A06733733DCLSDGV8BFG2-A01724893OY8XWE25KK6I&lp_asins=B0B9Z9BNLR&pd_rd_w=9a4Zp&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ikb16&pd_rd_r=32aefb27-d897-4341-b75a-b29e1b52cece
+                      - img "Ringke Fusion-X Compatible with iPhone 14 Case Cover Military Camo Hard Back Flexible TPU Bumper Scratch Resistant Shockproof Protection iPhone 14 Back Cover - Camo Black" [ref=e308]
+                    - generic [ref=e309]:
+                      - link "Shop the Ringke Store on Amazon" [ref=e311] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JMMDcw3MBOuVndZ81bYjwi4AAAGfHIBOQQoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBNchRs/clv1c_ek-wBYf3Usba3nwmGD1egM-zf4kGn1urgp_4KGOwi2avrFmZ-pQcmYJ-MkVXDcC9PgJ9i1XnFQ7yesItOyKH2FCYSAFqRCAgLTVyLWRoxcgHAyCNOqYLk_SWoXtxlmoBtzI2Dj55rF_ZOnuvNhcvW11TotdM1lTpuuT8ZydKzg8VQQclLuVEP24F87yYCHVdlz3PStpbf0ZI3uexvTzgkjEpsXUfJG0drHIE-SU9pdIC40bjiK6HzM54DIxRy_2Ng5JufI4I8ymcyPPjY_CMBMOtjbmTozdzu_xzLz9ADwuYdorzhnadsWzLcO5mCrx2e9BQEiGrFd48mwljugBZ-HIwERQ5bRvBQo5PdZlq2lJW2GKV-D7-vMuOx8NVABXd3cE0dZIfvq-WmDV-PnSXPAUk62cFZRC3seoRL_BebNQBEb2gjfb3fv2Tb_RR_-4RvN1R4fQxZMTtgPIg-WJlyKL3dIUGbtqNOscpZT-ZSLJ7WKIm5NBDyBDLO6-48bsiR02HJsmB_g8ixPuRnZVnqYSOJDDhBREFcNAMBCmQj_P0LukeLhvt5LKdqn5Npk5QyNBnirsyOyypIE1RIFpiBFLb88_tcSNuHLhoNQ7Q14Ztp1N9Pxy470GVl6HatZ2h2uYZLNxwO3iKcvNG9461tS389qf24nWg2hLQ54ysbZBzXhuhzC-V3uF_g2VCMOAFSPoentGS1jLNgYpHVIoRcuOYFmuEmcJd6nVPbje7Y9iJxtjTZT3dtJs7HgEi5PPVVCEnNfA4RP19M8EaIZDFXgcSmGggiHVYMyd4rTR4EzyardjR-gWh1Al6rYo6c-eyci7XNcevuR12uU1AH2V43jCLAobcxl2uRuG0roOF2N2XJAIb_St_2bAZb3x_wn410RNga-Bp8X_V8og7UK55tVcmtzngBtTJ0RmdVz5dQSkY7VqbBNDaO7EFvX2PeuFVd8x_UGmyTya_3uNgmh3FERNgiBhTE3MsAT0Rt36_00nR3kHB0mzXrkW6PmyZhO5MFC10xKmCDRV2kau9VA7FhwvnlZVFDAGjB0n-CbYCwrQvDar7k7YvV0m1nxuHbEOmaVpAwzPSucHZWX5ONcJ2Hdv80XuF2rE2HbFkGZ3rdjHlcSm2Q18cyEGjbAD53HQxAHNG1BX6Jv8bDQmE8HUjAhPMKtgcYBGN9tx4vyFzuPA_uSpntU2YY5BSj0JkgI4JAvTDNxeGu6y-2MW3acrMtMRf91F2HzNMCUMuIOBRa9fdJ93uA89JoKt5VUqyvr4PyMo8pLJiuhYvnoe6a1vU-nadlwyVzRDiUO9V-MgQm4tPN0iViXEKcW-FeGD-iWy4H8KbeUHVNqiF80qFyQ52C2RjPRg1EbrqrFL--O53zBE7d4HllaHh3s7FqczMgLsIfN7I3B7Sh_M3LhxWMTnj1W7GOygvXOfAeI4_0gPy-V-yTUh2CPDjm0AzNMZA2DlbV-IbQHk18GggP3mV6FHj2nqw6C2sF5udf1V8YPGtHySFBMyaiccQ013BXxH6o4yaa8qD-zLmmZxOjL2tZ124W2n5PKZTp8BiJFNl-zCch6mGpABtgGj1-hCcXrSz1bVu62wg/https://amazon.in/stores/page/BD2E858B-D6DF-430B-A477-E04B5B6E4D49/?_encoding=UTF8&aref=0HxWPDY5WL&pd_rd_plhdr=t&pd_rd_i=B0B9Z9BNLR&ref_=sbx_be_s_sparkle_ssd_logo&store_ref=SBV_A06733733DCLSDGV8BFG2-A01724893OY8XWE25KK6I&lp_asins=B0B9Z9BNLR&pd_rd_w=9a4Zp&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ikb16&pd_rd_r=32aefb27-d897-4341-b75a-b29e1b52cece
+                        - img "Shop the Ringke Store on Amazon" [ref=e312]
+                      - link "Shop Ringke" [ref=e314] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JMMDcw3MBOuVndZ81bYjwi4AAAGfHIBOQQoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBNchRs/clv1c_ek-wBYf3Usba3nwmGD1egM-zf4kGn1urgp_4KGOwi2avrFmZ-pQcmYJ-MkVXDcC9PgJ9i1XnFQ7yesItOyKH2FCYSAFqRCAgLTVyLWRoxcgHAyCNOqYLk_SWoXtxlmoBtzI2Dj55rF_ZOnuvNhcvW11TotdM1lTpuuT8ZydKzg8VQQclLuVEP24F87yYCHVdlz3PStpbf0ZI3uexvTzgkjEpsXUfJG0drHIE-SU9pdIC40bjiK6HzM54DIxRy_2Ng5JufI4I8ymcyPPjY_CMBMOtjbmTozdzu_xzLz9ADwuYdorzhnadsWzLcO5mCrx2e9BQEiGrFd48mwljugBZ-HIwERQ5bRvBQo5PdZlq2lJW2GKV-D7-vMuOx8NVABXd3cE0dZIfvq-WmDV-PnSXPAUk62cFZRC3seoRL_BebNQBEb2gjfb3fv2Tb_RR_-4RvN1R4fQxZMTtgPIg-WJlyKL3dIUGbtqNOscpZT-ZSLJ7WKIm5NBDyBDLO6-48bsiR02HJsmB_g8ixPuRnZVnqYSOJDDhBREFcNAMBCmQj_P0LukeLhvt5LKdqn5Npk5QyNBnirsyOyypIE1RIFpiBFLb88_tcSNuHLhoNQ7Q14Ztp1N9Pxy470GVl6HatZ2h2uYZLNxwO3iKcvNG9461tS389qf24nWg2hLQ54ysbZBzXhuhzC-V3uF_g2VCMOAFSPoentGS1jLNgYpHVIoRcuOYFmuEmcJd6nVPbje7Y9iJxtjTZT3dtJs7HgEi5PPVVCEnNfA4RP19M8EaIZDFXgcSmGggiHVYMyd4rTR4EzyardjR-gWh1Al6rYo6c-eyci7XNcevuR12uU1AH2V43jCLAobcxl2uRuG0roOF2N2XJAIb_St_2bAZb3x_wn410RNga-Bp8X_V8og7UK55tVcmtzngBtTJ0RmdVz5dQSkY7VqbBNDaO7EFvX2PeuFVd8x_UGmyTya_3uNgmh3FERNgiBhTE3MsAT0Rt36_00nR3kHB0mzXrkW6PmyZhO5MFC10xKmCDRV2kau9VA7FhwvnlZVFDAGjB0n-CbYCwrQvDar7k7YvV0m1nxuHbEOmaVpAwzPSucHZWX5ONcJ2Hdv80XuF2rE2HbFkGZ3rdjHlcSm2Q18cyEGjbAD53HQxAHNG1BX6Jv8bDQmE8HUjAhPMKtgcYBGN9tx4vyFzuPA_uSpntU2YY5BSj0JkgI4JAvTDNxeGu6y-2MW3acrMtMRf91F2HzNMCUMuIOBRa9fdJ93uA89JoKt5VUqyvr4PyMo8pLJiuhYvnoe6a1vU-nadlwyVzRDiUO9V-MgQm4tPN0iViXEKcW-FeGD-iWy4H8KbeUHVNqiF80qFyQ52C2RjPRg1EbrqrFL--O53zBE7d4HllaHh3s7FqczMgLsIfN7I3B7Sh_M3LhxWMTnj1W7GOygvXOfAeI4_0gPy-V-yTUh2CPDjm0AzNMZA2DlbV-IbQHk18GggP3mV6FHj2nqw6C2sF5udf1V8YPGtHySFBMyaiccQ013BXxH6o4yaa8qD-zLmmZxOjL2tZ124W2n5PKZTp8BiJFNl-zCch6mGpABtgGj1-hCcXrSz1bVu62wg/https://amazon.in/stores/page/BD2E858B-D6DF-430B-A477-E04B5B6E4D49/?_encoding=UTF8&aref=0HxWPDY5WL&pd_rd_plhdr=t&pd_rd_i=B0B9Z9BNLR&ref_=sbx_be_s_sparkle_ssd_cta&store_ref=SBV_A06733733DCLSDGV8BFG2-A01724893OY8XWE25KK6I&lp_asins=B0B9Z9BNLR&pd_rd_w=9a4Zp&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ikb16&pd_rd_r=32aefb27-d897-4341-b75a-b29e1b52cece
+                        - generic [ref=e315]:
+                          - text: Shop
+                          - generic [ref=e316]:
+                            - text: Ringke
+                            - img [ref=e318]
+              - button "Leave feedback on Sponsored ad" [ref=e325] [cursor=pointer]: Sponsored
+          - generic [ref=e328]:
+            - generic [ref=e331]:
+              - heading "Results" [level=2] [ref=e332]
+              - generic [ref=e333]: Check each product page for other buying options.
+            - generic:
+              - list:
+                - listitem [ref=e334]:
+                  - generic [ref=e342]:
+                    - link [ref=e348] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9hdGY6MzAwNTIxMjI4MTE5NjMyOjowOjo&url=%2FDIZORO-Compatible-iPhone-14-Microfiber%2Fdp%2FB0BVHSVF8L%2Fref%3Dsr_1_1_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-1-spons%26aref%3DSEmUfqw8E1%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=SEmUfqw8E1&sp_cr=ZAZ
+                      - img [ref=e350]
+                    - generic [ref=e353]:
+                      - generic [ref=e354]:
+                        - button "View Sponsored information or leave ad feedback" [ref=e357] [cursor=pointer]:
+                          - generic [ref=e358]: Sponsored
+                        - link "Sponsored Ad - DIZORO Liquid Silicone Compatible for iPhone 14 Case Gel Rubber with Microfiber Lining Non-Slip Full Body Protective Shockproof Back Cover (Mist Blue, 6.1 inch)" [ref=e360] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9hdGY6MzAwNTIxMjI4MTE5NjMyOjowOjo&url=%2FDIZORO-Compatible-iPhone-14-Microfiber%2Fdp%2FB0BVHSVF8L%2Fref%3Dsr_1_1_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-1-spons%26aref%3DSEmUfqw8E1%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=SEmUfqw8E1&sp_cr=ZAZ
+                          - heading "Sponsored Ad - DIZORO Liquid Silicone Compatible for iPhone 14 Case Gel Rubber with Microfiber Lining Non-Slip Full Body Protective Shockproof Back Cover (Mist Blue, 6.1 inch)" [level=2] [ref=e361]: DIZORO Liquid Silicone Compatible for iPhone 14 Case Gel Rubber with Microfiber Lining Non-Slip Full Body Protective Shockproof Back Cover (Mist Blue, 6.1 inch)
+                      - generic [ref=e363]:
+                        - text: "3.9"
+                        - button "3.9 out of 5 stars, rating details" [ref=e365] [cursor=pointer]:
+                          - generic [ref=e367]: 3.9 out of 5 stars
+                        - link "500 ratings" [ref=e369] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9hdGY6MzAwNTIxMjI4MTE5NjMyOjowOjo&url=%2FDIZORO-Compatible-iPhone-14-Microfiber%2Fdp%2FB0BVHSVF8L%2Fref%3Dsr_1_1_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-1-spons%26aref%3DSEmUfqw8E1%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=SEmUfqw8E1&sp_cr=ZAZ#customerReviews
+                          - text: (500)
+                      - generic [ref=e372]:
+                        - generic [ref=e373]:
+                          - link "Limited time deal" [ref=e375] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e378]: Limited time deal
+                          - generic [ref=e380]:
+                            - generic [ref=e381]: Price, product page
+                            - 'link "₹275 M.R.P: ₹889 M.R.P: ₹889" [ref=e382] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9hdGY6MzAwNTIxMjI4MTE5NjMyOjowOjo&url=%2FDIZORO-Compatible-iPhone-14-Microfiber%2Fdp%2FB0BVHSVF8L%2Fref%3Dsr_1_1_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-1-spons%26aref%3DSEmUfqw8E1%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=SEmUfqw8E1&sp_cr=ZAZ
+                              - generic [ref=e383]:
+                                - generic [ref=e384]: ₹275
+                                - generic [ref=e385]: ₹275
+                              - generic [ref=e386]: "M.R.P: ₹889"
+                              - generic [ref=e387]:
+                                - text: "M.R.P:"
+                                - generic [ref=e388]:
+                                  - generic [ref=e389]: ₹889
+                                  - text: ₹889
+                            - text: (69% off)
+                          - generic [ref=e393]:
+                            - generic [ref=e394]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e395]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e398]:
+                          - generic [ref=e400]: FREE delivery Sat, 4 Jul on first order
+                          - generic [ref=e402]: Or fastest delivery Fri, 3 Jul
+                        - button "Add to cart" [ref=e417] [cursor=pointer]
+                        - group "colours available" [ref=e419]:
+                          - list
+                          - link "+34 other colors/patterns" [ref=e421] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9hdGY6MzAwNTIxMjI4MTE5NjMyOjowOjo&url=%2FDIZORO-Compatible-iPhone-14-Microfiber%2Fdp%2FB0BVHSVF8L%2Fref%3Dsr_1_1_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-1-spons%26aref%3DSEmUfqw8E1%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=SEmUfqw8E1&sp_cr=ZAZ
+                - listitem [ref=e424]:
+                  - generic [ref=e432]:
+                    - link [ref=e438] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9hdGY6MzAxMDM2ODgwNzg5MTMyOjowOjo&url=%2FDIZORO-Compatible-Silicone-Covered-Protective%2Fdp%2FB0DRDNNPS4%2Fref%3Dsr_1_2_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-2-spons%26aref%3DOiPP6URJK8%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=OiPP6URJK8&sp_cr=ZAZ
+                      - img [ref=e440]
+                    - generic [ref=e443]:
+                      - generic [ref=e444]:
+                        - button "View Sponsored information or leave ad feedback" [ref=e447] [cursor=pointer]:
+                          - generic [ref=e448]: Sponsored
+                        - link "Sponsored Ad - DIZORO Compatible for iPhone 14 Case Slim Liquid Silicone 3 Layers Full Covered Soft Gel Rubber Phone Case Protective Cover 6.1 Inch - Ice Blue" [ref=e450] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9hdGY6MzAxMDM2ODgwNzg5MTMyOjowOjo&url=%2FDIZORO-Compatible-Silicone-Covered-Protective%2Fdp%2FB0DRDNNPS4%2Fref%3Dsr_1_2_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-2-spons%26aref%3DOiPP6URJK8%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=OiPP6URJK8&sp_cr=ZAZ
+                          - heading "Sponsored Ad - DIZORO Compatible for iPhone 14 Case Slim Liquid Silicone 3 Layers Full Covered Soft Gel Rubber Phone Case Protective Cover 6.1 Inch - Ice Blue" [level=2] [ref=e451]: DIZORO Compatible for iPhone 14 Case Slim Liquid Silicone 3 Layers Full Covered Soft Gel Rubber Phone Case Protective Cover 6.1 Inch - Ice Blue
+                      - generic [ref=e452]:
+                        - generic [ref=e453]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=e455] [cursor=pointer]:
+                            - generic [ref=e457]: 4.0 out of 5 stars
+                          - link "293 ratings" [ref=e459] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9hdGY6MzAxMDM2ODgwNzg5MTMyOjowOjo&url=%2FDIZORO-Compatible-Silicone-Covered-Protective%2Fdp%2FB0DRDNNPS4%2Fref%3Dsr_1_2_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-2-spons%26aref%3DOiPP6URJK8%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=OiPP6URJK8&sp_cr=ZAZ#customerReviews
+                            - text: (293)
+                        - generic [ref=e460]: 50+ bought in past month
+                      - generic [ref=e463]:
+                        - generic [ref=e464]:
+                          - link "Limited time deal" [ref=e466] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e469]: Limited time deal
+                          - generic [ref=e471]:
+                            - generic [ref=e472]: Price, product page
+                            - 'link "₹275 M.R.P: ₹1,299 M.R.P: ₹1,299" [ref=e473] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9hdGY6MzAxMDM2ODgwNzg5MTMyOjowOjo&url=%2FDIZORO-Compatible-Silicone-Covered-Protective%2Fdp%2FB0DRDNNPS4%2Fref%3Dsr_1_2_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-2-spons%26aref%3DOiPP6URJK8%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=OiPP6URJK8&sp_cr=ZAZ
+                              - generic [ref=e474]:
+                                - generic [ref=e475]: ₹275
+                                - generic [ref=e476]: ₹275
+                              - generic [ref=e477]: "M.R.P: ₹1,299"
+                              - generic [ref=e478]:
+                                - text: "M.R.P:"
+                                - generic [ref=e479]:
+                                  - generic [ref=e480]: ₹1,299
+                                  - text: ₹1,299
+                            - text: (79% off)
+                          - generic [ref=e484]:
+                            - generic [ref=e485]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e486]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e491]: FREE delivery Tue, 7 Jul on first order
+                        - button "Add to cart" [ref=e506] [cursor=pointer]
+                        - group "colours available" [ref=e508]:
+                          - list
+                          - link "+26 other colors/patterns" [ref=e510] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9hdGY6MzAxMDM2ODgwNzg5MTMyOjowOjo&url=%2FDIZORO-Compatible-Silicone-Covered-Protective%2Fdp%2FB0DRDNNPS4%2Fref%3Dsr_1_2_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-2-spons%26aref%3DOiPP6URJK8%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=OiPP6URJK8&sp_cr=ZAZ
+                - listitem [ref=e513]:
+                  - generic [ref=e519]:
+                    - generic [ref=e521]:
+                      - generic "Amazon's Choice" [ref=e524]:
+                        - group "Amazon's Choice for \"iphone 14 case cover\"" [ref=e527]:
+                          - generic [ref=e529]: Amazon's Choice
+                      - link [ref=e533] [cursor=pointer]:
+                        - /url: /Enflamo-Polycarbonate-Compatible-Designed-Protection/dp/B0C5VQQ5GF/ref=sr_1_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-3
+                        - img [ref=e535]
+                    - generic [ref=e538]:
+                      - link "Enflamo Polycarbonate Matte Back Cover Case Compatible with Mag-Safe Designed for iPhone 14 & iPhone 13|Ultra Hybrid Camera Bump Protection (Black)" [ref=e540] [cursor=pointer]:
+                        - /url: /Enflamo-Polycarbonate-Compatible-Designed-Protection/dp/B0C5VQQ5GF/ref=sr_1_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-3
+                        - heading "Enflamo Polycarbonate Matte Back Cover Case Compatible with Mag-Safe Designed for iPhone 14 & iPhone 13|Ultra Hybrid Camera Bump Protection (Black)" [level=2] [ref=e541]
+                      - generic [ref=e542]:
+                        - generic [ref=e543]:
+                          - text: "4.3"
+                          - button "4.3 out of 5 stars, rating details" [ref=e545] [cursor=pointer]:
+                            - generic [ref=e547]: 4.3 out of 5 stars
+                          - link "2,592 ratings" [ref=e549] [cursor=pointer]:
+                            - /url: /Enflamo-Polycarbonate-Compatible-Designed-Protection/dp/B0C5VQQ5GF/ref=sr_1_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-3#customerReviews
+                            - text: (2.5K)
+                        - generic [ref=e550]: 1K+ bought in past month
+                      - generic [ref=e553]:
+                        - generic [ref=e554]:
+                          - generic [ref=e556]:
+                            - generic [ref=e557]: Price, product page
+                            - 'link "₹299 M.R.P: ₹1,499 M.R.P: ₹1,499" [ref=e558] [cursor=pointer]':
+                              - /url: /Enflamo-Polycarbonate-Compatible-Designed-Protection/dp/B0C5VQQ5GF/ref=sr_1_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-3
+                              - generic [ref=e559]:
+                                - generic [ref=e560]: ₹299
+                                - generic [ref=e561]: ₹299
+                              - generic [ref=e562]: "M.R.P: ₹1,499"
+                              - generic [ref=e563]:
+                                - text: "M.R.P:"
+                                - generic [ref=e564]:
+                                  - generic [ref=e565]: ₹1,499
+                                  - text: ₹1,499
+                            - text: (80% off)
+                          - generic [ref=e569]:
+                            - generic [ref=e570]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e571]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e574]:
+                          - generic [ref=e576]: FREE delivery Sat, 4 Jul on first order
+                          - generic [ref=e578]: Or fastest delivery Fri, 3 Jul
+                        - button "Add to cart" [ref=e593] [cursor=pointer]
+                        - group "colours available" [ref=e595]:
+                          - list [ref=e596]:
+                            - generic [ref=e597]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /Enflamo-Polycarbonate-Compatible-Designed-Protection/dp/B0C5VQQ5GF/ref=cs_sr_dp_1?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-3
+                            - generic [ref=e600]:
+                              - listitem:
+                                - link "Purple":
+                                  - /url: /Enflamo-Polycarbonate-Compatible-Designed-Protection/dp/B0C5VQRB8D/ref=cs_sr_dp_2?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-3
+                - listitem [ref=e605]:
+                  - generic [ref=e611]:
+                    - link [ref=e617] [cursor=pointer]:
+                      - /url: /CEDO-Mag-Safe-Shockproof-Compatible-Transparent/dp/B0CBVPBLD3/ref=sr_1_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-4
+                      - img [ref=e619]
+                    - generic [ref=e622]:
+                      - link "CEDO Magfit Backcover for iPhone 13/14 | Mag-Safe Wireless Charging | Designed with Magnetic Lock Shockproof Phone Bumper Transparent Back Case Cover (Transparent)" [ref=e624] [cursor=pointer]:
+                        - /url: /CEDO-Mag-Safe-Shockproof-Compatible-Transparent/dp/B0CBVPBLD3/ref=sr_1_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-4
+                        - heading "CEDO Magfit Backcover for iPhone 13/14 | Mag-Safe Wireless Charging | Designed with Magnetic Lock Shockproof Phone Bumper Transparent Back Case Cover (Transparent)" [level=2] [ref=e625]
+                      - generic [ref=e626]:
+                        - generic [ref=e627]:
+                          - text: "3.8"
+                          - button "3.8 out of 5 stars, rating details" [ref=e629] [cursor=pointer]:
+                            - generic [ref=e631]: 3.8 out of 5 stars
+                          - link "1,065 ratings" [ref=e633] [cursor=pointer]:
+                            - /url: /CEDO-Mag-Safe-Shockproof-Compatible-Transparent/dp/B0CBVPBLD3/ref=sr_1_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-4#customerReviews
+                            - text: (1K)
+                        - generic [ref=e634]: 900+ bought in past month
+                      - generic [ref=e637]:
+                        - generic [ref=e638]:
+                          - generic [ref=e640]:
+                            - generic [ref=e641]: Price, product page
+                            - 'link "₹199 M.R.P: ₹999 M.R.P: ₹999" [ref=e642] [cursor=pointer]':
+                              - /url: /CEDO-Mag-Safe-Shockproof-Compatible-Transparent/dp/B0CBVPBLD3/ref=sr_1_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-4
+                              - generic [ref=e643]:
+                                - generic [ref=e644]: ₹199
+                                - generic [ref=e645]: ₹199
+                              - generic [ref=e646]: "M.R.P: ₹999"
+                              - generic [ref=e647]:
+                                - text: "M.R.P:"
+                                - generic [ref=e648]:
+                                  - generic [ref=e649]: ₹999
+                                  - text: ₹999
+                            - text: (80% off)
+                          - generic [ref=e653]:
+                            - generic [ref=e654]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e655]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e658]:
+                          - generic [ref=e660]: FREE delivery Fri, 3 Jul on first order
+                          - generic [ref=e662]: Or fastest delivery Today
+                        - button "Add to cart" [ref=e677] [cursor=pointer]
+                        - group "colours available" [ref=e679]:
+                          - list [ref=e680]:
+                            - generic [ref=e681]:
+                              - listitem:
+                                - link "(Transparent)":
+                                  - /url: /CEDO-Mag-Safe-Shockproof-Compatible-Transparent/dp/B0CBVPBLD3/ref=cs_sr_dp_1?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-4
+                            - generic [ref=e684]:
+                              - listitem:
+                                - link "(Black)":
+                                  - /url: /CEDO-Mag-Safe-Shockproof-Compatible-Transparent/dp/B0CC62DYHF/ref=cs_sr_dp_2?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-4
+                            - generic [ref=e687]:
+                              - listitem:
+                                - link "(Forest Green)":
+                                  - /url: /CEDO-Mag-Safe-Shockproof-Compatible-Transparent/dp/B0CC62N69W/ref=cs_sr_dp_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-4
+                            - generic [ref=e690]:
+                              - listitem:
+                                - link "(Navy Blue)":
+                                  - /url: /CEDO-Mag-Safe-Shockproof-Compatible-Transparent/dp/B0CC5ZMXPT/ref=cs_sr_dp_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-4
+                            - generic [ref=e693]:
+                              - listitem:
+                                - link "(Pink)":
+                                  - /url: /CEDO-Mag-Safe-Shockproof-Compatible-Transparent/dp/B0CC61C87S/ref=cs_sr_dp_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-4
+                            - generic [ref=e696]:
+                              - listitem:
+                                - link "(Wine Red)":
+                                  - /url: /CEDO-Mag-Safe-Shockproof-Compatible-Transparent/dp/B0CC62KF4S/ref=cs_sr_dp_6?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-4
+                - listitem [ref=e701]:
+                  - generic [ref=e707]:
+                    - link [ref=e713] [cursor=pointer]:
+                      - /url: /Silicone-Compatible-Microfiber-Protective-Shockproof/dp/B0BFLQ3TZS/ref=sr_1_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-5
+                      - img [ref=e715]
+                    - generic [ref=e718]:
+                      - link "eLzzi Liquid Silicone Cover Compatible with iPhone 14 Case (6.1 inch) 3 Layer Microfiber Logo Cut Lining Covers Phone Cases Full Body Protective Wireless Charging Shockproof Back Cover (official Blue)" [ref=e720] [cursor=pointer]:
+                        - /url: /Silicone-Compatible-Microfiber-Protective-Shockproof/dp/B0BFLQ3TZS/ref=sr_1_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-5
+                        - heading "eLzzi Liquid Silicone Cover Compatible with iPhone 14 Case (6.1 inch) 3 Layer Microfiber Logo Cut Lining Covers Phone Cases Full Body Protective Wireless Charging Shockproof Back Cover (official Blue)" [level=2] [ref=e721]
+                      - generic [ref=e722]:
+                        - generic [ref=e723]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=e725] [cursor=pointer]:
+                            - generic [ref=e727]: 4.0 out of 5 stars
+                          - link "871 ratings" [ref=e729] [cursor=pointer]:
+                            - /url: /Silicone-Compatible-Microfiber-Protective-Shockproof/dp/B0BFLQ3TZS/ref=sr_1_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-5#customerReviews
+                            - text: (871)
+                        - generic [ref=e730]: 50+ bought in past month
+                      - generic [ref=e733]:
+                        - generic [ref=e734]:
+                          - link "Limited time deal" [ref=e736] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e739]: Limited time deal
+                          - generic [ref=e741]:
+                            - generic [ref=e742]: Price, product page
+                            - 'link "₹280 M.R.P: ₹899 M.R.P: ₹899" [ref=e743] [cursor=pointer]':
+                              - /url: /Silicone-Compatible-Microfiber-Protective-Shockproof/dp/B0BFLQ3TZS/ref=sr_1_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-5
+                              - generic [ref=e744]:
+                                - generic [ref=e745]: ₹280
+                                - generic [ref=e746]: ₹280
+                              - generic [ref=e747]: "M.R.P: ₹899"
+                              - generic [ref=e748]:
+                                - text: "M.R.P:"
+                                - generic [ref=e749]:
+                                  - generic [ref=e750]: ₹899
+                                  - text: ₹899
+                            - text: (69% off)
+                          - generic [ref=e754]:
+                            - generic [ref=e755]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e756]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e759]:
+                          - generic [ref=e761]: FREE delivery Sat, 4 Jul on first order
+                          - generic [ref=e763]: Or fastest delivery Fri, 3 Jul
+                        - button "Add to cart" [ref=e778] [cursor=pointer]
+                        - group "colours available" [ref=e780]:
+                          - list [ref=e781]:
+                            - generic [ref=e782]:
+                              - listitem:
+                                - link "OFFICIAL BLUE":
+                                  - /url: /Silicone-Compatible-Microfiber-Protective-Shockproof/dp/B0BFLQ3TZS/ref=cs_sr_dp_1?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-5
+                            - generic [ref=e785]:
+                              - listitem:
+                                - link "BLACK":
+                                  - /url: /Silicone-Compatible-Microfiber-Protective-Shockproof/dp/B0BFLPQ88H/ref=cs_sr_dp_2?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-5
+                            - generic [ref=e788]:
+                              - listitem:
+                                - link "Black Candy":
+                                  - /url: /Silicone-Compatible-Microfiber-Protective-Shockproof/dp/B0G8YGM4BP/ref=cs_sr_dp_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-5
+                            - generic [ref=e791]:
+                              - listitem:
+                                - link "Blue":
+                                  - /url: /Silicone-Compatible-Microfiber-Protective-Shockproof/dp/B0G8LBTFMD/ref=cs_sr_dp_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-5
+                            - generic [ref=e794]:
+                              - listitem:
+                                - link "CACTUS CANDY":
+                                  - /url: /Silicone-Compatible-Microfiber-Protective-Shockproof/dp/B0GCNRGR7B/ref=cs_sr_dp_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-5
+                            - generic [ref=e797]:
+                              - listitem:
+                                - link "Cosmos Green":
+                                  - /url: /Silicone-Compatible-Microfiber-Protective-Shockproof/dp/B0CCDCYQGZ/ref=cs_sr_dp_6?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-5
+                          - link "+43 other colors/patterns" [ref=e801] [cursor=pointer]:
+                            - /url: /Silicone-Compatible-Microfiber-Protective-Shockproof/dp/B0BFLQ3TZS/ref=cs_sr_dp_n?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-5
+                            - text: "+43"
+          - generic [ref=e807]:
+            - generic [ref=e812]:
+              - heading "Trending now" [level=2] [ref=e814]
+              - button "View Sponsored information or leave ad feedback" [ref=e817] [cursor=pointer]: Sponsored
+            - region "Trending now" [ref=e819]:
+              - list [ref=e825]:
+                - listitem "1 of 5" [ref=e826]:
+                  - generic [ref=e832]:
+                    - link [ref=e835] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDM1MTU3OTU5NzMzMjo6MDo6&url=%2FTheGiftKart-Silicone-Micro-Fibre-Protection-Shockproof%2Fdp%2FB0DDQH2LFK%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DDQH2LFK%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DB121pZhoqi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=B121pZhoqi&sp_cr=ZAZ
+                      - img [ref=e837]
+                    - generic [ref=e838]:
+                      - group "colours available" [ref=e840]:
+                        - list
+                        - link "+29 other colors/patterns" [ref=e842] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDM1MTU3OTU5NzMzMjo6MDo6&url=%2FTheGiftKart-Silicone-Micro-Fibre-Protection-Shockproof%2Fdp%2FB0DDQH2LFK%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DDQH2LFK%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DB121pZhoqi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=B121pZhoqi&sp_cr=ZAZ
+                      - link "Sponsored Ad - TheGiftKart Liquid Silicone Back Cover Case for iPhone 14 | Soft Micro-Fibre Lining Inside | Camera & Screen Protection | Shockproof Back Cover Case for iPhone 14 (Silicone, Black)" [ref=e844] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDM1MTU3OTU5NzMzMjo6MDo6&url=%2FTheGiftKart-Silicone-Micro-Fibre-Protection-Shockproof%2Fdp%2FB0DDQH2LFK%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DDQH2LFK%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DB121pZhoqi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=B121pZhoqi&sp_cr=ZAZ
+                        - heading "Sponsored Ad - TheGiftKart Liquid Silicone Back Cover Case for iPhone 14 | Soft Micro-Fibre Lining Inside | Camera & Screen Protection | Shockproof Back Cover Case for iPhone 14 (Silicone, Black)" [level=2] [ref=e845]: TheGiftKart Liquid Silicone Back Cover Case for iPhone 14 | Soft Micro-Fibre Lining Inside | Camera & Screen Protection | Shockproof Back Cover Case for iPhone 14 (Silicone, Black)
+                      - generic [ref=e847]:
+                        - text: "4.1"
+                        - button "4.1 out of 5 stars, rating details" [ref=e849] [cursor=pointer]:
+                          - generic [ref=e851]: 4.1 out of 5 stars
+                        - link "5,206 ratings" [ref=e853] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDM1MTU3OTU5NzMzMjo6MDo6&url=%2FTheGiftKart-Silicone-Micro-Fibre-Protection-Shockproof%2Fdp%2FB0DDQH2LFK%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DDQH2LFK%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DB121pZhoqi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=B121pZhoqi&sp_cr=ZAZ#customerReviews
+                          - text: (5.2K)
+                      - generic [ref=e854]:
+                        - generic [ref=e856]:
+                          - generic [ref=e857]: Price, product page
+                          - 'link "₹299 M.R.P: ₹999 M.R.P: ₹999" [ref=e858] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDM1MTU3OTU5NzMzMjo6MDo6&url=%2FTheGiftKart-Silicone-Micro-Fibre-Protection-Shockproof%2Fdp%2FB0DDQH2LFK%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DDQH2LFK%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DB121pZhoqi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=B121pZhoqi&sp_cr=ZAZ
+                            - generic [ref=e859]:
+                              - generic [ref=e860]: ₹299
+                              - generic [ref=e861]: ₹299
+                            - generic [ref=e862]: "M.R.P: ₹999"
+                            - generic [ref=e863]:
+                              - text: "M.R.P:"
+                              - generic [ref=e864]:
+                                - generic [ref=e865]: ₹999
+                                - text: ₹999
+                          - text: (70% off)
+                        - generic [ref=e869]:
+                          - generic [ref=e870]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [ref=e871]: Up to 5% back with Amazon Pay...
+                      - generic [ref=e875]:
+                        - generic [ref=e877]: FREE delivery Sat, 4 Jul on first order
+                        - generic [ref=e879]: Or fastest delivery Fri, 3 Jul
+                      - button "Add to cart" [ref=e894] [cursor=pointer]
+                - listitem "2 of 5" [ref=e895]:
+                  - generic [ref=e901]:
+                    - link [ref=e904] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDY2NDIyODEyNTAzMjo6MTo6&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5DHZPH%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DR5DHZPH%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3D6cSS5KG0r5%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=6cSS5KG0r5&sp_cr=ZAZ
+                      - img [ref=e906]
+                    - generic [ref=e907]:
+                      - group "colours available" [ref=e909]:
+                        - list
+                        - link "+7 other colors/patterns" [ref=e911] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDY2NDIyODEyNTAzMjo6MTo6&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5DHZPH%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DR5DHZPH%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3D6cSS5KG0r5%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=6cSS5KG0r5&sp_cr=ZAZ
+                      - link "Sponsored Ad - LuxuryKase Shockproof Armor Case for iPhone 14 | Slide Camera Cover | Hidden Card Slot | Rotating Ring Kickstand | Magnetic Car Mount Support | Military Grade Protection – Green" [ref=e913] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDY2NDIyODEyNTAzMjo6MTo6&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5DHZPH%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DR5DHZPH%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3D6cSS5KG0r5%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=6cSS5KG0r5&sp_cr=ZAZ
+                        - heading "Sponsored Ad - LuxuryKase Shockproof Armor Case for iPhone 14 | Slide Camera Cover | Hidden Card Slot | Rotating Ring Kickstand | Magnetic Car Mount Support | Military Grade Protection – Green" [level=2] [ref=e914]: LuxuryKase Shockproof Armor Case for iPhone 14 | Slide Camera Cover | Hidden Card Slot | Rotating Ring Kickstand | Magnetic Car Mount Support | Military Grade Protection – Green
+                      - generic [ref=e915]:
+                        - generic [ref=e916]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=e918] [cursor=pointer]:
+                            - generic [ref=e920]: 4.0 out of 5 stars
+                          - link "878 ratings" [ref=e922] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDY2NDIyODEyNTAzMjo6MTo6&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5DHZPH%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DR5DHZPH%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3D6cSS5KG0r5%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=6cSS5KG0r5&sp_cr=ZAZ#customerReviews
+                            - text: (878)
+                        - generic [ref=e923]: 50+ bought in past month
+                      - generic [ref=e924]:
+                        - link "Limited time deal" [ref=e926] [cursor=pointer]:
+                          - /url: /deals
+                          - generic [ref=e929]: Limited time deal
+                        - generic [ref=e931]:
+                          - generic [ref=e932]: Price, product page
+                          - 'link "₹449 M.R.P: ₹1,599 M.R.P: ₹1,599" [ref=e933] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDY2NDIyODEyNTAzMjo6MTo6&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5DHZPH%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DR5DHZPH%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3D6cSS5KG0r5%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=6cSS5KG0r5&sp_cr=ZAZ
+                            - generic [ref=e934]:
+                              - generic [ref=e935]: ₹449
+                              - generic [ref=e936]: ₹449
+                            - generic [ref=e937]: "M.R.P: ₹1,599"
+                            - generic [ref=e938]:
+                              - text: "M.R.P:"
+                              - generic [ref=e939]:
+                                - generic [ref=e940]: ₹1,599
+                                - text: ₹1,599
+                          - text: (72% off)
+                        - generic [ref=e943]:
+                          - generic [ref=e944]: You pay ₹440.02
+                          - text: with coupon
+                      - generic [ref=e948]:
+                        - generic [ref=e950]: FREE delivery Sat, 4 Jul on first order
+                        - generic [ref=e952]: Or fastest delivery Fri, 3 Jul
+                      - button "Add to cart" [ref=e967] [cursor=pointer]
+                - listitem "3 of 5" [ref=e968]:
+                  - generic [ref=e974]:
+                    - link [ref=e977] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTEzMjc1NDEzODYzMjo6Mjo6&url=%2FSEJU-STORE-Protective-AstroShieldTM-Shockproof%2Fdp%2FB0H2QXP3P8%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0H2QXP3P8%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Dma9qv5oOq6%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ma9qv5oOq6&sp_cr=ZAZ
+                      - img [ref=e979]
+                    - generic [ref=e980]:
+                      - group "colours available" [ref=e982]:
+                        - list
+                        - link "+4 other colors/patterns" [ref=e984] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTEzMjc1NDEzODYzMjo6Mjo6&url=%2FSEJU-STORE-Protective-AstroShieldTM-Shockproof%2Fdp%2FB0H2QXP3P8%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0H2QXP3P8%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Dma9qv5oOq6%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ma9qv5oOq6&sp_cr=ZAZ
+                      - link "Sponsored Ad - Cosmic Silicone Astronaut Case for iPhone 14, Cute Soft Touch Designer Protective Cover, AstroShield™ Shockproof Defense with Matte Anti-Slip Grip | Lunar Pearl" [ref=e986] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTEzMjc1NDEzODYzMjo6Mjo6&url=%2FSEJU-STORE-Protective-AstroShieldTM-Shockproof%2Fdp%2FB0H2QXP3P8%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0H2QXP3P8%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Dma9qv5oOq6%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ma9qv5oOq6&sp_cr=ZAZ
+                        - heading "Sponsored Ad - Cosmic Silicone Astronaut Case for iPhone 14, Cute Soft Touch Designer Protective Cover, AstroShield™ Shockproof Defense with Matte Anti-Slip Grip | Lunar Pearl" [level=2] [ref=e987]: Cosmic Silicone Astronaut Case for iPhone 14, Cute Soft Touch Designer Protective Cover, AstroShield™ Shockproof Defense with Matte Anti-Slip Grip | Lunar Pearl
+                      - generic [ref=e989]:
+                        - text: "5.0"
+                        - button "5.0 out of 5 stars, rating details" [ref=e991] [cursor=pointer]:
+                          - generic [ref=e993]: 5.0 out of 5 stars
+                        - link "3 ratings" [ref=e995] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTEzMjc1NDEzODYzMjo6Mjo6&url=%2FSEJU-STORE-Protective-AstroShieldTM-Shockproof%2Fdp%2FB0H2QXP3P8%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0H2QXP3P8%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Dma9qv5oOq6%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ma9qv5oOq6&sp_cr=ZAZ#customerReviews
+                          - text: (3)
+                      - generic [ref=e996]:
+                        - generic [ref=e998]:
+                          - generic [ref=e999]: Price, product page
+                          - 'link "₹397 M.R.P: ₹999 M.R.P: ₹999" [ref=e1000] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTEzMjc1NDEzODYzMjo6Mjo6&url=%2FSEJU-STORE-Protective-AstroShieldTM-Shockproof%2Fdp%2FB0H2QXP3P8%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0H2QXP3P8%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Dma9qv5oOq6%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ma9qv5oOq6&sp_cr=ZAZ
+                            - generic [ref=e1001]:
+                              - generic [ref=e1002]: ₹397
+                              - generic [ref=e1003]: ₹397
+                            - generic [ref=e1004]: "M.R.P: ₹999"
+                            - generic [ref=e1005]:
+                              - text: "M.R.P:"
+                              - generic [ref=e1006]:
+                                - generic [ref=e1007]: ₹999
+                                - text: ₹999
+                          - text: (60% off)
+                        - generic [ref=e1011]:
+                          - generic [ref=e1012]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [ref=e1013]: Up to 5% back with Amazon Pay...
+                      - generic [ref=e1019]: FREE delivery Sat, 4 Jul on first order
+                      - button "Add to cart" [ref=e1034] [cursor=pointer]
+                - listitem "4 of 5" [ref=e1035]:
+                  - generic [ref=e1041]:
+                    - group "Best sellerin Mobile Basic Cases" [ref=e1046]:
+                      - generic "Best seller" [ref=e1048]
+                    - link [ref=e1051] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4NzQzOTUzNzUzMjo6Mzo6&url=%2FYATWIN-Silicone-iPhone-14-Soft-Touch%2Fdp%2FB0DT45649F%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DT45649F%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DFabbbUGR7H%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=FabbbUGR7H&sp_cr=ZAZ
+                      - img [ref=e1053]
+                    - generic [ref=e1054]:
+                      - group "colours available" [ref=e1056]:
+                        - list
+                        - link "+16 other colors/patterns" [ref=e1058] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4NzQzOTUzNzUzMjo6Mzo6&url=%2FYATWIN-Silicone-iPhone-14-Soft-Touch%2Fdp%2FB0DT45649F%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DT45649F%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DFabbbUGR7H%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=FabbbUGR7H&sp_cr=ZAZ
+                      - link "Sponsored Ad - YATWIN Silicone Back Case for iPhone 14, Soft-Touch Phone Back Cover for Apple iPhone 14-Milk Tee, Light Brown" [ref=e1060] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4NzQzOTUzNzUzMjo6Mzo6&url=%2FYATWIN-Silicone-iPhone-14-Soft-Touch%2Fdp%2FB0DT45649F%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DT45649F%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DFabbbUGR7H%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=FabbbUGR7H&sp_cr=ZAZ
+                        - heading "Sponsored Ad - YATWIN Silicone Back Case for iPhone 14, Soft-Touch Phone Back Cover for Apple iPhone 14-Milk Tee, Light Brown" [level=2] [ref=e1061]: YATWIN Silicone Back Case for iPhone 14, Soft-Touch Phone Back Cover for Apple iPhone 14-Milk Tee, Light Brown
+                      - generic [ref=e1063]:
+                        - text: "4.0"
+                        - button "4.0 out of 5 stars, rating details" [ref=e1065] [cursor=pointer]:
+                          - generic [ref=e1067]: 4.0 out of 5 stars
+                        - link "4,879 ratings" [ref=e1069] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4NzQzOTUzNzUzMjo6Mzo6&url=%2FYATWIN-Silicone-iPhone-14-Soft-Touch%2Fdp%2FB0DT45649F%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DT45649F%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DFabbbUGR7H%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=FabbbUGR7H&sp_cr=ZAZ#customerReviews
+                          - text: (4.8K)
+                      - generic [ref=e1070]:
+                        - generic [ref=e1072]:
+                          - generic [ref=e1073]: Price, product page
+                          - 'link "₹349 M.R.P: ₹450 M.R.P: ₹450" [ref=e1074] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDc4NzQzOTUzNzUzMjo6Mzo6&url=%2FYATWIN-Silicone-iPhone-14-Soft-Touch%2Fdp%2FB0DT45649F%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DT45649F%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DFabbbUGR7H%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=FabbbUGR7H&sp_cr=ZAZ
+                            - generic [ref=e1075]:
+                              - generic [ref=e1076]: ₹349
+                              - generic [ref=e1077]: ₹349
+                            - generic [ref=e1078]: "M.R.P: ₹450"
+                            - generic [ref=e1079]:
+                              - text: "M.R.P:"
+                              - generic [ref=e1080]:
+                                - generic [ref=e1081]: ₹450
+                                - text: ₹450
+                          - text: (22% off)
+                        - generic [ref=e1085]:
+                          - generic [ref=e1086]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [ref=e1087]: Up to 5% back with Amazon Pay...
+                      - generic [ref=e1091]:
+                        - generic [ref=e1093]: FREE delivery Sat, 4 Jul on first order
+                        - generic [ref=e1095]: Or fastest delivery Fri, 3 Jul
+                      - button "Add to cart" [ref=e1110] [cursor=pointer]
+                - listitem "5 of 5" [ref=e1111]:
+                  - generic [ref=e1117]:
+                    - link [ref=e1120] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDU4MzQzMjQzOTYzMjo6NDo6&url=%2FTobfit-Polycarbonate-Military-Grade-Translucent-Anti-Fingerprint%2Fdp%2FB0F9P4K9DN%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0F9P4K9DN%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-5-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DteQqdtWjpr%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=teQqdtWjpr&sp_cr=ZAZ
+                      - img [ref=e1122]
+                    - generic [ref=e1123]:
+                      - group "colours available" [ref=e1125]:
+                        - list
+                        - link "+10 other colors/patterns" [ref=e1127] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDU4MzQzMjQzOTYzMjo6NDo6&url=%2FTobfit-Polycarbonate-Military-Grade-Translucent-Anti-Fingerprint%2Fdp%2FB0F9P4K9DN%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0F9P4K9DN%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-5-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DteQqdtWjpr%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=teQqdtWjpr&sp_cr=ZAZ
+                      - link "Sponsored Ad - Tobfit Polycarbonate Matte Case for iPhone 14 6.1 inch, Military-Grade Shockproof Drop Protection, Frosted Translucent Back Cover, Anti-Fingerprint (Black)" [ref=e1129] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDU4MzQzMjQzOTYzMjo6NDo6&url=%2FTobfit-Polycarbonate-Military-Grade-Translucent-Anti-Fingerprint%2Fdp%2FB0F9P4K9DN%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0F9P4K9DN%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-5-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DteQqdtWjpr%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=teQqdtWjpr&sp_cr=ZAZ
+                        - heading "Sponsored Ad - Tobfit Polycarbonate Matte Case for iPhone 14 6.1 inch, Military-Grade Shockproof Drop Protection, Frosted Translucent Back Cover, Anti-Fingerprint (Black)" [level=2] [ref=e1130]: Tobfit Polycarbonate Matte Case for iPhone 14 6.1 inch, Military-Grade Shockproof Drop Protection, Frosted Translucent Back Cover, Anti-Fingerprint (Black)
+                      - generic [ref=e1132]:
+                        - text: "4.3"
+                        - button "4.3 out of 5 stars, rating details" [ref=e1134] [cursor=pointer]:
+                          - generic [ref=e1136]: 4.3 out of 5 stars
+                        - link "120 ratings" [ref=e1138] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDU4MzQzMjQzOTYzMjo6NDo6&url=%2FTobfit-Polycarbonate-Military-Grade-Translucent-Anti-Fingerprint%2Fdp%2FB0F9P4K9DN%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0F9P4K9DN%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-5-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DteQqdtWjpr%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=teQqdtWjpr&sp_cr=ZAZ#customerReviews
+                          - text: (120)
+                      - generic [ref=e1139]:
+                        - generic [ref=e1141]:
+                          - generic [ref=e1142]: Price, product page
+                          - 'link "₹499 M.R.P: ₹599 M.R.P: ₹599" [ref=e1143] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2MTg2NTEzOTg1NjcxMDc2OjE3ODI4ODk1OTg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDU4MzQzMjQzOTYzMjo6NDo6&url=%2FTobfit-Polycarbonate-Military-Grade-Translucent-Anti-Fingerprint%2Fdp%2FB0F9P4K9DN%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%253Aamzn1.sym.f7d72a1e-5698-491d-8e4e-cca77b240640%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0F9P4K9DN%26pd_rd_r%3Db5aef137-2e1d-4698-b9d9-c7a21bbde4ec%26pd_rd_w%3Dykrdu%26pd_rd_wg%3DMjwUS%26pf_rd_p%3Df7d72a1e-5698-491d-8e4e-cca77b240640%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-5-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DteQqdtWjpr%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=teQqdtWjpr&sp_cr=ZAZ
+                            - generic [ref=e1144]:
+                              - generic [ref=e1145]: ₹499
+                              - generic [ref=e1146]: ₹499
+                            - generic [ref=e1147]: "M.R.P: ₹599"
+                            - generic [ref=e1148]:
+                              - text: "M.R.P:"
+                              - generic [ref=e1149]:
+                                - generic [ref=e1150]: ₹599
+                                - text: ₹599
+                          - text: (17% off)
+                        - generic [ref=e1154]:
+                          - generic [ref=e1155]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [ref=e1156]: Up to 5% back with Amazon Pay...
+                      - generic [ref=e1162]: FREE delivery Sat, 4 Jul
+                      - button "Add to cart" [ref=e1177] [cursor=pointer]
+          - generic [ref=e1185]:
+            - link "Sponsored video; click to navigate to featured product page. Zapcase Back Case Cover for iPhone 14 | Compatible for iPhone 14 Back Cover | Liquid Silicon Magic Case with Camera Protection | Black" [ref=e1189] [cursor=pointer]:
+              - /url: https://aax-eu-zaz.amazon.in/x/c/JJwoj42YUX45ziDWvchqhGwAAAGfHIBOPwoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDPySb_/clv1c_ek-IxAH2LcTaDaXhvJ-fyQ8J7U4bG8jJr4PmUjpyj8GBLNCBu2lK6Vfsx2JXGJ1L9ge30jth02mmyj-S--qgji_bD2rCf2bJIzOs4eXuXewyDBLd2LQ5ay5-6-EMdhPJ5v2CfaccGMkaOu4plUPDv9bI-L0ckVcamO60F3eJz4MUNXNXv4N8WLsBPBoZL_h6cMTZi00Hl7dpViv9tHCY9HS0Dh9-QNo_sIXPyGqrBLqY-RZkqDR5ivoNK5rHaVGXUuIyIEh5WsM6V0oR8hN6XA07C_OZPdZZLrf0pXI5SANyiO4llRL1_-f5ckJBuc5QOP19cIF3KKwsTDEN0e3q1GfSaXgd-4CB5QSrmxX4WdQ5JyxO_8R6zkZjnHdKmyjAlqVan699zoxbfH2wPBQ-qQ1nLIibWQlUZzwi_BEcGYifR2SVdkAgesezmbXZ_M4JR_EoxMTyOEujl53ljuW0pxA7aMWHUMHcBA3gB-qj93WBmomcSapo89rPT-sWXBeKeqdF2Y4Gk5xNqGGk4WPiuWP7edCFkqAIYHkzxYN2zoezd-mnIVWhLNGuozRH_x-NnrLJygyd6bMZBK4y82AWWJW40Znn04Kj2b72gC0sWQxNeMNTlQkqSnXM36SSbD9ZUyIUZLcCkY-AKHyR_NoP8CIhT3NHD0DyihDQVdJbzoIxOv5twgY5TVEgWlSIrdQdITdEgt1R5cAb0B8PXo4rUBYmEsNciKfZ07Zu4Pt1Awm9gNA5Au0aZ0VH58aUWzEct6CZ6bvVS5KnxrAN9_asGYJtxqRhSNrtNZ6JjQ9cWIKQRQBkbdn-acel9BfBWtkv-Slm07RZqgMfXo-VoS1yu8QlQlVPGEDlM6m7PRMsHLzqeVhSStyKhaE40d8UIOThFB3Vfakd3nWPdERLP6FnFzJMs3iW3BMGX4SMg8gkz51So7Ih2IqMHzJbuM8SJkqV0R2vTpCDr25QmHvjsYi1eHIXTNsWlWWgVJQclARo6gwa0yE5pr0WREN5nVgQm7g7Sp03NSOy0DfMW50LI0lo4lS_qgXMrY6Fqnaw517lxLydp3r1a4qsLgA6LlHkm7SFc_ODujojdRuP7Ihy95MY4pVaF8HBfLv33w_zhiXHEIjOMz0nPI477NDU99p52pxgXQzgEEXkoEqV5oltQOOHnLXh6QSjPgxMbSIrSf-BD7lSSuzzRqVorJ4k75SE6aRz3lOJJ7fswJyxDSg_RFhcaW4yOJZk0HrxkWcCiaL1y-v5Qy4HodouV5g4TteT3QKqvCBD_Q5l1Q_IDJuXXKS5e0qHB3DBhvX5elmluScyecb3ewiRJ_580I4TvSAyM-PN2LE1FW6eBc3Br64kzA50SfRGUsRKvL8-m7L_06e_durBEfctohYFtnat2-r-hkZnpeyt78QAfBzDLx59cj_Icmdxo53QEgmt0XcofC-mkrLVqExJNe_4qZAaGotgD0kOa2dPfaHWEdZApl5mUvDXbbrca7iA1_W7sr3NvvDP9uGN8xF663EC64ftQjecvATAfJ-0Y9W2COabdjNAKo0am4Vt2jqGhwc2TwszKJ1vavLhbrKmTb1QxJyuDYqzDkYO3pcAy9N0zWVpnHF0ZcwU7cqJvvc1BlIVVvigRJtDt6MCCs2XKsy2I4qNSLrQ8dMs4sMUdeg28I5te011sokM7i7h5tvpQoEa/https://www.amazon.in/dp/B0BFWVR9PG?aref=8ZbEyFwPFR&pd_rd_i=B0BFWVR9PG&pf_rd_p=7f127af2-01e9-4e9a-857b-f7f598682cc6&pd_rd_wg=MjwUS&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_w=UEari&pd_rd_r=b5aef137-2e1d-4698-b9d9-c7a21bbde4ec
+              - generic "Sponsored video; click to navigate to featured product page. Zapcase Back Case Cover for iPhone 14 | Compatible for iPhone 14 Back Cover | Liquid Silicon Magic Case with Camera Protection | Black" [ref=e1190]
+            - generic [ref=e1198]:
+              - link [ref=e1204] [cursor=pointer]:
+                - /url: https://aax-eu-zaz.amazon.in/x/c/JJwoj42YUX45ziDWvchqhGwAAAGfHIBOPwoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDPySb_/clv1c_ek-IxAH2LcTaDaXhvJ-fyQ8J7U4bG8jJr4PmUjpyj8GBLNCBu2lK6Vfsx2JXGJ1L9ge30jth02mmyj-S--qgji_bD2rCf2bJIzOs4eXuXewyDBLd2LQ5ay5-6-EMdhPJ5v2CfaccGMkaOu4plUPDv9bI-L0ckVcamO60F3eJz4MUNXNXv4N8WLsBPBoZL_h6cMTZi00Hl7dpViv9tHCY9HS0Dh9-QNo_sIXPyGqrBLqY-RZkqDR5ivoNK5rHaVGXUuIyIEh5WsM6V0oR8hN6XA07C_OZPdZZLrf0pXI5SANyiO4llRL1_-f5ckJBuc5QOP19cIF3KKwsTDEN0e3q1GfSaXgd-4CB5QSrmxX4WdQ5JyxO_8R6zkZjnHdKmyjAlqVan699zoxbfH2wPBQ-qQ1nLIibWQlUZzwi_BEcGYifR2SVdkAgesezmbXZ_M4JR_EoxMTyOEujl53ljuW0pxA7aMWHUMHcBA3gB-qj93WBmomcSapo89rPT-sWXBeKeqdF2Y4Gk5xNqGGk4WPiuWP7edCFkqAIYHkzxYN2zoezd-mnIVWhLNGuozRH_x-NnrLJygyd6bMZBK4y82AWWJW40Znn04Kj2b72gC0sWQxNeMNTlQkqSnXM36SSbD9ZUyIUZLcCkY-AKHyR_NoP8CIhT3NHD0DyihDQVdJbzoIxOv5twgY5TVEgWlSIrdQdITdEgt1R5cAb0B8PXo4rUBYmEsNciKfZ07Zu4Pt1Awm9gNA5Au0aZ0VH58aUWzEct6CZ6bvVS5KnxrAN9_asGYJtxqRhSNrtNZ6JjQ9cWIKQRQBkbdn-acel9BfBWtkv-Slm07RZqgMfXo-VoS1yu8QlQlVPGEDlM6m7PRMsHLzqeVhSStyKhaE40d8UIOThFB3Vfakd3nWPdERLP6FnFzJMs3iW3BMGX4SMg8gkz51So7Ih2IqMHzJbuM8SJkqV0R2vTpCDr25QmHvjsYi1eHIXTNsWlWWgVJQclARo6gwa0yE5pr0WREN5nVgQm7g7Sp03NSOy0DfMW50LI0lo4lS_qgXMrY6Fqnaw517lxLydp3r1a4qsLgA6LlHkm7SFc_ODujojdRuP7Ihy95MY4pVaF8HBfLv33w_zhiXHEIjOMz0nPI477NDU99p52pxgXQzgEEXkoEqV5oltQOOHnLXh6QSjPgxMbSIrSf-BD7lSSuzzRqVorJ4k75SE6aRz3lOJJ7fswJyxDSg_RFhcaW4yOJZk0HrxkWcCiaL1y-v5Qy4HodouV5g4TteT3QKqvCBD_Q5l1Q_IDJuXXKS5e0qHB3DBhvX5elmluScyecb3ewiRJ_580I4TvSAyM-PN2LE1FW6eBc3Br64kzA50SfRGUsRKvL8-m7L_06e_durBEfctohYFtnat2-r-hkZnpeyt78QAfBzDLx59cj_Icmdxo53QEgmt0XcofC-mkrLVqExJNe_4qZAaGotgD0kOa2dPfaHWEdZApl5mUvDXbbrca7iA1_W7sr3NvvDP9uGN8xF663EC64ftQjecvATAfJ-0Y9W2COabdjNAKo0am4Vt2jqGhwc2TwszKJ1vavLhbrKmTb1QxJyuDYqzDkYO3pcAy9N0zWVpnHF0ZcwU7cqJvvc1BlIVVvigRJtDt6MCCs2XKsy2I4qNSLrQ8dMs4sMUdeg28I5te011sokM7i7h5tvpQoEa/https://www.amazon.in/Zapcase-Compatible-Flexible-Silicon-Protection/dp/B0BFWVR9PG/ref=sxin_15_sbv_search_btf?aref=8ZbEyFwPFR&content-id=amzn1.sym.7f127af2-01e9-4e9a-857b-f7f598682cc6%3Aamzn1.sym.7f127af2-01e9-4e9a-857b-f7f598682cc6&crid=1VKULAD8GTI3F&cv_ct_cx=iphone+14+case+cover&keywords=iphone+14+case+cover&pd_rd_i=B0BFWVR9PG&pd_rd_r=b5aef137-2e1d-4698-b9d9-c7a21bbde4ec&pd_rd_w=UEari&pd_rd_wg=MjwUS&pf_rd_p=7f127af2-01e9-4e9a-857b-f7f598682cc6&pf_rd_r=BEJE559ASWYGH5BBH88N&qid=1782889598&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=1-1-9131241a-a358-4619-a7b8-0f5a65d91d81
+                - img [ref=e1206]
+              - generic [ref=e1209]:
+                - generic [ref=e1210]:
+                  - generic [ref=e1213] [cursor=pointer]: Sponsored
+                  - link "Zapcase Back Case Cover for iPhone 14 | Compatible for iPhone 14 Back Cover | Liquid Silicon Magic Case with Camera Protection | Black" [ref=e1215] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/JJwoj42YUX45ziDWvchqhGwAAAGfHIBOPwoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDPySb_/clv1c_ek-IxAH2LcTaDaXhvJ-fyQ8J7U4bG8jJr4PmUjpyj8GBLNCBu2lK6Vfsx2JXGJ1L9ge30jth02mmyj-S--qgji_bD2rCf2bJIzOs4eXuXewyDBLd2LQ5ay5-6-EMdhPJ5v2CfaccGMkaOu4plUPDv9bI-L0ckVcamO60F3eJz4MUNXNXv4N8WLsBPBoZL_h6cMTZi00Hl7dpViv9tHCY9HS0Dh9-QNo_sIXPyGqrBLqY-RZkqDR5ivoNK5rHaVGXUuIyIEh5WsM6V0oR8hN6XA07C_OZPdZZLrf0pXI5SANyiO4llRL1_-f5ckJBuc5QOP19cIF3KKwsTDEN0e3q1GfSaXgd-4CB5QSrmxX4WdQ5JyxO_8R6zkZjnHdKmyjAlqVan699zoxbfH2wPBQ-qQ1nLIibWQlUZzwi_BEcGYifR2SVdkAgesezmbXZ_M4JR_EoxMTyOEujl53ljuW0pxA7aMWHUMHcBA3gB-qj93WBmomcSapo89rPT-sWXBeKeqdF2Y4Gk5xNqGGk4WPiuWP7edCFkqAIYHkzxYN2zoezd-mnIVWhLNGuozRH_x-NnrLJygyd6bMZBK4y82AWWJW40Znn04Kj2b72gC0sWQxNeMNTlQkqSnXM36SSbD9ZUyIUZLcCkY-AKHyR_NoP8CIhT3NHD0DyihDQVdJbzoIxOv5twgY5TVEgWlSIrdQdITdEgt1R5cAb0B8PXo4rUBYmEsNciKfZ07Zu4Pt1Awm9gNA5Au0aZ0VH58aUWzEct6CZ6bvVS5KnxrAN9_asGYJtxqRhSNrtNZ6JjQ9cWIKQRQBkbdn-acel9BfBWtkv-Slm07RZqgMfXo-VoS1yu8QlQlVPGEDlM6m7PRMsHLzqeVhSStyKhaE40d8UIOThFB3Vfakd3nWPdERLP6FnFzJMs3iW3BMGX4SMg8gkz51So7Ih2IqMHzJbuM8SJkqV0R2vTpCDr25QmHvjsYi1eHIXTNsWlWWgVJQclARo6gwa0yE5pr0WREN5nVgQm7g7Sp03NSOy0DfMW50LI0lo4lS_qgXMrY6Fqnaw517lxLydp3r1a4qsLgA6LlHkm7SFc_ODujojdRuP7Ihy95MY4pVaF8HBfLv33w_zhiXHEIjOMz0nPI477NDU99p52pxgXQzgEEXkoEqV5oltQOOHnLXh6QSjPgxMbSIrSf-BD7lSSuzzRqVorJ4k75SE6aRz3lOJJ7fswJyxDSg_RFhcaW4yOJZk0HrxkWcCiaL1y-v5Qy4HodouV5g4TteT3QKqvCBD_Q5l1Q_IDJuXXKS5e0qHB3DBhvX5elmluScyecb3ewiRJ_580I4TvSAyM-PN2LE1FW6eBc3Br64kzA50SfRGUsRKvL8-m7L_06e_durBEfctohYFtnat2-r-hkZnpeyt78QAfBzDLx59cj_Icmdxo53QEgmt0XcofC-mkrLVqExJNe_4qZAaGotgD0kOa2dPfaHWEdZApl5mUvDXbbrca7iA1_W7sr3NvvDP9uGN8xF663EC64ftQjecvATAfJ-0Y9W2COabdjNAKo0am4Vt2jqGhwc2TwszKJ1vavLhbrKmTb1QxJyuDYqzDkYO3pcAy9N0zWVpnHF0ZcwU7cqJvvc1BlIVVvigRJtDt6MCCs2XKsy2I4qNSLrQ8dMs4sMUdeg28I5te011sokM7i7h5tvpQoEa/https://www.amazon.in/Zapcase-Compatible-Flexible-Silicon-Protection/dp/B0BFWVR9PG/ref=sxin_15_sbv_search_btf?aref=8ZbEyFwPFR&content-id=amzn1.sym.7f127af2-01e9-4e9a-857b-f7f598682cc6%3Aamzn1.sym.7f127af2-01e9-4e9a-857b-f7f598682cc6&crid=1VKULAD8GTI3F&cv_ct_cx=iphone+14+case+cover&keywords=iphone+14+case+cover&pd_rd_i=B0BFWVR9PG&pd_rd_r=b5aef137-2e1d-4698-b9d9-c7a21bbde4ec&pd_rd_w=UEari&pd_rd_wg=MjwUS&pf_rd_p=7f127af2-01e9-4e9a-857b-f7f598682cc6&pf_rd_r=BEJE559ASWYGH5BBH88N&qid=1782889598&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=1-1-9131241a-a358-4619-a7b8-0f5a65d91d81
+                    - heading "Zapcase Back Case Cover for iPhone 14 | Compatible for iPhone 14 Back Cover | Liquid Silicon Magic Case with Camera Protection | Black" [level=2] [ref=e1216]
+                - generic [ref=e1217]:
+                  - generic [ref=e1218]:
+                    - text: "4.1"
+                    - button "4.1 out of 5 stars, rating details" [ref=e1220] [cursor=pointer]:
+                      - generic [ref=e1222]: 4.1 out of 5 stars
+                    - link "835 ratings" [ref=e1224] [cursor=pointer]:
+                      - /url: https://aax-eu-zaz.amazon.in/x/c/JJwoj42YUX45ziDWvchqhGwAAAGfHIBOPwoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDPySb_/clv1c_ek-IxAH2LcTaDaXhvJ-fyQ8J7U4bG8jJr4PmUjpyj8GBLNCBu2lK6Vfsx2JXGJ1L9ge30jth02mmyj-S--qgji_bD2rCf2bJIzOs4eXuXewyDBLd2LQ5ay5-6-EMdhPJ5v2CfaccGMkaOu4plUPDv9bI-L0ckVcamO60F3eJz4MUNXNXv4N8WLsBPBoZL_h6cMTZi00Hl7dpViv9tHCY9HS0Dh9-QNo_sIXPyGqrBLqY-RZkqDR5ivoNK5rHaVGXUuIyIEh5WsM6V0oR8hN6XA07C_OZPdZZLrf0pXI5SANyiO4llRL1_-f5ckJBuc5QOP19cIF3KKwsTDEN0e3q1GfSaXgd-4CB5QSrmxX4WdQ5JyxO_8R6zkZjnHdKmyjAlqVan699zoxbfH2wPBQ-qQ1nLIibWQlUZzwi_BEcGYifR2SVdkAgesezmbXZ_M4JR_EoxMTyOEujl53ljuW0pxA7aMWHUMHcBA3gB-qj93WBmomcSapo89rPT-sWXBeKeqdF2Y4Gk5xNqGGk4WPiuWP7edCFkqAIYHkzxYN2zoezd-mnIVWhLNGuozRH_x-NnrLJygyd6bMZBK4y82AWWJW40Znn04Kj2b72gC0sWQxNeMNTlQkqSnXM36SSbD9ZUyIUZLcCkY-AKHyR_NoP8CIhT3NHD0DyihDQVdJbzoIxOv5twgY5TVEgWlSIrdQdITdEgt1R5cAb0B8PXo4rUBYmEsNciKfZ07Zu4Pt1Awm9gNA5Au0aZ0VH58aUWzEct6CZ6bvVS5KnxrAN9_asGYJtxqRhSNrtNZ6JjQ9cWIKQRQBkbdn-acel9BfBWtkv-Slm07RZqgMfXo-VoS1yu8QlQlVPGEDlM6m7PRMsHLzqeVhSStyKhaE40d8UIOThFB3Vfakd3nWPdERLP6FnFzJMs3iW3BMGX4SMg8gkz51So7Ih2IqMHzJbuM8SJkqV0R2vTpCDr25QmHvjsYi1eHIXTNsWlWWgVJQclARo6gwa0yE5pr0WREN5nVgQm7g7Sp03NSOy0DfMW50LI0lo4lS_qgXMrY6Fqnaw517lxLydp3r1a4qsLgA6LlHkm7SFc_ODujojdRuP7Ihy95MY4pVaF8HBfLv33w_zhiXHEIjOMz0nPI477NDU99p52pxgXQzgEEXkoEqV5oltQOOHnLXh6QSjPgxMbSIrSf-BD7lSSuzzRqVorJ4k75SE6aRz3lOJJ7fswJyxDSg_RFhcaW4yOJZk0HrxkWcCiaL1y-v5Qy4HodouV5g4TteT3QKqvCBD_Q5l1Q_IDJuXXKS5e0qHB3DBhvX5elmluScyecb3ewiRJ_580I4TvSAyM-PN2LE1FW6eBc3Br64kzA50SfRGUsRKvL8-m7L_06e_durBEfctohYFtnat2-r-hkZnpeyt78QAfBzDLx59cj_Icmdxo53QEgmt0XcofC-mkrLVqExJNe_4qZAaGotgD0kOa2dPfaHWEdZApl5mUvDXbbrca7iA1_W7sr3NvvDP9uGN8xF663EC64ftQjecvATAfJ-0Y9W2COabdjNAKo0am4Vt2jqGhwc2TwszKJ1vavLhbrKmTb1QxJyuDYqzDkYO3pcAy9N0zWVpnHF0ZcwU7cqJvvc1BlIVVvigRJtDt6MCCs2XKsy2I4qNSLrQ8dMs4sMUdeg28I5te011sokM7i7h5tvpQoEa/https://www.amazon.in/Zapcase-Compatible-Flexible-Silicon-Protection/dp/B0BFWVR9PG/ref=sxin_15_sbv_search_btf?aref=8ZbEyFwPFR&content-id=amzn1.sym.7f127af2-01e9-4e9a-857b-f7f598682cc6%3Aamzn1.sym.7f127af2-01e9-4e9a-857b-f7f598682cc6&crid=1VKULAD8GTI3F&cv_ct_cx=iphone+14+case+cover&keywords=iphone+14+case+cover&pd_rd_i=B0BFWVR9PG&pd_rd_r=b5aef137-2e1d-4698-b9d9-c7a21bbde4ec&pd_rd_w=UEari&pd_rd_wg=MjwUS&pf_rd_p=7f127af2-01e9-4e9a-857b-f7f598682cc6&pf_rd_r=BEJE559ASWYGH5BBH88N&qid=1782889598&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=1-1-9131241a-a358-4619-a7b8-0f5a65d91d81#customerReviews
+                      - text: (835)
+                  - generic [ref=e1225]: 50+ bought in past month
+                - generic [ref=e1228]:
+                  - generic [ref=e1229]:
+                    - generic [ref=e1231]:
+                      - generic [ref=e1232]: Price, product page
+                      - 'link "₹284 M.R.P: ₹899 M.R.P: ₹899" [ref=e1233] [cursor=pointer]':
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JJwoj42YUX45ziDWvchqhGwAAAGfHIBOPwoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICDPySb_/clv1c_ek-IxAH2LcTaDaXhvJ-fyQ8J7U4bG8jJr4PmUjpyj8GBLNCBu2lK6Vfsx2JXGJ1L9ge30jth02mmyj-S--qgji_bD2rCf2bJIzOs4eXuXewyDBLd2LQ5ay5-6-EMdhPJ5v2CfaccGMkaOu4plUPDv9bI-L0ckVcamO60F3eJz4MUNXNXv4N8WLsBPBoZL_h6cMTZi00Hl7dpViv9tHCY9HS0Dh9-QNo_sIXPyGqrBLqY-RZkqDR5ivoNK5rHaVGXUuIyIEh5WsM6V0oR8hN6XA07C_OZPdZZLrf0pXI5SANyiO4llRL1_-f5ckJBuc5QOP19cIF3KKwsTDEN0e3q1GfSaXgd-4CB5QSrmxX4WdQ5JyxO_8R6zkZjnHdKmyjAlqVan699zoxbfH2wPBQ-qQ1nLIibWQlUZzwi_BEcGYifR2SVdkAgesezmbXZ_M4JR_EoxMTyOEujl53ljuW0pxA7aMWHUMHcBA3gB-qj93WBmomcSapo89rPT-sWXBeKeqdF2Y4Gk5xNqGGk4WPiuWP7edCFkqAIYHkzxYN2zoezd-mnIVWhLNGuozRH_x-NnrLJygyd6bMZBK4y82AWWJW40Znn04Kj2b72gC0sWQxNeMNTlQkqSnXM36SSbD9ZUyIUZLcCkY-AKHyR_NoP8CIhT3NHD0DyihDQVdJbzoIxOv5twgY5TVEgWlSIrdQdITdEgt1R5cAb0B8PXo4rUBYmEsNciKfZ07Zu4Pt1Awm9gNA5Au0aZ0VH58aUWzEct6CZ6bvVS5KnxrAN9_asGYJtxqRhSNrtNZ6JjQ9cWIKQRQBkbdn-acel9BfBWtkv-Slm07RZqgMfXo-VoS1yu8QlQlVPGEDlM6m7PRMsHLzqeVhSStyKhaE40d8UIOThFB3Vfakd3nWPdERLP6FnFzJMs3iW3BMGX4SMg8gkz51So7Ih2IqMHzJbuM8SJkqV0R2vTpCDr25QmHvjsYi1eHIXTNsWlWWgVJQclARo6gwa0yE5pr0WREN5nVgQm7g7Sp03NSOy0DfMW50LI0lo4lS_qgXMrY6Fqnaw517lxLydp3r1a4qsLgA6LlHkm7SFc_ODujojdRuP7Ihy95MY4pVaF8HBfLv33w_zhiXHEIjOMz0nPI477NDU99p52pxgXQzgEEXkoEqV5oltQOOHnLXh6QSjPgxMbSIrSf-BD7lSSuzzRqVorJ4k75SE6aRz3lOJJ7fswJyxDSg_RFhcaW4yOJZk0HrxkWcCiaL1y-v5Qy4HodouV5g4TteT3QKqvCBD_Q5l1Q_IDJuXXKS5e0qHB3DBhvX5elmluScyecb3ewiRJ_580I4TvSAyM-PN2LE1FW6eBc3Br64kzA50SfRGUsRKvL8-m7L_06e_durBEfctohYFtnat2-r-hkZnpeyt78QAfBzDLx59cj_Icmdxo53QEgmt0XcofC-mkrLVqExJNe_4qZAaGotgD0kOa2dPfaHWEdZApl5mUvDXbbrca7iA1_W7sr3NvvDP9uGN8xF663EC64ftQjecvATAfJ-0Y9W2COabdjNAKo0am4Vt2jqGhwc2TwszKJ1vavLhbrKmTb1QxJyuDYqzDkYO3pcAy9N0zWVpnHF0ZcwU7cqJvvc1BlIVVvigRJtDt6MCCs2XKsy2I4qNSLrQ8dMs4sMUdeg28I5te011sokM7i7h5tvpQoEa/https://www.amazon.in/Zapcase-Compatible-Flexible-Silicon-Protection/dp/B0BFWVR9PG/ref=sxin_15_sbv_search_btf?aref=8ZbEyFwPFR&content-id=amzn1.sym.7f127af2-01e9-4e9a-857b-f7f598682cc6%3Aamzn1.sym.7f127af2-01e9-4e9a-857b-f7f598682cc6&crid=1VKULAD8GTI3F&cv_ct_cx=iphone+14+case+cover&keywords=iphone+14+case+cover&pd_rd_i=B0BFWVR9PG&pd_rd_r=b5aef137-2e1d-4698-b9d9-c7a21bbde4ec&pd_rd_w=UEari&pd_rd_wg=MjwUS&pf_rd_p=7f127af2-01e9-4e9a-857b-f7f598682cc6&pf_rd_r=BEJE559ASWYGH5BBH88N&qid=1782889598&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=1-1-9131241a-a358-4619-a7b8-0f5a65d91d81
+                        - generic [ref=e1234]:
+                          - generic [ref=e1235]: ₹284
+                          - generic [ref=e1236]: ₹284
+                        - generic [ref=e1237]: "M.R.P: ₹899"
+                        - generic [ref=e1238]:
+                          - text: "M.R.P:"
+                          - generic [ref=e1239]:
+                            - generic [ref=e1240]: ₹899
+                            - text: ₹899
+                      - text: (68% off)
+                    - generic [ref=e1244]:
+                      - generic [ref=e1245]: Up to 5% back with Amazon Pay ICICI card
+                      - generic [ref=e1246]: Up to 5% back with Amazon Pay ICI...
+                  - generic [ref=e1249]:
+                    - generic [ref=e1251]: FREE delivery Fri, 3 Jul on first order
+                    - generic [ref=e1253]: Or fastest delivery Today
+          - generic [ref=e1255]:
+            - heading "More results" [level=2] [ref=e1259]
+            - generic:
+              - list:
+                - listitem [ref=e1260]:
+                  - generic [ref=e1266]:
+                    - link [ref=e1272] [cursor=pointer]:
+                      - /url: /DIZORO-Magnetic-Compatible-Protector-Shockproof/dp/B0FPFMYRXF/ref=sr_1_6?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-6
+                      - img [ref=e1274]
+                    - generic [ref=e1277]:
+                      - link "DIZORO Magnetic Case for iPhone 14 Cover [Compatible with MagSafe][Built-in Camera Lens Protector] Slim Soft Silicone Bumper Shockproof Metallic Luster Back Cover Phone Cases (Wine)" [ref=e1279] [cursor=pointer]:
+                        - /url: /DIZORO-Magnetic-Compatible-Protector-Shockproof/dp/B0FPFMYRXF/ref=sr_1_6?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-6
+                        - heading "DIZORO Magnetic Case for iPhone 14 Cover [Compatible with MagSafe][Built-in Camera Lens Protector] Slim Soft Silicone Bumper Shockproof Metallic Luster Back Cover Phone Cases (Wine)" [level=2] [ref=e1280]
+                      - generic [ref=e1281]:
+                        - generic [ref=e1282]:
+                          - text: "3.9"
+                          - button "3.9 out of 5 stars, rating details" [ref=e1284] [cursor=pointer]:
+                            - generic [ref=e1286]: 3.9 out of 5 stars
+                          - link "500 ratings" [ref=e1288] [cursor=pointer]:
+                            - /url: /DIZORO-Magnetic-Compatible-Protector-Shockproof/dp/B0FPFMYRXF/ref=sr_1_6?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-6#customerReviews
+                            - text: (500)
+                        - generic [ref=e1289]: 50+ bought in past month
+                      - generic [ref=e1292]:
+                        - generic [ref=e1293]:
+                          - link "Limited time deal" [ref=e1295] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e1298]: Limited time deal
+                          - generic [ref=e1300]:
+                            - generic [ref=e1301]: Price, product page
+                            - 'link "₹295 M.R.P: ₹1,299 M.R.P: ₹1,299" [ref=e1302] [cursor=pointer]':
+                              - /url: /DIZORO-Magnetic-Compatible-Protector-Shockproof/dp/B0FPFMYRXF/ref=sr_1_6?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-6
+                              - generic [ref=e1303]:
+                                - generic [ref=e1304]: ₹295
+                                - generic [ref=e1305]: ₹295
+                              - generic [ref=e1306]: "M.R.P: ₹1,299"
+                              - generic [ref=e1307]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1308]:
+                                  - generic [ref=e1309]: ₹1,299
+                                  - text: ₹1,299
+                            - text: (77% off)
+                          - generic [ref=e1313]:
+                            - generic [ref=e1314]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1315]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1318]:
+                          - generic [ref=e1320]: FREE delivery Sat, 4 Jul on first order
+                          - generic [ref=e1322]: Or fastest delivery Fri, 3 Jul
+                        - button "Add to cart" [ref=e1337] [cursor=pointer]
+                        - group "colours available" [ref=e1339]:
+                          - list [ref=e1340]:
+                            - generic [ref=e1341]:
+                              - listitem:
+                                - link "Metalic Wine":
+                                  - /url: /DIZORO-Magnetic-Compatible-Protector-Shockproof/dp/B0FPFMYRXF/ref=cs_sr_dp_1?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-6
+                            - generic [ref=e1344]:
+                              - listitem:
+                                - link "BROWN CANDY":
+                                  - /url: /DIZORO-Magnetic-Compatible-Protector-Shockproof/dp/B0GGBW2FS7/ref=cs_sr_dp_2?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-6
+                            - generic [ref=e1347]:
+                              - listitem:
+                                - link "Black.":
+                                  - /url: /DIZORO-Magnetic-Compatible-Protector-Shockproof/dp/B0D98D1YRN/ref=cs_sr_dp_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-6
+                            - generic [ref=e1350]:
+                              - listitem:
+                                - link "Bow Pink":
+                                  - /url: /DIZORO-Magnetic-Compatible-Protector-Shockproof/dp/B0FH74X7ZZ/ref=cs_sr_dp_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-6
+                            - generic [ref=e1353]:
+                              - listitem:
+                                - link "CACTUS CANDY":
+                                  - /url: /DIZORO-Magnetic-Compatible-Protector-Shockproof/dp/B0GGBQN8B3/ref=cs_sr_dp_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-6
+                            - generic [ref=e1356]:
+                              - listitem:
+                                - link "DESERT CANDY":
+                                  - /url: /DIZORO-Magnetic-Compatible-Protector-Shockproof/dp/B0GHX7M3T8/ref=cs_sr_dp_6?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-6
+                          - link "+29 other colors/patterns" [ref=e1360] [cursor=pointer]:
+                            - /url: /DIZORO-Magnetic-Compatible-Protector-Shockproof/dp/B0FPFMYRXF/ref=cs_sr_dp_n?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-6
+                            - text: "+29"
+                - listitem [ref=e1363]:
+                  - generic [ref=e1369]:
+                    - link [ref=e1375] [cursor=pointer]:
+                      - /url: /EGOTUDE-Shockproof-Transparent-Scratch-Resistant/dp/B0BDSZ3QJS/ref=sr_1_7?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-7
+                      - img [ref=e1377]
+                    - generic [ref=e1380]:
+                      - link "EGOTUDE Shockproof Transparent Hard Back Scratch Resistant Cover Shockproof Case for iPhone 14 / iPhone 13 (Clear) (Polycarbonate)" [ref=e1382] [cursor=pointer]:
+                        - /url: /EGOTUDE-Shockproof-Transparent-Scratch-Resistant/dp/B0BDSZ3QJS/ref=sr_1_7?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-7
+                        - heading "EGOTUDE Shockproof Transparent Hard Back Scratch Resistant Cover Shockproof Case for iPhone 14 / iPhone 13 (Clear) (Polycarbonate)" [level=2] [ref=e1383]
+                      - generic [ref=e1384]:
+                        - generic [ref=e1385]:
+                          - text: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=e1387] [cursor=pointer]:
+                            - generic [ref=e1389]: 4.1 out of 5 stars
+                          - link "1,772 ratings" [ref=e1391] [cursor=pointer]:
+                            - /url: /EGOTUDE-Shockproof-Transparent-Scratch-Resistant/dp/B0BDSZ3QJS/ref=sr_1_7?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-7#customerReviews
+                            - text: (1.7K)
+                        - generic [ref=e1392]: 700+ bought in past month
+                      - generic [ref=e1395]:
+                        - generic [ref=e1396]:
+                          - generic [ref=e1398]:
+                            - generic [ref=e1399]: Price, product page
+                            - 'link "₹266 M.R.P: ₹1,499 M.R.P: ₹1,499" [ref=e1400] [cursor=pointer]':
+                              - /url: /EGOTUDE-Shockproof-Transparent-Scratch-Resistant/dp/B0BDSZ3QJS/ref=sr_1_7?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-7
+                              - generic [ref=e1401]:
+                                - generic [ref=e1402]: ₹266
+                                - generic [ref=e1403]: ₹266
+                              - generic [ref=e1404]: "M.R.P: ₹1,499"
+                              - generic [ref=e1405]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1406]:
+                                  - generic [ref=e1407]: ₹1,499
+                                  - text: ₹1,499
+                            - text: (82% off)
+                          - generic [ref=e1411]:
+                            - generic [ref=e1412]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1413]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1416]:
+                          - generic [ref=e1418]: FREE delivery Sat, 4 Jul on first order
+                          - generic [ref=e1420]: Or fastest delivery Fri, 3 Jul
+                        - button "Add to cart" [ref=e1435] [cursor=pointer]
+                - listitem [ref=e1438]:
+                  - generic [ref=e1444]:
+                    - link [ref=e1450] [cursor=pointer]:
+                      - /url: /TheGiftKart-Ultra-Hybrid-Shockproof-Protection-Transparent/dp/B0BG8S3P2G/ref=sr_1_8?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-8
+                      - img [ref=e1452]
+                    - generic [ref=e1455]:
+                      - link "TheGiftKart Ultra-Hybrid Crystal Clear Back Case Cover for iPhone 14 | Shockproof Design | Hard Back Cover Case for iPhone 14 (PC & TPU, Transparent)" [ref=e1457] [cursor=pointer]:
+                        - /url: /TheGiftKart-Ultra-Hybrid-Shockproof-Protection-Transparent/dp/B0BG8S3P2G/ref=sr_1_8?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-8
+                        - heading "TheGiftKart Ultra-Hybrid Crystal Clear Back Case Cover for iPhone 14 | Shockproof Design | Hard Back Cover Case for iPhone 14 (PC & TPU, Transparent)" [level=2] [ref=e1458]
+                      - generic [ref=e1459]:
+                        - generic [ref=e1460]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=e1462] [cursor=pointer]:
+                            - generic [ref=e1464]: 4.2 out of 5 stars
+                          - link "19,835 ratings" [ref=e1466] [cursor=pointer]:
+                            - /url: /TheGiftKart-Ultra-Hybrid-Shockproof-Protection-Transparent/dp/B0BG8S3P2G/ref=sr_1_8?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-8#customerReviews
+                            - text: (19.8K)
+                        - generic [ref=e1467]: 200+ bought in past month
+                      - generic [ref=e1470]:
+                        - generic [ref=e1471]:
+                          - generic [ref=e1473]:
+                            - generic [ref=e1474]: Price, product page
+                            - 'link "₹299 M.R.P: ₹999 M.R.P: ₹999" [ref=e1475] [cursor=pointer]':
+                              - /url: /TheGiftKart-Ultra-Hybrid-Shockproof-Protection-Transparent/dp/B0BG8S3P2G/ref=sr_1_8?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-8
+                              - generic [ref=e1476]:
+                                - generic [ref=e1477]: ₹299
+                                - generic [ref=e1478]: ₹299
+                              - generic [ref=e1479]: "M.R.P: ₹999"
+                              - generic [ref=e1480]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1481]:
+                                  - generic [ref=e1482]: ₹999
+                                  - text: ₹999
+                            - text: (70% off)
+                          - generic [ref=e1486]:
+                            - generic [ref=e1487]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1488]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1493]: FREE delivery Sun, 5 Jul on first order
+                        - button "Add to cart" [ref=e1508] [cursor=pointer]
+                - listitem [ref=e1511]:
+                  - generic [ref=e1517]:
+                    - link [ref=e1523] [cursor=pointer]:
+                      - /url: /TheGiftKart-Compatible-MagSafe-ShockProof-Frosted/dp/B0DJ7JMCJK/ref=sr_1_9?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-9
+                      - img [ref=e1525]
+                    - generic [ref=e1528]:
+                      - link "TheGiftKart Hybrid Back Cover Case for iPhone 15 / iPhone 14 | Built-in Stand | Shockproof Hard Case Cover for iPhone 15 / iPhone 14 (PC & TPU, Frosted Matte Back, MagSafe Compatible, Black Sides)" [ref=e1530] [cursor=pointer]:
+                        - /url: /TheGiftKart-Compatible-MagSafe-ShockProof-Frosted/dp/B0DJ7JMCJK/ref=sr_1_9?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-9
+                        - heading "TheGiftKart Hybrid Back Cover Case for iPhone 15 / iPhone 14 | Built-in Stand | Shockproof Hard Case Cover for iPhone 15 / iPhone 14 (PC & TPU, Frosted Matte Back, MagSafe Compatible, Black Sides)" [level=2] [ref=e1531]
+                      - generic [ref=e1532]:
+                        - generic [ref=e1533]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=e1535] [cursor=pointer]:
+                            - generic [ref=e1537]: 4.2 out of 5 stars
+                          - link "435 ratings" [ref=e1539] [cursor=pointer]:
+                            - /url: /TheGiftKart-Compatible-MagSafe-ShockProof-Frosted/dp/B0DJ7JMCJK/ref=sr_1_9?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-9#customerReviews
+                            - text: (435)
+                        - generic [ref=e1540]: 300+ bought in past month
+                      - generic [ref=e1543]:
+                        - generic [ref=e1544]:
+                          - generic [ref=e1546]:
+                            - generic [ref=e1547]: Price, product page
+                            - 'link "₹445 M.R.P: ₹999 M.R.P: ₹999" [ref=e1548] [cursor=pointer]':
+                              - /url: /TheGiftKart-Compatible-MagSafe-ShockProof-Frosted/dp/B0DJ7JMCJK/ref=sr_1_9?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-9
+                              - generic [ref=e1549]:
+                                - generic [ref=e1550]: ₹445
+                                - generic [ref=e1551]: ₹445
+                              - generic [ref=e1552]: "M.R.P: ₹999"
+                              - generic [ref=e1553]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1554]:
+                                  - generic [ref=e1555]: ₹999
+                                  - text: ₹999
+                            - text: (55% off)
+                          - generic [ref=e1559]:
+                            - generic [ref=e1560]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1561]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1564]:
+                          - generic [ref=e1566]: FREE delivery Fri, 3 Jul on first order
+                          - generic [ref=e1568]: Or fastest delivery Today
+                        - button "Add to cart" [ref=e1583] [cursor=pointer]
+                        - group "colours available" [ref=e1585]:
+                          - list [ref=e1586]:
+                            - generic [ref=e1587]:
+                              - listitem:
+                                - link "Mgsf Black":
+                                  - /url: /TheGiftKart-Compatible-MagSafe-ShockProof-Frosted/dp/B0DJ7JMCJK/ref=cs_sr_dp_1?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-9
+                            - generic [ref=e1590]:
+                              - listitem:
+                                - link "Blue":
+                                  - /url: /TheGiftKart-Compatible-MagSafe-ShockProof-Frosted/dp/B0GQHC1LKP/ref=cs_sr_dp_2?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-9
+                            - generic [ref=e1593]:
+                              - listitem:
+                                - link "Clear Back, Black Sides":
+                                  - /url: /TheGiftKart-Compatible-MagSafe-ShockProof-Frosted/dp/B0GV7NY8YJ/ref=cs_sr_dp_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-9
+                            - generic [ref=e1596]:
+                              - listitem:
+                                - link "Green":
+                                  - /url: /TheGiftKart-Compatible-MagSafe-ShockProof-Frosted/dp/B0GQHPJQBC/ref=cs_sr_dp_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-9
+                            - generic [ref=e1599]:
+                              - listitem:
+                                - link "Mgsf Clear":
+                                  - /url: /TheGiftKart-Compatible-MagSafe-ShockProof-Frosted/dp/B0DQL9TV55/ref=cs_sr_dp_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-9
+                - listitem [ref=e1604]:
+                  - generic [ref=e1610]:
+                    - link [ref=e1616] [cursor=pointer]:
+                      - /url: /Prolet-14-Transparent-Shockproof-Protective/dp/B0CJCF5PGV/ref=sr_1_10?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-10
+                      - img [ref=e1618]
+                    - generic [ref=e1621]:
+                      - link "Prolet Case Cover Compatible with iPhone 14 Silicone Case Cover Clear Transparent Shockproof Protective Phone Soft Silicone Slim Cover Compatible with iPhone 14 (Transparent)" [ref=e1623] [cursor=pointer]:
+                        - /url: /Prolet-14-Transparent-Shockproof-Protective/dp/B0CJCF5PGV/ref=sr_1_10?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-10
+                        - heading "Prolet Case Cover Compatible with iPhone 14 Silicone Case Cover Clear Transparent Shockproof Protective Phone Soft Silicone Slim Cover Compatible with iPhone 14 (Transparent)" [level=2] [ref=e1624]
+                      - generic [ref=e1625]:
+                        - generic [ref=e1626]:
+                          - text: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=e1628] [cursor=pointer]:
+                            - generic [ref=e1630]: 4.1 out of 5 stars
+                          - link "1,925 ratings" [ref=e1632] [cursor=pointer]:
+                            - /url: /Prolet-14-Transparent-Shockproof-Protective/dp/B0CJCF5PGV/ref=sr_1_10?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-10#customerReviews
+                            - text: (1.9K)
+                        - generic [ref=e1633]: 200+ bought in past month
+                      - generic [ref=e1636]:
+                        - generic [ref=e1637]:
+                          - generic [ref=e1639]:
+                            - generic [ref=e1640]: Price, product page
+                            - 'link "₹148 M.R.P: ₹999 M.R.P: ₹999" [ref=e1641] [cursor=pointer]':
+                              - /url: /Prolet-14-Transparent-Shockproof-Protective/dp/B0CJCF5PGV/ref=sr_1_10?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-10
+                              - generic [ref=e1642]:
+                                - generic [ref=e1643]: ₹148
+                                - generic [ref=e1644]: ₹148
+                              - generic [ref=e1645]: "M.R.P: ₹999"
+                              - generic [ref=e1646]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1647]:
+                                  - generic [ref=e1648]: ₹999
+                                  - text: ₹999
+                            - text: (85% off)
+                          - generic [ref=e1652]:
+                            - generic [ref=e1653]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1654]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1655]:
+                          - generic [ref=e1659]: FREE delivery Tue, 7 Jul on first order
+                          - generic "Only 2 left in stock (more on the way)." [ref=e1661]
+                        - button "Add to cart" [ref=e1676] [cursor=pointer]
+                - listitem [ref=e1679]:
+                  - generic [ref=e1687]:
+                    - generic [ref=e1689]:
+                      - group "Best sellerin Mobile Basic Cases" [ref=e1695]:
+                        - generic "Best seller" [ref=e1697]
+                      - link [ref=e1701] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9tdGY6MzAwNzg3NDM5NTM3MDMyOjowOjo&url=%2FYATWIN-Silicone-iPhone-14-Soft-Touch%2Fdp%2FB0DT43V2BZ%2Fref%3Dsr_1_11_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-11-spons%26aref%3DC0qCN2nz81%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=C0qCN2nz81&sp_cr=ZAZ
+                        - img [ref=e1703]
+                    - generic [ref=e1706]:
+                      - generic [ref=e1707]:
+                        - button "View Sponsored information or leave ad feedback" [ref=e1710] [cursor=pointer]:
+                          - generic [ref=e1711]: Sponsored
+                        - link "Sponsored Ad - YATWIN Silicone Back Case for iPhone 14, Soft-Touch Phone Back Cover for Apple iPhone 14 - Red" [ref=e1713] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9tdGY6MzAwNzg3NDM5NTM3MDMyOjowOjo&url=%2FYATWIN-Silicone-iPhone-14-Soft-Touch%2Fdp%2FB0DT43V2BZ%2Fref%3Dsr_1_11_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-11-spons%26aref%3DC0qCN2nz81%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=C0qCN2nz81&sp_cr=ZAZ
+                          - heading "Sponsored Ad - YATWIN Silicone Back Case for iPhone 14, Soft-Touch Phone Back Cover for Apple iPhone 14 - Red" [level=2] [ref=e1714]: YATWIN Silicone Back Case for iPhone 14, Soft-Touch Phone Back Cover for Apple iPhone 14 - Red
+                      - generic [ref=e1716]:
+                        - text: "4.0"
+                        - button "4.0 out of 5 stars, rating details" [ref=e1718] [cursor=pointer]:
+                          - generic [ref=e1720]: 4.0 out of 5 stars
+                        - link "4,879 ratings" [ref=e1722] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9tdGY6MzAwNzg3NDM5NTM3MDMyOjowOjo&url=%2FYATWIN-Silicone-iPhone-14-Soft-Touch%2Fdp%2FB0DT43V2BZ%2Fref%3Dsr_1_11_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-11-spons%26aref%3DC0qCN2nz81%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=C0qCN2nz81&sp_cr=ZAZ#customerReviews
+                          - text: (4.8K)
+                      - generic [ref=e1725]:
+                        - generic [ref=e1726]:
+                          - generic [ref=e1728]:
+                            - generic [ref=e1729]: Price, product page
+                            - 'link "₹331 M.R.P: ₹450 M.R.P: ₹450" [ref=e1730] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9tdGY6MzAwNzg3NDM5NTM3MDMyOjowOjo&url=%2FYATWIN-Silicone-iPhone-14-Soft-Touch%2Fdp%2FB0DT43V2BZ%2Fref%3Dsr_1_11_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-11-spons%26aref%3DC0qCN2nz81%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=C0qCN2nz81&sp_cr=ZAZ
+                              - generic [ref=e1731]:
+                                - generic [ref=e1732]: ₹331
+                                - generic [ref=e1733]: ₹331
+                              - generic [ref=e1734]: "M.R.P: ₹450"
+                              - generic [ref=e1735]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1736]:
+                                  - generic [ref=e1737]: ₹450
+                                  - text: ₹450
+                            - text: (26% off)
+                          - generic [ref=e1741]:
+                            - generic [ref=e1742]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1743]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1746]:
+                          - generic [ref=e1748]: FREE delivery Sat, 4 Jul on first order
+                          - generic [ref=e1750]: Or fastest delivery Fri, 3 Jul
+                        - button "Add to cart" [ref=e1765] [cursor=pointer]
+                        - group "colours available" [ref=e1767]:
+                          - list
+                          - link "+16 other colors/patterns" [ref=e1769] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9tdGY6MzAwNzg3NDM5NTM3MDMyOjowOjo&url=%2FYATWIN-Silicone-iPhone-14-Soft-Touch%2Fdp%2FB0DT43V2BZ%2Fref%3Dsr_1_11_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-11-spons%26aref%3DC0qCN2nz81%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=C0qCN2nz81&sp_cr=ZAZ
+                - listitem [ref=e1772]:
+                  - generic [ref=e1780]:
+                    - link [ref=e1786] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9tdGY6MzAxMTMyNzU0MTM4NjMyOjowOjo&url=%2FSEJU-STORE-Protective-AstroShieldTM-Shockproof%2Fdp%2FB0H2QXP3P8%2Fref%3Dsr_1_12_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-12-spons%26aref%3Dma9qv5oOq6%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=ma9qv5oOq6&sp_cr=ZAZ
+                      - img [ref=e1788]
+                    - generic [ref=e1791]:
+                      - generic [ref=e1792]:
+                        - button "View Sponsored information or leave ad feedback" [ref=e1795] [cursor=pointer]:
+                          - generic [ref=e1796]: Sponsored
+                        - link "Sponsored Ad - Cosmic Silicone Astronaut Case for iPhone 14, Cute Soft Touch Designer Protective Cover, AstroShield™ Shockproof Defense with Matte Anti-Slip Grip | Lunar Pearl" [ref=e1798] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9tdGY6MzAxMTMyNzU0MTM4NjMyOjowOjo&url=%2FSEJU-STORE-Protective-AstroShieldTM-Shockproof%2Fdp%2FB0H2QXP3P8%2Fref%3Dsr_1_12_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-12-spons%26aref%3Dma9qv5oOq6%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=ma9qv5oOq6&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Cosmic Silicone Astronaut Case for iPhone 14, Cute Soft Touch Designer Protective Cover, AstroShield™ Shockproof Defense with Matte Anti-Slip Grip | Lunar Pearl" [level=2] [ref=e1799]: Cosmic Silicone Astronaut Case for iPhone 14, Cute Soft Touch Designer Protective Cover, AstroShield™ Shockproof Defense with Matte Anti-Slip Grip | Lunar Pearl
+                      - generic [ref=e1801]:
+                        - text: "5.0"
+                        - button "5.0 out of 5 stars, rating details" [ref=e1803] [cursor=pointer]:
+                          - generic [ref=e1805]: 5.0 out of 5 stars
+                        - link "3 ratings" [ref=e1807] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9tdGY6MzAxMTMyNzU0MTM4NjMyOjowOjo&url=%2FSEJU-STORE-Protective-AstroShieldTM-Shockproof%2Fdp%2FB0H2QXP3P8%2Fref%3Dsr_1_12_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-12-spons%26aref%3Dma9qv5oOq6%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=ma9qv5oOq6&sp_cr=ZAZ#customerReviews
+                          - text: (3)
+                      - generic [ref=e1810]:
+                        - generic [ref=e1811]:
+                          - generic [ref=e1813]:
+                            - generic [ref=e1814]: Price, product page
+                            - 'link "₹397 M.R.P: ₹999 M.R.P: ₹999" [ref=e1815] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9tdGY6MzAxMTMyNzU0MTM4NjMyOjowOjo&url=%2FSEJU-STORE-Protective-AstroShieldTM-Shockproof%2Fdp%2FB0H2QXP3P8%2Fref%3Dsr_1_12_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-12-spons%26aref%3Dma9qv5oOq6%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=ma9qv5oOq6&sp_cr=ZAZ
+                              - generic [ref=e1816]:
+                                - generic [ref=e1817]: ₹397
+                                - generic [ref=e1818]: ₹397
+                              - generic [ref=e1819]: "M.R.P: ₹999"
+                              - generic [ref=e1820]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1821]:
+                                  - generic [ref=e1822]: ₹999
+                                  - text: ₹999
+                            - text: (60% off)
+                          - generic [ref=e1826]:
+                            - generic [ref=e1827]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1828]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1833]: FREE delivery Sat, 4 Jul on first order
+                        - button "Add to cart" [ref=e1848] [cursor=pointer]
+                        - group "colours available" [ref=e1850]:
+                          - list
+                          - link "+4 other colors/patterns" [ref=e1852] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9tdGY6MzAxMTMyNzU0MTM4NjMyOjowOjo&url=%2FSEJU-STORE-Protective-AstroShieldTM-Shockproof%2Fdp%2FB0H2QXP3P8%2Fref%3Dsr_1_12_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-12-spons%26aref%3Dma9qv5oOq6%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=ma9qv5oOq6&sp_cr=ZAZ
+                - listitem [ref=e1855]:
+                  - generic [ref=e1861]:
+                    - link [ref=e1867] [cursor=pointer]:
+                      - /url: /amazon-basics-iPhone-14-Anti-Scratch/dp/B0GJ78CT5T/ref=sr_1_13?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-13
+                      - img [ref=e1869]
+                    - generic [ref=e1872]:
+                      - link "amazon basics Premium Mag-Safe Case for iPhone 14 | Shockproof & Anti-Scratch Cover | Soft Silicone with Wireless Charging | Camera Lens Guard - Gray" [ref=e1874] [cursor=pointer]:
+                        - /url: /amazon-basics-iPhone-14-Anti-Scratch/dp/B0GJ78CT5T/ref=sr_1_13?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-13
+                        - heading "amazon basics Premium Mag-Safe Case for iPhone 14 | Shockproof & Anti-Scratch Cover | Soft Silicone with Wireless Charging | Camera Lens Guard - Gray" [level=2] [ref=e1875]
+                      - generic [ref=e1876]:
+                        - generic [ref=e1877]:
+                          - text: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=e1879] [cursor=pointer]:
+                            - generic [ref=e1881]: 4.1 out of 5 stars
+                          - link "8 ratings" [ref=e1883] [cursor=pointer]:
+                            - /url: /amazon-basics-iPhone-14-Anti-Scratch/dp/B0GJ78CT5T/ref=sr_1_13?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-13#customerReviews
+                            - text: (8)
+                        - generic [ref=e1884]: 50+ bought in past month
+                      - generic [ref=e1887]:
+                        - generic [ref=e1888]:
+                          - link "Limited time deal" [ref=e1890] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e1893]: Limited time deal
+                          - generic [ref=e1895]:
+                            - generic [ref=e1896]: Price, product page
+                            - 'link "₹249 M.R.P: ₹899 M.R.P: ₹899" [ref=e1897] [cursor=pointer]':
+                              - /url: /amazon-basics-iPhone-14-Anti-Scratch/dp/B0GJ78CT5T/ref=sr_1_13?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-13
+                              - generic [ref=e1898]:
+                                - generic [ref=e1899]: ₹249
+                                - generic [ref=e1900]: ₹249
+                              - generic [ref=e1901]: "M.R.P: ₹899"
+                              - generic [ref=e1902]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1903]:
+                                  - generic [ref=e1904]: ₹899
+                                  - text: ₹899
+                            - text: (72% off)
+                          - generic [ref=e1908]:
+                            - generic [ref=e1909]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1910]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1915]: FREE delivery Tue, 7 Jul on first order
+                        - button "Add to cart" [ref=e1930] [cursor=pointer]
+                        - group "colours available" [ref=e1932]:
+                          - list [ref=e1933]:
+                            - generic [ref=e1934]:
+                              - listitem:
+                                - link "Gray":
+                                  - /url: /amazon-basics-iPhone-14-Anti-Scratch/dp/B0GJ78CT5T/ref=cs_sr_dp_1?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-13
+                            - generic [ref=e1937]:
+                              - listitem:
+                                - link "Blue":
+                                  - /url: /amazon-basics-iPhone-14-Anti-Scratch/dp/B0GJ6VP73F/ref=cs_sr_dp_2?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-13
+                - listitem [ref=e1942]:
+                  - generic [ref=e1948]:
+                    - link [ref=e1954] [cursor=pointer]:
+                      - /url: /Compatible-Protective-Shockproof-Anti-Scratch-Microfiber/dp/B0G5M76HCF/ref=sr_1_14?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-14
+                      - img [ref=e1956]
+                    - generic [ref=e1959]:
+                      - link "DIZORO® Compatible with iPhone 14 Case, Liquid Silicone Case, Full Body Protective Cover, Shockproof, Slim Phone Case, Anti-Scratch Soft Microfiber Lining, 6.1 inch - (Lilac)" [ref=e1961] [cursor=pointer]:
+                        - /url: /Compatible-Protective-Shockproof-Anti-Scratch-Microfiber/dp/B0G5M76HCF/ref=sr_1_14?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-14
+                        - heading "DIZORO® Compatible with iPhone 14 Case, Liquid Silicone Case, Full Body Protective Cover, Shockproof, Slim Phone Case, Anti-Scratch Soft Microfiber Lining, 6.1 inch - (Lilac)" [level=2] [ref=e1962]
+                      - generic [ref=e1963]:
+                        - generic [ref=e1964]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=e1966] [cursor=pointer]:
+                            - generic [ref=e1968]: 4.0 out of 5 stars
+                          - link "293 ratings" [ref=e1970] [cursor=pointer]:
+                            - /url: /Compatible-Protective-Shockproof-Anti-Scratch-Microfiber/dp/B0G5M76HCF/ref=sr_1_14?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-14#customerReviews
+                            - text: (293)
+                        - generic [ref=e1971]: 50+ bought in past month
+                      - generic [ref=e1974]:
+                        - generic [ref=e1975]:
+                          - link "Limited time deal" [ref=e1977] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e1980]: Limited time deal
+                          - generic [ref=e1982]:
+                            - generic [ref=e1983]: Price, product page
+                            - 'link "₹275 M.R.P: ₹899 M.R.P: ₹899" [ref=e1984] [cursor=pointer]':
+                              - /url: /Compatible-Protective-Shockproof-Anti-Scratch-Microfiber/dp/B0G5M76HCF/ref=sr_1_14?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-14
+                              - generic [ref=e1985]:
+                                - generic [ref=e1986]: ₹275
+                                - generic [ref=e1987]: ₹275
+                              - generic [ref=e1988]: "M.R.P: ₹899"
+                              - generic [ref=e1989]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1990]:
+                                  - generic [ref=e1991]: ₹899
+                                  - text: ₹899
+                            - text: (69% off)
+                          - generic [ref=e1994]:
+                            - generic [ref=e1995]: You pay ₹266.75
+                            - text: with coupon
+                        - generic [ref=e2000]: FREE delivery Sat, 4 Jul on first order
+                        - button "Add to cart" [ref=e2015] [cursor=pointer]
+                        - group "colours available" [ref=e2017]:
+                          - list [ref=e2018]:
+                            - generic [ref=e2019]:
+                              - listitem:
+                                - link "LILAC CANDY":
+                                  - /url: /Compatible-Protective-Shockproof-Anti-Scratch-Microfiber/dp/B0G5M76HCF/ref=cs_sr_dp_1?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-14
+                            - generic [ref=e2022]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /Compatible-Protective-Shockproof-Anti-Scratch-Microfiber/dp/B0DM1FF3FN/ref=cs_sr_dp_2?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-14
+                            - generic [ref=e2025]:
+                              - listitem:
+                                - link "Blue.":
+                                  - /url: /Compatible-Protective-Shockproof-Anti-Scratch-Microfiber/dp/B0DM1G1MLD/ref=cs_sr_dp_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-14
+                            - generic [ref=e2028]:
+                              - listitem:
+                                - link "DEEP CANDY":
+                                  - /url: /Compatible-Protective-Shockproof-Anti-Scratch-Microfiber/dp/B0G6F7K6W7/ref=cs_sr_dp_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-14
+                            - generic [ref=e2031]:
+                              - listitem:
+                                - link "Ice Blue":
+                                  - /url: /Compatible-Protective-Shockproof-Anti-Scratch-Microfiber/dp/B0DRDNNPS4/ref=cs_sr_dp_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-14
+                            - generic [ref=e2034]:
+                              - listitem:
+                                - link "L-GREY CANDY":
+                                  - /url: /Compatible-Protective-Shockproof-Anti-Scratch-Microfiber/dp/B0GGBBS4FP/ref=cs_sr_dp_6?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-14
+                          - link "+21 other colors/patterns" [ref=e2038] [cursor=pointer]:
+                            - /url: /Compatible-Protective-Shockproof-Anti-Scratch-Microfiber/dp/B0G5M76HCF/ref=cs_sr_dp_n?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-14
+                            - text: "+21"
+                - listitem [ref=e2041]:
+                  - generic [ref=e2047]:
+                    - generic [ref=e2049]:
+                      - group "Best sellerin Mobile Basic Cases" [ref=e2055]:
+                        - generic "Best seller" [ref=e2057]
+                      - link [ref=e2061] [cursor=pointer]:
+                        - /url: /YATWIN-Silicone-iPhone-14-Soft-Touch/dp/B0DT459TZX/ref=sr_1_15?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-15
+                        - img [ref=e2063]
+                    - generic [ref=e2066]:
+                      - link "YATWIN Silicone Back Case for iPhone 14, Soft-Touch Phone Back Cover for Apple iPhone 14 - Dark Blue" [ref=e2068] [cursor=pointer]:
+                        - /url: /YATWIN-Silicone-iPhone-14-Soft-Touch/dp/B0DT459TZX/ref=sr_1_15?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-15
+                        - heading "YATWIN Silicone Back Case for iPhone 14, Soft-Touch Phone Back Cover for Apple iPhone 14 - Dark Blue" [level=2] [ref=e2069]
+                      - generic [ref=e2070]:
+                        - generic [ref=e2071]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=e2073] [cursor=pointer]:
+                            - generic [ref=e2075]: 4.0 out of 5 stars
+                          - link "4,879 ratings" [ref=e2077] [cursor=pointer]:
+                            - /url: /YATWIN-Silicone-iPhone-14-Soft-Touch/dp/B0DT459TZX/ref=sr_1_15?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-15#customerReviews
+                            - text: (4.8K)
+                        - generic [ref=e2078]: 100+ bought in past month
+                      - generic [ref=e2081]:
+                        - generic [ref=e2082]:
+                          - generic [ref=e2084]:
+                            - generic [ref=e2085]: Price, product page
+                            - 'link "₹331 M.R.P: ₹450 M.R.P: ₹450" [ref=e2086] [cursor=pointer]':
+                              - /url: /YATWIN-Silicone-iPhone-14-Soft-Touch/dp/B0DT459TZX/ref=sr_1_15?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-15
+                              - generic [ref=e2087]:
+                                - generic [ref=e2088]: ₹331
+                                - generic [ref=e2089]: ₹331
+                              - generic [ref=e2090]: "M.R.P: ₹450"
+                              - generic [ref=e2091]:
+                                - text: "M.R.P:"
+                                - generic [ref=e2092]:
+                                  - generic [ref=e2093]: ₹450
+                                  - text: ₹450
+                            - text: (26% off)
+                          - generic [ref=e2097]:
+                            - generic [ref=e2098]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e2099]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e2102]:
+                          - generic [ref=e2104]: FREE delivery Sat, 4 Jul on first order
+                          - generic [ref=e2106]: Or fastest delivery Fri, 3 Jul
+                        - button "Add to cart" [ref=e2121] [cursor=pointer]
+                        - group "colours available" [ref=e2123]:
+                          - list [ref=e2124]:
+                            - generic [ref=e2125]:
+                              - listitem:
+                                - link "DarkBlue":
+                                  - /url: /YATWIN-Silicone-iPhone-14-Soft-Touch/dp/B0DT459TZX/ref=cs_sr_dp_1?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-15
+                            - generic [ref=e2128]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /YATWIN-Silicone-iPhone-14-Soft-Touch/dp/B0DT45JBWG/ref=cs_sr_dp_2?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-15
+                            - generic [ref=e2131]:
+                              - listitem:
+                                - link "DarkGreen":
+                                  - /url: /YATWIN-Silicone-iPhone-14-Soft-Touch/dp/B0DT43JRYG/ref=cs_sr_dp_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-15
+                            - generic [ref=e2134]:
+                              - listitem:
+                                - 'link "ERROR: #N/A"':
+                                  - /url: /YATWIN-Silicone-iPhone-14-Soft-Touch/dp/B0F21GDX85/ref=cs_sr_dp_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-15
+                            - generic [ref=e2137]:
+                              - listitem:
+                                - link "LavenderGrey":
+                                  - /url: /YATWIN-Silicone-iPhone-14-Soft-Touch/dp/B0DT458X62/ref=cs_sr_dp_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-15
+                            - generic [ref=e2140]:
+                              - listitem:
+                                - link "Light Cyan":
+                                  - /url: /YATWIN-Silicone-iPhone-14-Soft-Touch/dp/B0DT43QWLT/ref=cs_sr_dp_6?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-15
+                          - link "+11 other colors/patterns" [ref=e2144] [cursor=pointer]:
+                            - /url: /YATWIN-Silicone-iPhone-14-Soft-Touch/dp/B0DT459TZX/ref=cs_sr_dp_n?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-15
+                            - text: "+11"
+                - listitem [ref=e2147]:
+                  - generic [ref=e2153]:
+                    - link [ref=e2159] [cursor=pointer]:
+                      - /url: /amazon-basics-iPhone-13-Compatible/dp/B0DTPV6KCQ/ref=sr_1_16?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-16
+                      - img [ref=e2161]
+                    - generic [ref=e2164]:
+                      - link "amazon basics Luxury Paper Thin Case Cover for iPhone 13 / iPhone 14 | Matte Finish | Compatible with magsafe | (Blue, iPhone 13 / iPhone 14)" [ref=e2166] [cursor=pointer]:
+                        - /url: /amazon-basics-iPhone-13-Compatible/dp/B0DTPV6KCQ/ref=sr_1_16?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-16
+                        - heading "amazon basics Luxury Paper Thin Case Cover for iPhone 13 / iPhone 14 | Matte Finish | Compatible with magsafe | (Blue, iPhone 13 / iPhone 14)" [level=2] [ref=e2167]
+                      - generic [ref=e2168]:
+                        - generic [ref=e2169]:
+                          - text: "3.5"
+                          - button "3.5 out of 5 stars, rating details" [ref=e2171] [cursor=pointer]:
+                            - generic [ref=e2173]: 3.5 out of 5 stars
+                          - link "499 ratings" [ref=e2175] [cursor=pointer]:
+                            - /url: /amazon-basics-iPhone-13-Compatible/dp/B0DTPV6KCQ/ref=sr_1_16?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-16#customerReviews
+                            - text: (499)
+                        - generic [ref=e2176]: 600+ bought in past month
+                      - generic [ref=e2179]:
+                        - generic [ref=e2180]:
+                          - link "Limited time deal" [ref=e2182] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e2185]: Limited time deal
+                          - generic [ref=e2187]:
+                            - generic [ref=e2188]: Price, product page
+                            - 'link "₹249 M.R.P: ₹799 M.R.P: ₹799" [ref=e2189] [cursor=pointer]':
+                              - /url: /amazon-basics-iPhone-13-Compatible/dp/B0DTPV6KCQ/ref=sr_1_16?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-16
+                              - generic [ref=e2190]:
+                                - generic [ref=e2191]: ₹249
+                                - generic [ref=e2192]: ₹249
+                              - generic [ref=e2193]: "M.R.P: ₹799"
+                              - generic [ref=e2194]:
+                                - text: "M.R.P:"
+                                - generic [ref=e2195]:
+                                  - generic [ref=e2196]: ₹799
+                                  - text: ₹799
+                            - text: (69% off)
+                          - generic [ref=e2200]:
+                            - generic [ref=e2201]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e2202]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e2205]:
+                          - generic [ref=e2207]: FREE delivery Fri, 3 Jul on first order
+                          - generic [ref=e2209]: Or fastest delivery Today
+                        - button "Add to cart" [ref=e2224] [cursor=pointer]
+                - listitem [ref=e2227]:
+                  - generic [ref=e2233]:
+                    - link [ref=e2239] [cursor=pointer]:
+                      - /url: /amazon-basics-Compatible-iPhone-14/dp/B0GZKQRKYC/ref=sr_1_17?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-17
+                      - img [ref=e2241]
+                    - generic [ref=e2244]:
+                      - link "amazon basics Luxury MagSafe Compatible Leather Texture Back Cover for iPhone 14 | Raised Camera Protection | Slim Fit Shockproof Case with Metallic Accents (Gray)" [ref=e2246] [cursor=pointer]:
+                        - /url: /amazon-basics-Compatible-iPhone-14/dp/B0GZKQRKYC/ref=sr_1_17?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-17
+                        - heading "amazon basics Luxury MagSafe Compatible Leather Texture Back Cover for iPhone 14 | Raised Camera Protection | Slim Fit Shockproof Case with Metallic Accents (Gray)" [level=2] [ref=e2247]
+                      - generic [ref=e2249]:
+                        - text: "3.3"
+                        - button "3.3 out of 5 stars, rating details" [ref=e2251] [cursor=pointer]:
+                          - generic [ref=e2253]: 3.3 out of 5 stars
+                        - link "10 ratings" [ref=e2255] [cursor=pointer]:
+                          - /url: /amazon-basics-Compatible-iPhone-14/dp/B0GZKQRKYC/ref=sr_1_17?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-17#customerReviews
+                          - text: (10)
+                      - generic [ref=e2258]:
+                        - generic [ref=e2259]:
+                          - generic [ref=e2261]:
+                            - generic [ref=e2262]: Price, product page
+                            - 'link "₹349 M.R.P: ₹999 M.R.P: ₹999" [ref=e2263] [cursor=pointer]':
+                              - /url: /amazon-basics-Compatible-iPhone-14/dp/B0GZKQRKYC/ref=sr_1_17?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-17
+                              - generic [ref=e2264]:
+                                - generic [ref=e2265]: ₹349
+                                - generic [ref=e2266]: ₹349
+                              - generic [ref=e2267]: "M.R.P: ₹999"
+                              - generic [ref=e2268]:
+                                - text: "M.R.P:"
+                                - generic [ref=e2269]:
+                                  - generic [ref=e2270]: ₹999
+                                  - text: ₹999
+                            - text: (65% off)
+                          - generic [ref=e2274]:
+                            - generic [ref=e2275]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e2276]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e2281]: FREE delivery Tue, 7 Jul on first order
+                        - button "Add to cart" [ref=e2296] [cursor=pointer]
+                        - group "colours available" [ref=e2298]:
+                          - list [ref=e2299]:
+                            - generic [ref=e2300]:
+                              - listitem:
+                                - link "Gray":
+                                  - /url: /amazon-basics-Compatible-iPhone-14/dp/B0GZKQRKYC/ref=cs_sr_dp_1?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-17
+                            - generic [ref=e2303]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /amazon-basics-Compatible-iPhone-14/dp/B0GT49W7RP/ref=cs_sr_dp_2?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-17
+                            - generic [ref=e2306]:
+                              - listitem:
+                                - link "Light Blue":
+                                  - /url: /amazon-basics-Compatible-iPhone-14/dp/B0GZKS5TV3/ref=cs_sr_dp_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-17
+                            - generic [ref=e2309]:
+                              - listitem:
+                                - link "Orange":
+                                  - /url: /amazon-basics-Compatible-iPhone-14/dp/B0GZKSJ6ZF/ref=cs_sr_dp_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-17
+                            - generic [ref=e2312]:
+                              - listitem:
+                                - link "Pink":
+                                  - /url: /amazon-basics-Compatible-iPhone-14/dp/B0GT4B3MNH/ref=cs_sr_dp_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-17
+                            - generic [ref=e2315]:
+                              - listitem:
+                                - link "Purple":
+                                  - /url: /amazon-basics-Compatible-iPhone-14/dp/B0GZKL5YTX/ref=cs_sr_dp_6?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-17
+                          - link "+1 other color/pattern" [ref=e2319] [cursor=pointer]:
+                            - /url: /amazon-basics-Compatible-iPhone-14/dp/B0GZKQRKYC/ref=cs_sr_dp_n?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-17
+                            - text: "+1"
+                - listitem [ref=e2322]:
+                  - generic [ref=e2328]:
+                    - link [ref=e2334] [cursor=pointer]:
+                      - /url: /Zapcase-iPhone-Compatible-Scratch-Resistant-Sierra/dp/B0BYNT39W8/ref=sr_1_18?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-18
+                      - img [ref=e2336]
+                    - generic [ref=e2339]:
+                      - link "Zapcase Back Case Cover for iPhone 14 | Compatible for iPhone 14 Back Cover | Scratch-Resistant Back Cover | Sierra Blue" [ref=e2341] [cursor=pointer]:
+                        - /url: /Zapcase-iPhone-Compatible-Scratch-Resistant-Sierra/dp/B0BYNT39W8/ref=sr_1_18?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-18
+                        - heading "Zapcase Back Case Cover for iPhone 14 | Compatible for iPhone 14 Back Cover | Scratch-Resistant Back Cover | Sierra Blue" [level=2] [ref=e2342]
+                      - generic [ref=e2343]:
+                        - generic [ref=e2344]:
+                          - text: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=e2346] [cursor=pointer]:
+                            - generic [ref=e2348]: 4.1 out of 5 stars
+                          - link "835 ratings" [ref=e2350] [cursor=pointer]:
+                            - /url: /Zapcase-iPhone-Compatible-Scratch-Resistant-Sierra/dp/B0BYNT39W8/ref=sr_1_18?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-18#customerReviews
+                            - text: (835)
+                        - generic [ref=e2351]: 50+ bought in past month
+                      - generic [ref=e2354]:
+                        - generic [ref=e2355]:
+                          - link "Ends in 11:17:56" [ref=e2357] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e2360]: Ends in 11:17:56
+                          - generic [ref=e2362]:
+                            - generic [ref=e2363]: Price, product page
+                            - 'link "₹278 M.R.P: ₹899 M.R.P: ₹899" [ref=e2364] [cursor=pointer]':
+                              - /url: /Zapcase-iPhone-Compatible-Scratch-Resistant-Sierra/dp/B0BYNT39W8/ref=sr_1_18?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-18
+                              - generic [ref=e2365]:
+                                - generic [ref=e2366]: ₹278
+                                - generic [ref=e2367]: ₹278
+                              - generic [ref=e2368]: "M.R.P: ₹899"
+                              - generic [ref=e2369]:
+                                - text: "M.R.P:"
+                                - generic [ref=e2370]:
+                                  - generic [ref=e2371]: ₹899
+                                  - text: ₹899
+                            - text: (69% off)
+                          - generic [ref=e2375]:
+                            - generic [ref=e2376]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e2377]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e2380]:
+                          - generic [ref=e2382]: FREE delivery Sat, 4 Jul on first order
+                          - generic [ref=e2384]: Or fastest delivery Fri, 3 Jul
+                        - button "Add to cart" [ref=e2399] [cursor=pointer]
+                        - group "colours available" [ref=e2401]:
+                          - list [ref=e2402]:
+                            - generic [ref=e2403]:
+                              - listitem:
+                                - link "MagSafe_Sierra Blue":
+                                  - /url: /Zapcase-iPhone-Compatible-Scratch-Resistant-Sierra/dp/B0BYNT39W8/ref=cs_sr_dp_1?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-18
+                            - generic [ref=e2406]:
+                              - listitem:
+                                - link "MagSafe_Black":
+                                  - /url: /Zapcase-iPhone-Compatible-Scratch-Resistant-Sierra/dp/B0BYNRKTSK/ref=cs_sr_dp_2?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-18
+                            - generic [ref=e2409]:
+                              - listitem:
+                                - link "MagSafe_Forest Green":
+                                  - /url: /Zapcase-iPhone-Compatible-Scratch-Resistant-Sierra/dp/B0BYNQ9TBL/ref=cs_sr_dp_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-18
+                            - generic [ref=e2412]:
+                              - listitem:
+                                - link "MagSafe_Navy Blue":
+                                  - /url: /Zapcase-iPhone-Compatible-Scratch-Resistant-Sierra/dp/B0BYNX736T/ref=cs_sr_dp_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-18
+                            - generic [ref=e2415]:
+                              - listitem:
+                                - link "MagSafe_Wine Red":
+                                  - /url: /Zapcase-iPhone-Compatible-Scratch-Resistant-Sierra/dp/B0BYNRHDVQ/ref=cs_sr_dp_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-18
+                            - generic [ref=e2418]:
+                              - listitem:
+                                - link "Magic_Black":
+                                  - /url: /Zapcase-iPhone-Compatible-Scratch-Resistant-Sierra/dp/B0BFWVR9PG/ref=cs_sr_dp_6?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-18
+                          - link "+6 other colors/patterns" [ref=e2422] [cursor=pointer]:
+                            - /url: /Zapcase-iPhone-Compatible-Scratch-Resistant-Sierra/dp/B0BYNT39W8/ref=cs_sr_dp_n?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-18
+                            - text: "+6"
+                - listitem [ref=e2425]:
+                  - generic [ref=e2431]:
+                    - link [ref=e2437] [cursor=pointer]:
+                      - /url: /Spigen-Hybrid-Compatible-iPhone-Carbonate/dp/B0BG6MMNX5/ref=sr_1_19?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-19
+                      - img [ref=e2439]
+                    - generic [ref=e2442]:
+                      - link "Spigen Ultra Hybrid Back Cover Case for iPhone 14, Durable Hybrid Structure, Air Cushion Technology - Polycarbonate + TPU | Sierra Blue" [ref=e2444] [cursor=pointer]:
+                        - /url: /Spigen-Hybrid-Compatible-iPhone-Carbonate/dp/B0BG6MMNX5/ref=sr_1_19?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-19
+                        - heading "Spigen Ultra Hybrid Back Cover Case for iPhone 14, Durable Hybrid Structure, Air Cushion Technology - Polycarbonate + TPU | Sierra Blue" [level=2] [ref=e2445]
+                      - generic [ref=e2446]:
+                        - generic [ref=e2447]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=e2449] [cursor=pointer]:
+                            - generic [ref=e2451]: 4.2 out of 5 stars
+                          - link "8,904 ratings" [ref=e2453] [cursor=pointer]:
+                            - /url: /Spigen-Hybrid-Compatible-iPhone-Carbonate/dp/B0BG6MMNX5/ref=sr_1_19?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-19#customerReviews
+                            - text: (8.9K)
+                        - generic [ref=e2454]: 50+ bought in past month
+                      - generic [ref=e2457]:
+                        - generic [ref=e2458]:
+                          - link "Limited time deal" [ref=e2460] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e2463]: Limited time deal
+                          - generic [ref=e2465]:
+                            - generic [ref=e2466]: Price, product page
+                            - 'link "₹999 M.R.P: ₹2,599 M.R.P: ₹2,599" [ref=e2467] [cursor=pointer]':
+                              - /url: /Spigen-Hybrid-Compatible-iPhone-Carbonate/dp/B0BG6MMNX5/ref=sr_1_19?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-19
+                              - generic [ref=e2468]:
+                                - generic [ref=e2469]: ₹999
+                                - generic [ref=e2470]: ₹999
+                              - generic [ref=e2471]: "M.R.P: ₹2,599"
+                              - generic [ref=e2472]:
+                                - text: "M.R.P:"
+                                - generic [ref=e2473]:
+                                  - generic [ref=e2474]: ₹2,599
+                                  - text: ₹2,599
+                            - text: (62% off)
+                          - generic [ref=e2478]:
+                            - generic [ref=e2479]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e2480]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e2483]:
+                          - generic [ref=e2485]: FREE delivery Sat, 4 Jul
+                          - generic [ref=e2487]: Or fastest delivery Fri, 3 Jul
+                        - button "Add to cart" [ref=e2502] [cursor=pointer]
+                        - group "colours available" [ref=e2504]:
+                          - list [ref=e2505]:
+                            - generic [ref=e2506]:
+                              - listitem:
+                                - link "Sierra Blue":
+                                  - /url: /Spigen-Hybrid-Compatible-iPhone-Carbonate/dp/B0BG6MMNX5/ref=cs_sr_dp_1?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-19
+                            - generic [ref=e2509]:
+                              - listitem:
+                                - link "Crystal Clear":
+                                  - /url: /Spigen-Hybrid-Compatible-iPhone-Carbonate/dp/B0B1NTZMK6/ref=cs_sr_dp_2?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-19
+                            - generic [ref=e2512]:
+                              - listitem:
+                                - link "Frost Black":
+                                  - /url: /Spigen-Hybrid-Compatible-iPhone-Carbonate/dp/B0B1PGVJSQ/ref=cs_sr_dp_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-19
+                            - generic [ref=e2515]:
+                              - listitem:
+                                - link "Frost Clear":
+                                  - /url: /Spigen-Hybrid-Compatible-iPhone-Carbonate/dp/B0B1PHCRPJ/ref=cs_sr_dp_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-19
+                            - generic [ref=e2518]:
+                              - listitem:
+                                - link "Matte Black":
+                                  - /url: /Spigen-Hybrid-Compatible-iPhone-Carbonate/dp/B0B1PGZX2L/ref=cs_sr_dp_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-19
+                - listitem [ref=e2523]:
+                  - generic [ref=e2529]:
+                    - link [ref=e2535] [cursor=pointer]:
+                      - /url: /amazon-basics-iPhone-14-Translucent/dp/B0GZKQTLPL/ref=sr_1_20?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-20
+                      - img [ref=e2537]
+                    - generic [ref=e2540]:
+                      - link "amazon basics Frosted Matte Case for iPhone 14 | Built-in Flip-Out Camera Lens Stand | Translucent Back with Contrast White Bumper | Shockproof Protective Cover with Foldable Kickstand" [ref=e2542] [cursor=pointer]:
+                        - /url: /amazon-basics-iPhone-14-Translucent/dp/B0GZKQTLPL/ref=sr_1_20?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-20
+                        - heading "amazon basics Frosted Matte Case for iPhone 14 | Built-in Flip-Out Camera Lens Stand | Translucent Back with Contrast White Bumper | Shockproof Protective Cover with Foldable Kickstand" [level=2] [ref=e2543]
+                      - generic [ref=e2546]:
+                        - generic [ref=e2547]:
+                          - generic [ref=e2549]:
+                            - generic [ref=e2550]: Price, product page
+                            - 'link "₹349 M.R.P: ₹999 M.R.P: ₹999" [ref=e2551] [cursor=pointer]':
+                              - /url: /amazon-basics-iPhone-14-Translucent/dp/B0GZKQTLPL/ref=sr_1_20?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-20
+                              - generic [ref=e2552]:
+                                - generic [ref=e2553]: ₹349
+                                - generic [ref=e2554]: ₹349
+                              - generic [ref=e2555]: "M.R.P: ₹999"
+                              - generic [ref=e2556]:
+                                - text: "M.R.P:"
+                                - generic [ref=e2557]:
+                                  - generic [ref=e2558]: ₹999
+                                  - text: ₹999
+                            - text: (65% off)
+                          - generic [ref=e2562]:
+                            - generic [ref=e2563]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e2564]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e2565]:
+                          - generic [ref=e2569]: FREE delivery 3 - 24 Jul on first order
+                          - generic "Only 1 left in stock." [ref=e2571]
+                        - button "Add to cart" [ref=e2586] [cursor=pointer]
+                        - group "colours available" [ref=e2588]:
+                          - list [ref=e2589]:
+                            - generic [ref=e2590]:
+                              - listitem:
+                                - link "White":
+                                  - /url: /amazon-basics-iPhone-14-Translucent/dp/B0GZKQTLPL/ref=cs_sr_dp_1?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-20
+                            - generic [ref=e2593]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /amazon-basics-iPhone-14-Translucent/dp/B0GZKHYDVM/ref=cs_sr_dp_2?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-20
+                            - generic [ref=e2596]:
+                              - listitem:
+                                - link "Blue":
+                                  - /url: /amazon-basics-iPhone-14-Translucent/dp/B0GZKLPHVM/ref=cs_sr_dp_3?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-20
+                            - generic [ref=e2599]:
+                              - listitem:
+                                - link "Gray":
+                                  - /url: /amazon-basics-iPhone-14-Translucent/dp/B0GZKNL56H/ref=cs_sr_dp_4?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-20
+                            - generic [ref=e2602]:
+                              - listitem:
+                                - link "Orange":
+                                  - /url: /amazon-basics-iPhone-14-Translucent/dp/B0GZKMXT7Z/ref=cs_sr_dp_5?crid=1VKULAD8GTI3F&dib=eyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE&dib_tag=se&keywords=iphone+14+case+cover&qid=1782889598&sprefix=iphone+14+case+cover%2Caps%2C2039&sr=8-20
+                - listitem [ref=e2607]:
+                  - generic [ref=e2615]:
+                    - link [ref=e2621] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9idGY6MzAwNjY0MjI4MTI1MDMyOjowOjo&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5DHZPH%2Fref%3Dsr_1_21_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-21-spons%26aref%3D6cSS5KG0r5%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=6cSS5KG0r5&sp_cr=ZAZ
+                      - img [ref=e2623]
+                    - generic [ref=e2626]:
+                      - generic [ref=e2627]:
+                        - button "View Sponsored information or leave ad feedback" [ref=e2630] [cursor=pointer]:
+                          - generic [ref=e2631]: Sponsored
+                        - link "Sponsored Ad - LuxuryKase Shockproof Armor Case for iPhone 14 | Slide Camera Cover | Hidden Card Slot | Rotating Ring Kickstand | Magnetic Car Mount Support | Military Grade Protection – Green" [ref=e2633] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9idGY6MzAwNjY0MjI4MTI1MDMyOjowOjo&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5DHZPH%2Fref%3Dsr_1_21_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-21-spons%26aref%3D6cSS5KG0r5%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=6cSS5KG0r5&sp_cr=ZAZ
+                          - heading "Sponsored Ad - LuxuryKase Shockproof Armor Case for iPhone 14 | Slide Camera Cover | Hidden Card Slot | Rotating Ring Kickstand | Magnetic Car Mount Support | Military Grade Protection – Green" [level=2] [ref=e2634]: LuxuryKase Shockproof Armor Case for iPhone 14 | Slide Camera Cover | Hidden Card Slot | Rotating Ring Kickstand | Magnetic Car Mount Support | Military Grade Protection – Green
+                      - generic [ref=e2635]:
+                        - generic [ref=e2636]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=e2638] [cursor=pointer]:
+                            - generic [ref=e2640]: 4.0 out of 5 stars
+                          - link "878 ratings" [ref=e2642] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9idGY6MzAwNjY0MjI4MTI1MDMyOjowOjo&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5DHZPH%2Fref%3Dsr_1_21_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-21-spons%26aref%3D6cSS5KG0r5%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=6cSS5KG0r5&sp_cr=ZAZ#customerReviews
+                            - text: (878)
+                        - generic [ref=e2643]: 50+ bought in past month
+                      - generic [ref=e2646]:
+                        - generic [ref=e2647]:
+                          - link "Limited time deal" [ref=e2649] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e2652]: Limited time deal
+                          - generic [ref=e2654]:
+                            - generic [ref=e2655]: Price, product page
+                            - 'link "₹449 M.R.P: ₹1,599 M.R.P: ₹1,599" [ref=e2656] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9idGY6MzAwNjY0MjI4MTI1MDMyOjowOjo&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5DHZPH%2Fref%3Dsr_1_21_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-21-spons%26aref%3D6cSS5KG0r5%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=6cSS5KG0r5&sp_cr=ZAZ
+                              - generic [ref=e2657]:
+                                - generic [ref=e2658]: ₹449
+                                - generic [ref=e2659]: ₹449
+                              - generic [ref=e2660]: "M.R.P: ₹1,599"
+                              - generic [ref=e2661]:
+                                - text: "M.R.P:"
+                                - generic [ref=e2662]:
+                                  - generic [ref=e2663]: ₹1,599
+                                  - text: ₹1,599
+                            - text: (72% off)
+                          - generic [ref=e2666]:
+                            - generic [ref=e2667]: You pay ₹440.02
+                            - text: with coupon
+                        - generic [ref=e2670]:
+                          - generic [ref=e2672]: FREE delivery Sat, 4 Jul on first order
+                          - generic [ref=e2674]: Or fastest delivery Fri, 3 Jul
+                        - button "Add to cart" [ref=e2689] [cursor=pointer]
+                        - group "colours available" [ref=e2691]:
+                          - list
+                          - link "+7 other colors/patterns" [ref=e2693] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9idGY6MzAwNjY0MjI4MTI1MDMyOjowOjo&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5DHZPH%2Fref%3Dsr_1_21_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-21-spons%26aref%3D6cSS5KG0r5%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=6cSS5KG0r5&sp_cr=ZAZ
+                - listitem [ref=e2696]:
+                  - generic [ref=e2704]:
+                    - link [ref=e2710] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9idGY6MzAxMTIyNTAzMTgxOTMyOjowOjo&url=%2Famazon-basics-iPhone-14-Translucent%2Fdp%2FB0GZKQTLPL%2Fref%3Dsr_1_22_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-22-spons%26aref%3DECYoMjUXNf%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=ECYoMjUXNf&sp_cr=ZAZ
+                      - img [ref=e2712]
+                    - generic [ref=e2715]:
+                      - generic [ref=e2716]:
+                        - button "View Sponsored information or leave ad feedback" [ref=e2719] [cursor=pointer]:
+                          - generic [ref=e2720]: Sponsored
+                        - link "Sponsored Ad - amazon basics Frosted Matte Case for iPhone 14 | Built-in Flip-Out Camera Lens Stand | Translucent Back with Contrast White Bumper | Shockproof Protective Cover with Foldable Kickstand" [ref=e2722] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9idGY6MzAxMTIyNTAzMTgxOTMyOjowOjo&url=%2Famazon-basics-iPhone-14-Translucent%2Fdp%2FB0GZKQTLPL%2Fref%3Dsr_1_22_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-22-spons%26aref%3DECYoMjUXNf%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=ECYoMjUXNf&sp_cr=ZAZ
+                          - heading "Sponsored Ad - amazon basics Frosted Matte Case for iPhone 14 | Built-in Flip-Out Camera Lens Stand | Translucent Back with Contrast White Bumper | Shockproof Protective Cover with Foldable Kickstand" [level=2] [ref=e2723]: amazon basics Frosted Matte Case for iPhone 14 | Built-in Flip-Out Camera Lens Stand | Translucent Back with Contrast White Bumper | Shockproof Protective Cover with Foldable Kickstand
+                      - generic [ref=e2726]:
+                        - generic [ref=e2727]:
+                          - generic [ref=e2729]:
+                            - generic [ref=e2730]: Price, product page
+                            - 'link "₹349 M.R.P: ₹999 M.R.P: ₹999" [ref=e2731] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9idGY6MzAxMTIyNTAzMTgxOTMyOjowOjo&url=%2Famazon-basics-iPhone-14-Translucent%2Fdp%2FB0GZKQTLPL%2Fref%3Dsr_1_22_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-22-spons%26aref%3DECYoMjUXNf%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=ECYoMjUXNf&sp_cr=ZAZ
+                              - generic [ref=e2732]:
+                                - generic [ref=e2733]: ₹349
+                                - generic [ref=e2734]: ₹349
+                              - generic [ref=e2735]: "M.R.P: ₹999"
+                              - generic [ref=e2736]:
+                                - text: "M.R.P:"
+                                - generic [ref=e2737]:
+                                  - generic [ref=e2738]: ₹999
+                                  - text: ₹999
+                            - text: (65% off)
+                          - generic [ref=e2742]:
+                            - generic [ref=e2743]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e2744]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e2745]:
+                          - generic [ref=e2749]: FREE delivery 3 - 24 Jul on first order
+                          - generic "Only 1 left in stock." [ref=e2751]
+                        - button "Add to cart" [ref=e2766] [cursor=pointer]
+                        - group "colours available" [ref=e2768]:
+                          - list
+                          - link "+4 other colors/patterns" [ref=e2770] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo2NDIwNTI4NTU3MjMzMzY6MTc4Mjg4OTU5ODpzcF9idGY6MzAxMTIyNTAzMTgxOTMyOjowOjo&url=%2Famazon-basics-iPhone-14-Translucent%2Fdp%2FB0GZKQTLPL%2Fref%3Dsr_1_22_sspa%3Fcrid%3D1VKULAD8GTI3F%26dib%3DeyJ2IjoiMSJ9.KBwSuPeDk5tGsG-Elk0d1ATPU39WecPHjgymHaG4ZD7CQAaOyFgzXRO9Gm873NVd1_e-RLc__sSfYSEj2tRCxojFVhjX7-gRQ-pBVVkmXjL-MXT7nZkAs-DQoQ8ug0Ik6mTgFbn3uM-sfhyhPrqRlcAb_J90TIPEGDxIv4eFcQaOyWRuiyT5KppQVaf8cY8Qnp2Pdc4KtFQmQZUs5yCHe5vQRy9yggyPKdS_TaJVgoA.v5Uoxwb7OX2hUNIJ0YAQOH8KA_GLVkxDHfDh1fQORGE%26dib_tag%3Dse%26keywords%3Diphone%2B14%2Bcase%2Bcover%26qid%3D1782889598%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D8-22-spons%26aref%3DECYoMjUXNf%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=ECYoMjUXNf&sp_cr=ZAZ
+          - generic [ref=e2776]:
+            - generic [ref=e2781]:
+              - heading "Today's deals" [level=2] [ref=e2783]
+              - button "View Sponsored information or leave ad feedback" [ref=e2786] [cursor=pointer]: Sponsored
+            - region "Today's deals" [ref=e2788]:
+              - list [ref=e2794]:
+                - listitem "1 of 5" [ref=e2795]:
+                  - generic [ref=e2801]:
+                    - link [ref=e2804] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDY2NDIyODEyNTQzMjo6MDo6&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5GV7XJ%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DR5GV7XJ%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-1-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DW7iqu7AvbM%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=W7iqu7AvbM&sp_cr=ZAZ
+                      - img [ref=e2806]
+                    - generic [ref=e2807]:
+                      - group "colours available" [ref=e2809]:
+                        - list
+                        - link "+7 other colors/patterns" [ref=e2811] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDY2NDIyODEyNTQzMjo6MDo6&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5GV7XJ%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DR5GV7XJ%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-1-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DW7iqu7AvbM%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=W7iqu7AvbM&sp_cr=ZAZ
+                      - link "Sponsored Ad - LuxuryKase Shockproof Armor Case for iPhone 14 | Slide Camera Cover | Hidden Card Slot | Rotating Ring Kickstand | Magnetic Car Mount Support | Military Grade Protection – White" [ref=e2813] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDY2NDIyODEyNTQzMjo6MDo6&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5GV7XJ%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DR5GV7XJ%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-1-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DW7iqu7AvbM%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=W7iqu7AvbM&sp_cr=ZAZ
+                        - heading "Sponsored Ad - LuxuryKase Shockproof Armor Case for iPhone 14 | Slide Camera Cover | Hidden Card Slot | Rotating Ring Kickstand | Magnetic Car Mount Support | Military Grade Protection – White" [level=2] [ref=e2814]: LuxuryKase Shockproof Armor Case for iPhone 14 | Slide Camera Cover | Hidden Card Slot | Rotating Ring Kickstand | Magnetic Car Mount Support | Military Grade Protection – White
+                      - generic [ref=e2816]:
+                        - text: "4.0"
+                        - button "4.0 out of 5 stars, rating details" [ref=e2818] [cursor=pointer]:
+                          - generic [ref=e2820]: 4.0 out of 5 stars
+                        - link "878 ratings" [ref=e2822] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDY2NDIyODEyNTQzMjo6MDo6&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5GV7XJ%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DR5GV7XJ%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-1-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DW7iqu7AvbM%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=W7iqu7AvbM&sp_cr=ZAZ#customerReviews
+                          - text: (878)
+                      - generic [ref=e2823]:
+                        - link "Limited time deal" [ref=e2825] [cursor=pointer]:
+                          - /url: /deals
+                          - generic [ref=e2828]: Limited time deal
+                        - generic [ref=e2830]:
+                          - generic [ref=e2831]: Price, product page
+                          - 'link "₹449 M.R.P: ₹1,599 M.R.P: ₹1,599" [ref=e2832] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDY2NDIyODEyNTQzMjo6MDo6&url=%2FLuxuryKase-Shockproof-iPhone-14-Protection%2Fdp%2FB0DR5GV7XJ%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DR5GV7XJ%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-1-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DW7iqu7AvbM%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=W7iqu7AvbM&sp_cr=ZAZ
+                            - generic [ref=e2833]:
+                              - generic [ref=e2834]: ₹449
+                              - generic [ref=e2835]: ₹449
+                            - generic [ref=e2836]: "M.R.P: ₹1,599"
+                            - generic [ref=e2837]:
+                              - text: "M.R.P:"
+                              - generic [ref=e2838]:
+                                - generic [ref=e2839]: ₹1,599
+                                - text: ₹1,599
+                          - text: (72% off)
+                        - generic [ref=e2842]:
+                          - generic [ref=e2843]: You pay ₹440.02
+                          - text: with coupon
+                      - generic [ref=e2847]:
+                        - generic [ref=e2849]: FREE delivery Sat, 4 Jul on first order
+                        - generic [ref=e2851]: Or fastest delivery Fri, 3 Jul
+                      - button "Add to cart" [ref=e2866] [cursor=pointer]
+                - listitem "2 of 5" [ref=e2867]:
+                  - generic [ref=e2873]:
+                    - link [ref=e2876] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMTAzNjg4MDc4OTEzMjo6MTo6&url=%2FDIZORO-Compatible-Silicone-Covered-Protective%2Fdp%2FB0DRDNNPS4%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DRDNNPS4%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-2-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DOiPP6URJK8%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=OiPP6URJK8&sp_cr=ZAZ
+                      - img [ref=e2878]
+                    - generic [ref=e2879]:
+                      - group "colours available" [ref=e2881]:
+                        - list
+                        - link "+26 other colors/patterns" [ref=e2883] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMTAzNjg4MDc4OTEzMjo6MTo6&url=%2FDIZORO-Compatible-Silicone-Covered-Protective%2Fdp%2FB0DRDNNPS4%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DRDNNPS4%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-2-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DOiPP6URJK8%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=OiPP6URJK8&sp_cr=ZAZ
+                      - link "Sponsored Ad - DIZORO Compatible for iPhone 14 Case Slim Liquid Silicone 3 Layers Full Covered Soft Gel Rubber Phone Case Protective Cover 6.1 Inch - Ice Blue" [ref=e2885] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMTAzNjg4MDc4OTEzMjo6MTo6&url=%2FDIZORO-Compatible-Silicone-Covered-Protective%2Fdp%2FB0DRDNNPS4%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DRDNNPS4%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-2-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DOiPP6URJK8%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=OiPP6URJK8&sp_cr=ZAZ
+                        - heading "Sponsored Ad - DIZORO Compatible for iPhone 14 Case Slim Liquid Silicone 3 Layers Full Covered Soft Gel Rubber Phone Case Protective Cover 6.1 Inch - Ice Blue" [level=2] [ref=e2886]: DIZORO Compatible for iPhone 14 Case Slim Liquid Silicone 3 Layers Full Covered Soft Gel Rubber Phone Case Protective Cover 6.1 Inch - Ice Blue
+                      - generic [ref=e2887]:
+                        - generic [ref=e2888]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=e2890] [cursor=pointer]:
+                            - generic [ref=e2892]: 4.0 out of 5 stars
+                          - link "293 ratings" [ref=e2894] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMTAzNjg4MDc4OTEzMjo6MTo6&url=%2FDIZORO-Compatible-Silicone-Covered-Protective%2Fdp%2FB0DRDNNPS4%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DRDNNPS4%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-2-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DOiPP6URJK8%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=OiPP6URJK8&sp_cr=ZAZ#customerReviews
+                            - text: (293)
+                        - generic [ref=e2895]: 50+ bought in past month
+                      - generic [ref=e2896]:
+                        - link "Limited time deal" [ref=e2898] [cursor=pointer]:
+                          - /url: /deals
+                          - generic [ref=e2901]: Limited time deal
+                        - generic [ref=e2903]:
+                          - generic [ref=e2904]: Price, product page
+                          - 'link "₹275 M.R.P: ₹1,299 M.R.P: ₹1,299" [ref=e2905] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMTAzNjg4MDc4OTEzMjo6MTo6&url=%2FDIZORO-Compatible-Silicone-Covered-Protective%2Fdp%2FB0DRDNNPS4%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0DRDNNPS4%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-2-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DOiPP6URJK8%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=OiPP6URJK8&sp_cr=ZAZ
+                            - generic [ref=e2906]:
+                              - generic [ref=e2907]: ₹275
+                              - generic [ref=e2908]: ₹275
+                            - generic [ref=e2909]: "M.R.P: ₹1,299"
+                            - generic [ref=e2910]:
+                              - text: "M.R.P:"
+                              - generic [ref=e2911]:
+                                - generic [ref=e2912]: ₹1,299
+                                - text: ₹1,299
+                          - text: (79% off)
+                        - generic [ref=e2916]:
+                          - generic [ref=e2917]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [ref=e2918]: Up to 5% back with Amazon Pay...
+                      - generic [ref=e2924]: FREE delivery Tue, 7 Jul on first order
+                      - button "Add to cart" [ref=e2939] [cursor=pointer]
+                - listitem "3 of 5" [ref=e2940]:
+                  - generic [ref=e2946]:
+                    - link [ref=e2949] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDQ4ODY0MjAwMTIzMjo6Mjo6&url=%2FSpigen-Rugged-Magfit-Compatible-Carbonate%2Fdp%2FB0B1PF99T4%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0B1PF99T4%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-3-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DxhC8TjIOzj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=xhC8TjIOzj&sp_cr=ZAZ
+                      - img [ref=e2951]
+                    - generic [ref=e2952]:
+                      - group "colours available" [ref=e2954]:
+                        - list
+                        - link "+1 other color/pattern" [ref=e2956] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDQ4ODY0MjAwMTIzMjo6Mjo6&url=%2FSpigen-Rugged-Magfit-Compatible-Carbonate%2Fdp%2FB0B1PF99T4%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0B1PF99T4%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-3-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DxhC8TjIOzj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=xhC8TjIOzj&sp_cr=ZAZ
+                      - link "Sponsored Ad - Spigen Rugged Armor MagFit Back Cover Case for iPhone 14, MagSafe Compatible, Resilient Shock Absorption - TPU | Matte Black" [ref=e2958] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDQ4ODY0MjAwMTIzMjo6Mjo6&url=%2FSpigen-Rugged-Magfit-Compatible-Carbonate%2Fdp%2FB0B1PF99T4%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0B1PF99T4%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-3-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DxhC8TjIOzj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=xhC8TjIOzj&sp_cr=ZAZ
+                        - heading "Sponsored Ad - Spigen Rugged Armor MagFit Back Cover Case for iPhone 14, MagSafe Compatible, Resilient Shock Absorption - TPU | Matte Black" [level=2] [ref=e2959]: Spigen Rugged Armor MagFit Back Cover Case for iPhone 14, MagSafe Compatible, Resilient Shock Absorption - TPU | Matte Black
+                      - generic [ref=e2960]:
+                        - generic [ref=e2961]:
+                          - text: "4.5"
+                          - button "4.5 out of 5 stars, rating details" [ref=e2963] [cursor=pointer]:
+                            - generic [ref=e2965]: 4.5 out of 5 stars
+                          - link "10,264 ratings" [ref=e2967] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDQ4ODY0MjAwMTIzMjo6Mjo6&url=%2FSpigen-Rugged-Magfit-Compatible-Carbonate%2Fdp%2FB0B1PF99T4%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0B1PF99T4%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-3-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DxhC8TjIOzj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=xhC8TjIOzj&sp_cr=ZAZ#customerReviews
+                            - text: (10.2K)
+                        - generic [ref=e2968]: 100+ bought in past month
+                      - generic [ref=e2969]:
+                        - link "Limited time deal" [ref=e2971] [cursor=pointer]:
+                          - /url: /deals
+                          - generic [ref=e2974]: Limited time deal
+                        - generic [ref=e2976]:
+                          - generic [ref=e2977]: Price, product page
+                          - 'link "₹1,499 M.R.P: ₹2,999 M.R.P: ₹2,999" [ref=e2978] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDQ4ODY0MjAwMTIzMjo6Mjo6&url=%2FSpigen-Rugged-Magfit-Compatible-Carbonate%2Fdp%2FB0B1PF99T4%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0B1PF99T4%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-3-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DxhC8TjIOzj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=xhC8TjIOzj&sp_cr=ZAZ
+                            - generic [ref=e2979]:
+                              - generic [ref=e2980]: ₹1,499
+                              - generic [ref=e2981]: ₹1,499
+                            - generic [ref=e2982]: "M.R.P: ₹2,999"
+                            - generic [ref=e2983]:
+                              - text: "M.R.P:"
+                              - generic [ref=e2984]:
+                                - generic [ref=e2985]: ₹2,999
+                                - text: ₹2,999
+                          - text: (50% off)
+                        - generic [ref=e2989]:
+                          - generic [ref=e2990]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [ref=e2991]: Up to 5% back with Amazon Pay...
+                      - generic [ref=e2995]:
+                        - generic [ref=e2997]: FREE delivery Sat, 4 Jul
+                        - generic [ref=e2999]: Or fastest delivery Fri, 3 Jul
+                      - button "Add to cart" [ref=e3014] [cursor=pointer]
+                - listitem "4 of 5" [ref=e3015]:
+                  - generic [ref=e3021]:
+                    - link [ref=e3024] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDgyMzc1OTE4NjUzMjo6Mzo6&url=%2FCASEOLOGY-Spigen-Compatible-Polycarbonate-Burgundy%2Fdp%2FB0B1KGHV9B%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0B1KGHV9B%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-4-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DWc1yCvFg8E%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=Wc1yCvFg8E&sp_cr=ZAZ
+                      - img [ref=e3026]
+                    - generic [ref=e3027]:
+                      - group "colours available" [ref=e3029]:
+                        - list
+                        - link "+2 other colors/patterns" [ref=e3031] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDgyMzc1OTE4NjUzMjo6Mzo6&url=%2FCASEOLOGY-Spigen-Compatible-Polycarbonate-Burgundy%2Fdp%2FB0B1KGHV9B%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0B1KGHV9B%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-4-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DWc1yCvFg8E%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=Wc1yCvFg8E&sp_cr=ZAZ
+                      - link "Sponsored Ad - CASEOLOGY By Spigen Nano Pop Mag Back Cover Case Compatible For Iphone 14 (TPU And Polycarbonate | Burdundy Bean), Burgundy" [ref=e3033] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDgyMzc1OTE4NjUzMjo6Mzo6&url=%2FCASEOLOGY-Spigen-Compatible-Polycarbonate-Burgundy%2Fdp%2FB0B1KGHV9B%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0B1KGHV9B%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-4-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DWc1yCvFg8E%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=Wc1yCvFg8E&sp_cr=ZAZ
+                        - heading "Sponsored Ad - CASEOLOGY By Spigen Nano Pop Mag Back Cover Case Compatible For Iphone 14 (TPU And Polycarbonate | Burdundy Bean), Burgundy" [level=2] [ref=e3034]: CASEOLOGY By Spigen Nano Pop Mag Back Cover Case Compatible For Iphone 14 (TPU And Polycarbonate | Burdundy Bean), Burgundy
+                      - generic [ref=e3036]:
+                        - text: "4.3"
+                        - button "4.3 out of 5 stars, rating details" [ref=e3038] [cursor=pointer]:
+                          - generic [ref=e3040]: 4.3 out of 5 stars
+                        - link "1,525 ratings" [ref=e3042] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDgyMzc1OTE4NjUzMjo6Mzo6&url=%2FCASEOLOGY-Spigen-Compatible-Polycarbonate-Burgundy%2Fdp%2FB0B1KGHV9B%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0B1KGHV9B%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-4-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DWc1yCvFg8E%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=Wc1yCvFg8E&sp_cr=ZAZ#customerReviews
+                          - text: (1.5K)
+                      - generic [ref=e3043]:
+                        - link "Limited time deal" [ref=e3045] [cursor=pointer]:
+                          - /url: /deals
+                          - generic [ref=e3048]: Limited time deal
+                        - generic [ref=e3050]:
+                          - generic [ref=e3051]: Price, product page
+                          - 'link "₹999 M.R.P: ₹3,998 M.R.P: ₹3,998" [ref=e3052] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDgyMzc1OTE4NjUzMjo6Mzo6&url=%2FCASEOLOGY-Spigen-Compatible-Polycarbonate-Burgundy%2Fdp%2FB0B1KGHV9B%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0B1KGHV9B%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-4-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DWc1yCvFg8E%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=Wc1yCvFg8E&sp_cr=ZAZ
+                            - generic [ref=e3053]:
+                              - generic [ref=e3054]: ₹999
+                              - generic [ref=e3055]: ₹999
+                            - generic [ref=e3056]: "M.R.P: ₹3,998"
+                            - generic [ref=e3057]:
+                              - text: "M.R.P:"
+                              - generic [ref=e3058]:
+                                - generic [ref=e3059]: ₹3,998
+                                - text: ₹3,998
+                          - text: (75% off)
+                        - generic [ref=e3063]:
+                          - generic [ref=e3064]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [ref=e3065]: Up to 5% back with Amazon Pay...
+                      - generic [ref=e3069]:
+                        - generic [ref=e3071]: FREE delivery Sat, 4 Jul
+                        - generic [ref=e3073]: Or fastest delivery Fri, 3 Jul
+                      - button "Add to cart" [ref=e3088] [cursor=pointer]
+                - listitem "5 of 5" [ref=e3089]:
+                  - generic [ref=e3095]:
+                    - link [ref=e3098] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDUyMTc1ODE2MDQzMjo6NDo6&url=%2FSpigen-Cyrill-Cecile-iPhone-Transparent%2Fdp%2FB0F1RSQL1X%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0F1RSQL1X%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-5-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3D1xmAtrsrYc%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=1xmAtrsrYc&sp_cr=ZAZ
+                      - img [ref=e3100]
+                    - generic [ref=e3101]:
+                      - group "colours available" [ref=e3103]:
+                        - list
+                        - link "+4 other colors/patterns" [ref=e3105] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDUyMTc1ODE2MDQzMjo6NDo6&url=%2FSpigen-Cyrill-Cecile-iPhone-Transparent%2Fdp%2FB0F1RSQL1X%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0F1RSQL1X%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-5-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3D1xmAtrsrYc%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=1xmAtrsrYc&sp_cr=ZAZ
+                      - link "Sponsored Ad - Spigen Cyrill Cecile | iPhone 14 Case | Transparent Flower Pattern Print Design iPhone 14 Back Cover | TPU+Poly Carbonate - Dream Daisy" [ref=e3107] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDUyMTc1ODE2MDQzMjo6NDo6&url=%2FSpigen-Cyrill-Cecile-iPhone-Transparent%2Fdp%2FB0F1RSQL1X%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0F1RSQL1X%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-5-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3D1xmAtrsrYc%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=1xmAtrsrYc&sp_cr=ZAZ
+                        - heading "Sponsored Ad - Spigen Cyrill Cecile | iPhone 14 Case | Transparent Flower Pattern Print Design iPhone 14 Back Cover | TPU+Poly Carbonate - Dream Daisy" [level=2] [ref=e3108]: Spigen Cyrill Cecile | iPhone 14 Case | Transparent Flower Pattern Print Design iPhone 14 Back Cover | TPU+Poly Carbonate - Dream Daisy
+                      - generic [ref=e3110]:
+                        - text: "4.1"
+                        - button "4.1 out of 5 stars, rating details" [ref=e3112] [cursor=pointer]:
+                          - generic [ref=e3114]: 4.1 out of 5 stars
+                        - link "67 ratings" [ref=e3116] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDUyMTc1ODE2MDQzMjo6NDo6&url=%2FSpigen-Cyrill-Cecile-iPhone-Transparent%2Fdp%2FB0F1RSQL1X%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0F1RSQL1X%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-5-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3D1xmAtrsrYc%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=1xmAtrsrYc&sp_cr=ZAZ#customerReviews
+                          - text: (67)
+                      - generic [ref=e3117]:
+                        - link "Limited time deal" [ref=e3119] [cursor=pointer]:
+                          - /url: /deals
+                          - generic [ref=e3122]: Limited time deal
+                        - generic [ref=e3124]:
+                          - generic [ref=e3125]: Price, product page
+                          - 'link "₹999 M.R.P: ₹2,299 M.R.P: ₹2,299" [ref=e3126] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo5Mjk3OTk2MjAxNjU2NDk6MTc4Mjg4OTU5ODpzcF9zZWFyY2hfdGhlbWF0aWNfYnRmOjMwMDUyMTc1ODE2MDQzMjo6NDo6&url=%2FSpigen-Cyrill-Cecile-iPhone-Transparent%2Fdp%2FB0F1RSQL1X%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%253Aamzn1.sym.d911582d-fc21-451b-a048-c8a163f39206%26crid%3D1VKULAD8GTI3F%26cv_ct_cx%3Diphone%2B14%2Bcase%2Bcover%26keywords%3Diphone%2B14%2Bcase%2Bcover%26pd_rd_i%3DB0F1RSQL1X%26pd_rd_r%3D93e79834-d6f3-4a70-b3ff-4cb172b6dcba%26pd_rd_w%3DIh8ih%26pd_rd_wg%3D1eY5o%26pf_rd_p%3Dd911582d-fc21-451b-a048-c8a163f39206%26pf_rd_r%3DBEJE559ASWYGH5BBH88N%26qid%3D1782889598%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B14%2Bcase%2Bcover%252Caps%252C2039%26sr%3D1-5-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3D1xmAtrsrYc%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=1xmAtrsrYc&sp_cr=ZAZ
+                            - generic [ref=e3127]:
+                              - generic [ref=e3128]: ₹999
+                              - generic [ref=e3129]: ₹999
+                            - generic [ref=e3130]: "M.R.P: ₹2,299"
+                            - generic [ref=e3131]:
+                              - text: "M.R.P:"
+                              - generic [ref=e3132]:
+                                - generic [ref=e3133]: ₹2,299
+                                - text: ₹2,299
+                          - text: (57% off)
+                        - generic [ref=e3137]:
+                          - generic [ref=e3138]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [ref=e3139]: Up to 5% back with Amazon Pay...
+                      - generic [ref=e3143]:
+                        - generic [ref=e3145]: FREE delivery Sat, 4 Jul
+                        - generic [ref=e3147]: Or fastest delivery Fri, 3 Jul
+                      - button "Add to cart" [ref=e3162] [cursor=pointer]
+          - generic [ref=e3168]:
+            - generic "Related searches in iphone 14 case cover" [ref=e3169]:
+              - heading "Related searches" [level=2] [ref=e3172]
+            - list [ref=e3174]:
+              - generic [ref=e3175]:
+                - listitem [ref=e3176]:
+                  - link "iphone 14" [ref=e3178] [cursor=pointer]:
+                    - /url: /s?k=iphone+14&ref=rsl_sug_0_0&pd_rd_w=MvqNt&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=1eY5o&pd_rd_r=93e79834-d6f3-4a70-b3ff-4cb172b6dcba&qid=1782889598
+                    - generic [ref=e3183]: iphone 14
+                - listitem [ref=e3184]:
+                  - link "iphone 15" [ref=e3186] [cursor=pointer]:
+                    - /url: /s?k=iphone+15&ref=rsl_sug_0_3&pd_rd_w=MvqNt&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=1eY5o&pd_rd_r=93e79834-d6f3-4a70-b3ff-4cb172b6dcba&qid=1782889598
+                    - generic [ref=e3191]: iphone 15
+              - generic [ref=e3192]:
+                - listitem [ref=e3193]:
+                  - link "iphone 14 case" [ref=e3195] [cursor=pointer]:
+                    - /url: /s?k=iphone+14+case&ref=rsl_sug_0_1&pd_rd_w=MvqNt&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=1eY5o&pd_rd_r=93e79834-d6f3-4a70-b3ff-4cb172b6dcba&qid=1782889598
+                    - generic [ref=e3200]: iphone 14 case
+                - listitem [ref=e3201]:
+                  - link "iphone 14 pro" [ref=e3203] [cursor=pointer]:
+                    - /url: /s?k=iphone+14+pro&ref=rsl_sug_0_4&pd_rd_w=MvqNt&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=1eY5o&pd_rd_r=93e79834-d6f3-4a70-b3ff-4cb172b6dcba&qid=1782889598
+                    - generic [ref=e3208]: iphone 14 pro
+              - listitem [ref=e3210]:
+                - link "iphone 13" [ref=e3212] [cursor=pointer]:
+                  - /url: /s?k=iphone+13&ref=rsl_sug_0_2&pd_rd_w=MvqNt&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=1eY5o&pd_rd_r=93e79834-d6f3-4a70-b3ff-4cb172b6dcba&qid=1782889598
+                  - generic [ref=e3217]: iphone 13
+          - navigation "pagination" [ref=e3220]:
+            - list [ref=e3222]:
+              - listitem [ref=e3223]:
+                - button "Previous" [disabled] [ref=e3225]:
+                  - img [ref=e3226]
+                  - text: Previous
+              - listitem [ref=e3228]:
+                - button "Page 1" [ref=e3230]: "1"
+              - listitem [ref=e3231]:
+                - button "Go to page 2" [ref=e3233] [cursor=pointer]: "2"
+              - listitem [ref=e3234]:
+                - button "Go to page 3" [ref=e3236] [cursor=pointer]: "3"
+              - button [disabled] [ref=e3237]:
+                - img [ref=e3238]: ...
+              - button "20" [disabled] [ref=e3240]
+              - listitem [ref=e3241]:
+                - button "Go to next page, page 2" [ref=e3243] [cursor=pointer]:
+                  - text: Next
+                  - img [ref=e3244]
+          - generic [ref=e3248]:
+            - separator [ref=e3249]
+            - generic [ref=e3250]:
+              - heading "Brands related to your search" [ref=e3251]
+              - button "Leave feedback on Sponsored ad" [ref=e3256] [cursor=pointer]: Sponsored
+              - generic [ref=e3260]:
+                - generic [ref=e3262]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JFmHFrs1H1MjVKoo8ccdtJUAAAGfHIBP7AoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAYlhUK/clv1c_ek-wxIHXFcbWDQHEa4vDoGk9I0-SK3ZUaLRhOOH3v4Npu3LhN1XS8KglfgjihM5LzoXYILQEpomCustdp-9CFjs8JsjN1yEKz5mEjOmZUB02jSD1NMQV3GQ9Yv1n5qKQFPg7n7SayJvsZEC8nfq-sc_JaF2dl0EqkiGgD_Sr0JsPAdt8cr_BbNoIoPBaJlMnNsx1VBornYDLyMrmrdhwnjPNCL9uVRukLS1vhptZChJKdk67gcOMx1QQA9HywQbZzKppnmpUvOfCYUF6reehLtIAMH244rJRNMu0rSIuL-4zRKLTQcg24X6qRtAU6bdkY4malWAqc_F5rABrlGkMq0OYlkYBmzc33VagjJZkayB-MoLcq01f5DG-TTu7jRnI3FbIbVL8Kiwn58ZK3rA0VA5ApVJDq9u42hnHJ0AdIRhfuvIGaPCTUKlqQFfGUnfZfy_lWgxub-BsRY0_jE9wouZuD36Ev0FNfWSXbfIHli4Z3U4BpTNzmPrnB06xDbxwihcYg0YwmQHDR6pMwYmN4jg68YBHTPn3QORJA4OvK2KPWaypBTYkKs45WpCo5g52P1grTHxO4Y9oPIXjZBhu_TfeJ0NsiYcqL82ov_uk5kpXazGRzolMkYtC-r7txyoKs8HWrbV7JkMqkaYu7JD6D4rcSM9QR1TkXAyJ5j6QtQS0U32o5QmFxzTkBlgVZNrJSHzeGwtWn5L48byW3Z3e_trJzP6lO-aaTo9BGlsdF4n46MhcJ4IciNB9oxrp4heAoe_BfPG4om6f0GupW4ONbNMj1mfw0OS5JG5-OFxb32K-wm-CNshuy4Ng1O9tfhEN3IRvJGlXOf9tRpD1A6pxztO97sIX3ex5aZYLp2-41_HE2b4nIXN3JGe6oG2wvpldLH6yQQN9liFdyh8Vzxr7q8W8Rhc0BbXYc5OytNKVn8_i1zybT7PNRkfgr_4jG7FQzWAktBF-HFrH454-71wVCeqD2h0Pwvnygxa2KsaGiHh2Zl8OS6wThQmwzWcT6zMkKItuP6qN5kTImjSeA1ftRXfGEgKXY4bFRbcma6CHSuBQeZF8N6AX7pDmWGtnZB0c4YUM6a0gbSBavQSiqfBMjGwLv6-v1IrscSniw6zUuMyP6Um14Wmc6WcFwGy2Oy3YNvgwB6lPYEDlliS4rd2xqAR-pEcqM5u3AWDmLzQiXNUdpT9OBl9kzWHHM08BnUZfCRjoEeWHtVwqpx_NmcPjtzqCqcS4ew_67apeYxp9dr5LAzsr1QPpOuLqikKCSp5YnGEzhycB9zeGuCg35QjfoTtGApCInO7O--L0gEFSiTZFkmaNS0Avdp9N6FUtiV1NYKEI-x8-nnY1l5ATo5myP85B9cmlPmspgVq5-3__KCQIkOxePubQ_K-r9buooofuC7mvMcS6cDcBkfwnRp9KAOyW5Wtcnm2zbCi6UHgGaRcZQlSOFKKbjBxbkjIBEi55j1Y-ZhKvUkXLdH5LbxDrs1_D4GiAoyMfx7sDc-coVdCWelHbNZ0-T41qSaw9_s-H5kiV7jEhXW1l4uJgh-vHYd7UBnAAzQU64Y1dIOQvpLR6wLiWfj2Ru8M-YqMhcRyG7_KbYaA5VpOnhnJWoOH5H7BJZDeRW3xTgZSNRQBxU14zcRx-55szBbvZfCvzIGoOeR5tDv1HuADyEHrOzHIBLjeM/https://www.amazon.in/stores/page/2E848CEA-CFF3-43AB-83D6-6442709AF551/?_encoding=UTF8&store_ref=SB_A09425167J3VBMR76S4O-A01386152TJKRBGQBSLVD&pd_rd_plhdr=t&aaxitk=ce5b915b99a9cc58dd558d64f2975a3c&hsa_cr_id=2129419780602&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=Mm3HJIdB68&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                      - link "CG Mobile" [ref=e3263] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JFmHFrs1H1MjVKoo8ccdtJUAAAGfHIBP7AoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAYlhUK/clv1c_ek-wxIHXFcbWDQHEa4vDoGk9I0-SK3ZUaLRhOOH3v4Npu3LhN1XS8KglfgjihM5LzoXYILQEpomCustdp-9CFjs8JsjN1yEKz5mEjOmZUB02jSD1NMQV3GQ9Yv1n5qKQFPg7n7SayJvsZEC8nfq-sc_JaF2dl0EqkiGgD_Sr0JsPAdt8cr_BbNoIoPBaJlMnNsx1VBornYDLyMrmrdhwnjPNCL9uVRukLS1vhptZChJKdk67gcOMx1QQA9HywQbZzKppnmpUvOfCYUF6reehLtIAMH244rJRNMu0rSIuL-4zRKLTQcg24X6qRtAU6bdkY4malWAqc_F5rABrlGkMq0OYlkYBmzc33VagjJZkayB-MoLcq01f5DG-TTu7jRnI3FbIbVL8Kiwn58ZK3rA0VA5ApVJDq9u42hnHJ0AdIRhfuvIGaPCTUKlqQFfGUnfZfy_lWgxub-BsRY0_jE9wouZuD36Ev0FNfWSXbfIHli4Z3U4BpTNzmPrnB06xDbxwihcYg0YwmQHDR6pMwYmN4jg68YBHTPn3QORJA4OvK2KPWaypBTYkKs45WpCo5g52P1grTHxO4Y9oPIXjZBhu_TfeJ0NsiYcqL82ov_uk5kpXazGRzolMkYtC-r7txyoKs8HWrbV7JkMqkaYu7JD6D4rcSM9QR1TkXAyJ5j6QtQS0U32o5QmFxzTkBlgVZNrJSHzeGwtWn5L48byW3Z3e_trJzP6lO-aaTo9BGlsdF4n46MhcJ4IciNB9oxrp4heAoe_BfPG4om6f0GupW4ONbNMj1mfw0OS5JG5-OFxb32K-wm-CNshuy4Ng1O9tfhEN3IRvJGlXOf9tRpD1A6pxztO97sIX3ex5aZYLp2-41_HE2b4nIXN3JGe6oG2wvpldLH6yQQN9liFdyh8Vzxr7q8W8Rhc0BbXYc5OytNKVn8_i1zybT7PNRkfgr_4jG7FQzWAktBF-HFrH454-71wVCeqD2h0Pwvnygxa2KsaGiHh2Zl8OS6wThQmwzWcT6zMkKItuP6qN5kTImjSeA1ftRXfGEgKXY4bFRbcma6CHSuBQeZF8N6AX7pDmWGtnZB0c4YUM6a0gbSBavQSiqfBMjGwLv6-v1IrscSniw6zUuMyP6Um14Wmc6WcFwGy2Oy3YNvgwB6lPYEDlliS4rd2xqAR-pEcqM5u3AWDmLzQiXNUdpT9OBl9kzWHHM08BnUZfCRjoEeWHtVwqpx_NmcPjtzqCqcS4ew_67apeYxp9dr5LAzsr1QPpOuLqikKCSp5YnGEzhycB9zeGuCg35QjfoTtGApCInO7O--L0gEFSiTZFkmaNS0Avdp9N6FUtiV1NYKEI-x8-nnY1l5ATo5myP85B9cmlPmspgVq5-3__KCQIkOxePubQ_K-r9buooofuC7mvMcS6cDcBkfwnRp9KAOyW5Wtcnm2zbCi6UHgGaRcZQlSOFKKbjBxbkjIBEi55j1Y-ZhKvUkXLdH5LbxDrs1_D4GiAoyMfx7sDc-coVdCWelHbNZ0-T41qSaw9_s-H5kiV7jEhXW1l4uJgh-vHYd7UBnAAzQU64Y1dIOQvpLR6wLiWfj2Ru8M-YqMhcRyG7_KbYaA5VpOnhnJWoOH5H7BJZDeRW3xTgZSNRQBxU14zcRx-55szBbvZfCvzIGoOeR5tDv1HuADyEHrOzHIBLjeM/https://www.amazon.in/stores/page/2E848CEA-CFF3-43AB-83D6-6442709AF551/?_encoding=UTF8&store_ref=SB_A09425167J3VBMR76S4O-A01386152TJKRBGQBSLVD&pd_rd_plhdr=t&aaxitk=ce5b915b99a9cc58dd558d64f2975a3c&hsa_cr_id=2129419780602&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=Mm3HJIdB68&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                        - img "CG Mobile" [ref=e3264]
+                      - generic [ref=e3266]:
+                        - generic [ref=e3267]:
+                          - link [ref=e3268] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JFmHFrs1H1MjVKoo8ccdtJUAAAGfHIBP7AoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAYlhUK/clv1c_ek-wxIHXFcbWDQHEa4vDoGk9I0-SK3ZUaLRhOOH3v4Npu3LhN1XS8KglfgjihM5LzoXYILQEpomCustdp-9CFjs8JsjN1yEKz5mEjOmZUB02jSD1NMQV3GQ9Yv1n5qKQFPg7n7SayJvsZEC8nfq-sc_JaF2dl0EqkiGgD_Sr0JsPAdt8cr_BbNoIoPBaJlMnNsx1VBornYDLyMrmrdhwnjPNCL9uVRukLS1vhptZChJKdk67gcOMx1QQA9HywQbZzKppnmpUvOfCYUF6reehLtIAMH244rJRNMu0rSIuL-4zRKLTQcg24X6qRtAU6bdkY4malWAqc_F5rABrlGkMq0OYlkYBmzc33VagjJZkayB-MoLcq01f5DG-TTu7jRnI3FbIbVL8Kiwn58ZK3rA0VA5ApVJDq9u42hnHJ0AdIRhfuvIGaPCTUKlqQFfGUnfZfy_lWgxub-BsRY0_jE9wouZuD36Ev0FNfWSXbfIHli4Z3U4BpTNzmPrnB06xDbxwihcYg0YwmQHDR6pMwYmN4jg68YBHTPn3QORJA4OvK2KPWaypBTYkKs45WpCo5g52P1grTHxO4Y9oPIXjZBhu_TfeJ0NsiYcqL82ov_uk5kpXazGRzolMkYtC-r7txyoKs8HWrbV7JkMqkaYu7JD6D4rcSM9QR1TkXAyJ5j6QtQS0U32o5QmFxzTkBlgVZNrJSHzeGwtWn5L48byW3Z3e_trJzP6lO-aaTo9BGlsdF4n46MhcJ4IciNB9oxrp4heAoe_BfPG4om6f0GupW4ONbNMj1mfw0OS5JG5-OFxb32K-wm-CNshuy4Ng1O9tfhEN3IRvJGlXOf9tRpD1A6pxztO97sIX3ex5aZYLp2-41_HE2b4nIXN3JGe6oG2wvpldLH6yQQN9liFdyh8Vzxr7q8W8Rhc0BbXYc5OytNKVn8_i1zybT7PNRkfgr_4jG7FQzWAktBF-HFrH454-71wVCeqD2h0Pwvnygxa2KsaGiHh2Zl8OS6wThQmwzWcT6zMkKItuP6qN5kTImjSeA1ftRXfGEgKXY4bFRbcma6CHSuBQeZF8N6AX7pDmWGtnZB0c4YUM6a0gbSBavQSiqfBMjGwLv6-v1IrscSniw6zUuMyP6Um14Wmc6WcFwGy2Oy3YNvgwB6lPYEDlliS4rd2xqAR-pEcqM5u3AWDmLzQiXNUdpT9OBl9kzWHHM08BnUZfCRjoEeWHtVwqpx_NmcPjtzqCqcS4ew_67apeYxp9dr5LAzsr1QPpOuLqikKCSp5YnGEzhycB9zeGuCg35QjfoTtGApCInO7O--L0gEFSiTZFkmaNS0Avdp9N6FUtiV1NYKEI-x8-nnY1l5ATo5myP85B9cmlPmspgVq5-3__KCQIkOxePubQ_K-r9buooofuC7mvMcS6cDcBkfwnRp9KAOyW5Wtcnm2zbCi6UHgGaRcZQlSOFKKbjBxbkjIBEi55j1Y-ZhKvUkXLdH5LbxDrs1_D4GiAoyMfx7sDc-coVdCWelHbNZ0-T41qSaw9_s-H5kiV7jEhXW1l4uJgh-vHYd7UBnAAzQU64Y1dIOQvpLR6wLiWfj2Ru8M-YqMhcRyG7_KbYaA5VpOnhnJWoOH5H7BJZDeRW3xTgZSNRQBxU14zcRx-55szBbvZfCvzIGoOeR5tDv1HuADyEHrOzHIBLjeM/https://www.amazon.in/stores/page/2E848CEA-CFF3-43AB-83D6-6442709AF551/?_encoding=UTF8&store_ref=SB_A09425167J3VBMR76S4O-A01386152TJKRBGQBSLVD&pd_rd_plhdr=t&aaxitk=ce5b915b99a9cc58dd558d64f2975a3c&hsa_cr_id=2129419780602&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=Mm3HJIdB68&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                          - link "CG Mobile" [ref=e3269] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JFmHFrs1H1MjVKoo8ccdtJUAAAGfHIBP7AoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAYlhUK/clv1c_ek-wxIHXFcbWDQHEa4vDoGk9I0-SK3ZUaLRhOOH3v4Npu3LhN1XS8KglfgjihM5LzoXYILQEpomCustdp-9CFjs8JsjN1yEKz5mEjOmZUB02jSD1NMQV3GQ9Yv1n5qKQFPg7n7SayJvsZEC8nfq-sc_JaF2dl0EqkiGgD_Sr0JsPAdt8cr_BbNoIoPBaJlMnNsx1VBornYDLyMrmrdhwnjPNCL9uVRukLS1vhptZChJKdk67gcOMx1QQA9HywQbZzKppnmpUvOfCYUF6reehLtIAMH244rJRNMu0rSIuL-4zRKLTQcg24X6qRtAU6bdkY4malWAqc_F5rABrlGkMq0OYlkYBmzc33VagjJZkayB-MoLcq01f5DG-TTu7jRnI3FbIbVL8Kiwn58ZK3rA0VA5ApVJDq9u42hnHJ0AdIRhfuvIGaPCTUKlqQFfGUnfZfy_lWgxub-BsRY0_jE9wouZuD36Ev0FNfWSXbfIHli4Z3U4BpTNzmPrnB06xDbxwihcYg0YwmQHDR6pMwYmN4jg68YBHTPn3QORJA4OvK2KPWaypBTYkKs45WpCo5g52P1grTHxO4Y9oPIXjZBhu_TfeJ0NsiYcqL82ov_uk5kpXazGRzolMkYtC-r7txyoKs8HWrbV7JkMqkaYu7JD6D4rcSM9QR1TkXAyJ5j6QtQS0U32o5QmFxzTkBlgVZNrJSHzeGwtWn5L48byW3Z3e_trJzP6lO-aaTo9BGlsdF4n46MhcJ4IciNB9oxrp4heAoe_BfPG4om6f0GupW4ONbNMj1mfw0OS5JG5-OFxb32K-wm-CNshuy4Ng1O9tfhEN3IRvJGlXOf9tRpD1A6pxztO97sIX3ex5aZYLp2-41_HE2b4nIXN3JGe6oG2wvpldLH6yQQN9liFdyh8Vzxr7q8W8Rhc0BbXYc5OytNKVn8_i1zybT7PNRkfgr_4jG7FQzWAktBF-HFrH454-71wVCeqD2h0Pwvnygxa2KsaGiHh2Zl8OS6wThQmwzWcT6zMkKItuP6qN5kTImjSeA1ftRXfGEgKXY4bFRbcma6CHSuBQeZF8N6AX7pDmWGtnZB0c4YUM6a0gbSBavQSiqfBMjGwLv6-v1IrscSniw6zUuMyP6Um14Wmc6WcFwGy2Oy3YNvgwB6lPYEDlliS4rd2xqAR-pEcqM5u3AWDmLzQiXNUdpT9OBl9kzWHHM08BnUZfCRjoEeWHtVwqpx_NmcPjtzqCqcS4ew_67apeYxp9dr5LAzsr1QPpOuLqikKCSp5YnGEzhycB9zeGuCg35QjfoTtGApCInO7O--L0gEFSiTZFkmaNS0Avdp9N6FUtiV1NYKEI-x8-nnY1l5ATo5myP85B9cmlPmspgVq5-3__KCQIkOxePubQ_K-r9buooofuC7mvMcS6cDcBkfwnRp9KAOyW5Wtcnm2zbCi6UHgGaRcZQlSOFKKbjBxbkjIBEi55j1Y-ZhKvUkXLdH5LbxDrs1_D4GiAoyMfx7sDc-coVdCWelHbNZ0-T41qSaw9_s-H5kiV7jEhXW1l4uJgh-vHYd7UBnAAzQU64Y1dIOQvpLR6wLiWfj2Ru8M-YqMhcRyG7_KbYaA5VpOnhnJWoOH5H7BJZDeRW3xTgZSNRQBxU14zcRx-55szBbvZfCvzIGoOeR5tDv1HuADyEHrOzHIBLjeM/https://www.amazon.in/stores/page/2E848CEA-CFF3-43AB-83D6-6442709AF551/?_encoding=UTF8&store_ref=SB_A09425167J3VBMR76S4O-A01386152TJKRBGQBSLVD&pd_rd_plhdr=t&aaxitk=ce5b915b99a9cc58dd558d64f2975a3c&hsa_cr_id=2129419780602&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=Mm3HJIdB68&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                            - img "CG Mobile" [ref=e3271]
+                        - generic [ref=e3272]:
+                          - link [ref=e3273] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JFmHFrs1H1MjVKoo8ccdtJUAAAGfHIBP7AoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAYlhUK/clv1c_ek-wxIHXFcbWDQHEa4vDoGk9I0-SK3ZUaLRhOOH3v4Npu3LhN1XS8KglfgjihM5LzoXYILQEpomCustdp-9CFjs8JsjN1yEKz5mEjOmZUB02jSD1NMQV3GQ9Yv1n5qKQFPg7n7SayJvsZEC8nfq-sc_JaF2dl0EqkiGgD_Sr0JsPAdt8cr_BbNoIoPBaJlMnNsx1VBornYDLyMrmrdhwnjPNCL9uVRukLS1vhptZChJKdk67gcOMx1QQA9HywQbZzKppnmpUvOfCYUF6reehLtIAMH244rJRNMu0rSIuL-4zRKLTQcg24X6qRtAU6bdkY4malWAqc_F5rABrlGkMq0OYlkYBmzc33VagjJZkayB-MoLcq01f5DG-TTu7jRnI3FbIbVL8Kiwn58ZK3rA0VA5ApVJDq9u42hnHJ0AdIRhfuvIGaPCTUKlqQFfGUnfZfy_lWgxub-BsRY0_jE9wouZuD36Ev0FNfWSXbfIHli4Z3U4BpTNzmPrnB06xDbxwihcYg0YwmQHDR6pMwYmN4jg68YBHTPn3QORJA4OvK2KPWaypBTYkKs45WpCo5g52P1grTHxO4Y9oPIXjZBhu_TfeJ0NsiYcqL82ov_uk5kpXazGRzolMkYtC-r7txyoKs8HWrbV7JkMqkaYu7JD6D4rcSM9QR1TkXAyJ5j6QtQS0U32o5QmFxzTkBlgVZNrJSHzeGwtWn5L48byW3Z3e_trJzP6lO-aaTo9BGlsdF4n46MhcJ4IciNB9oxrp4heAoe_BfPG4om6f0GupW4ONbNMj1mfw0OS5JG5-OFxb32K-wm-CNshuy4Ng1O9tfhEN3IRvJGlXOf9tRpD1A6pxztO97sIX3ex5aZYLp2-41_HE2b4nIXN3JGe6oG2wvpldLH6yQQN9liFdyh8Vzxr7q8W8Rhc0BbXYc5OytNKVn8_i1zybT7PNRkfgr_4jG7FQzWAktBF-HFrH454-71wVCeqD2h0Pwvnygxa2KsaGiHh2Zl8OS6wThQmwzWcT6zMkKItuP6qN5kTImjSeA1ftRXfGEgKXY4bFRbcma6CHSuBQeZF8N6AX7pDmWGtnZB0c4YUM6a0gbSBavQSiqfBMjGwLv6-v1IrscSniw6zUuMyP6Um14Wmc6WcFwGy2Oy3YNvgwB6lPYEDlliS4rd2xqAR-pEcqM5u3AWDmLzQiXNUdpT9OBl9kzWHHM08BnUZfCRjoEeWHtVwqpx_NmcPjtzqCqcS4ew_67apeYxp9dr5LAzsr1QPpOuLqikKCSp5YnGEzhycB9zeGuCg35QjfoTtGApCInO7O--L0gEFSiTZFkmaNS0Avdp9N6FUtiV1NYKEI-x8-nnY1l5ATo5myP85B9cmlPmspgVq5-3__KCQIkOxePubQ_K-r9buooofuC7mvMcS6cDcBkfwnRp9KAOyW5Wtcnm2zbCi6UHgGaRcZQlSOFKKbjBxbkjIBEi55j1Y-ZhKvUkXLdH5LbxDrs1_D4GiAoyMfx7sDc-coVdCWelHbNZ0-T41qSaw9_s-H5kiV7jEhXW1l4uJgh-vHYd7UBnAAzQU64Y1dIOQvpLR6wLiWfj2Ru8M-YqMhcRyG7_KbYaA5VpOnhnJWoOH5H7BJZDeRW3xTgZSNRQBxU14zcRx-55szBbvZfCvzIGoOeR5tDv1HuADyEHrOzHIBLjeM/https://www.amazon.in/stores/page/2E848CEA-CFF3-43AB-83D6-6442709AF551/?_encoding=UTF8&store_ref=SB_A09425167J3VBMR76S4O-A01386152TJKRBGQBSLVD&pd_rd_plhdr=t&aaxitk=ce5b915b99a9cc58dd558d64f2975a3c&hsa_cr_id=2129419780602&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=Mm3HJIdB68&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                          - link "Guess Official Licensed iPhone 14/13 Series Cases" [ref=e3274] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JFmHFrs1H1MjVKoo8ccdtJUAAAGfHIBP7AoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAYlhUK/clv1c_ek-wxIHXFcbWDQHEa4vDoGk9I0-SK3ZUaLRhOOH3v4Npu3LhN1XS8KglfgjihM5LzoXYILQEpomCustdp-9CFjs8JsjN1yEKz5mEjOmZUB02jSD1NMQV3GQ9Yv1n5qKQFPg7n7SayJvsZEC8nfq-sc_JaF2dl0EqkiGgD_Sr0JsPAdt8cr_BbNoIoPBaJlMnNsx1VBornYDLyMrmrdhwnjPNCL9uVRukLS1vhptZChJKdk67gcOMx1QQA9HywQbZzKppnmpUvOfCYUF6reehLtIAMH244rJRNMu0rSIuL-4zRKLTQcg24X6qRtAU6bdkY4malWAqc_F5rABrlGkMq0OYlkYBmzc33VagjJZkayB-MoLcq01f5DG-TTu7jRnI3FbIbVL8Kiwn58ZK3rA0VA5ApVJDq9u42hnHJ0AdIRhfuvIGaPCTUKlqQFfGUnfZfy_lWgxub-BsRY0_jE9wouZuD36Ev0FNfWSXbfIHli4Z3U4BpTNzmPrnB06xDbxwihcYg0YwmQHDR6pMwYmN4jg68YBHTPn3QORJA4OvK2KPWaypBTYkKs45WpCo5g52P1grTHxO4Y9oPIXjZBhu_TfeJ0NsiYcqL82ov_uk5kpXazGRzolMkYtC-r7txyoKs8HWrbV7JkMqkaYu7JD6D4rcSM9QR1TkXAyJ5j6QtQS0U32o5QmFxzTkBlgVZNrJSHzeGwtWn5L48byW3Z3e_trJzP6lO-aaTo9BGlsdF4n46MhcJ4IciNB9oxrp4heAoe_BfPG4om6f0GupW4ONbNMj1mfw0OS5JG5-OFxb32K-wm-CNshuy4Ng1O9tfhEN3IRvJGlXOf9tRpD1A6pxztO97sIX3ex5aZYLp2-41_HE2b4nIXN3JGe6oG2wvpldLH6yQQN9liFdyh8Vzxr7q8W8Rhc0BbXYc5OytNKVn8_i1zybT7PNRkfgr_4jG7FQzWAktBF-HFrH454-71wVCeqD2h0Pwvnygxa2KsaGiHh2Zl8OS6wThQmwzWcT6zMkKItuP6qN5kTImjSeA1ftRXfGEgKXY4bFRbcma6CHSuBQeZF8N6AX7pDmWGtnZB0c4YUM6a0gbSBavQSiqfBMjGwLv6-v1IrscSniw6zUuMyP6Um14Wmc6WcFwGy2Oy3YNvgwB6lPYEDlliS4rd2xqAR-pEcqM5u3AWDmLzQiXNUdpT9OBl9kzWHHM08BnUZfCRjoEeWHtVwqpx_NmcPjtzqCqcS4ew_67apeYxp9dr5LAzsr1QPpOuLqikKCSp5YnGEzhycB9zeGuCg35QjfoTtGApCInO7O--L0gEFSiTZFkmaNS0Avdp9N6FUtiV1NYKEI-x8-nnY1l5ATo5myP85B9cmlPmspgVq5-3__KCQIkOxePubQ_K-r9buooofuC7mvMcS6cDcBkfwnRp9KAOyW5Wtcnm2zbCi6UHgGaRcZQlSOFKKbjBxbkjIBEi55j1Y-ZhKvUkXLdH5LbxDrs1_D4GiAoyMfx7sDc-coVdCWelHbNZ0-T41qSaw9_s-H5kiV7jEhXW1l4uJgh-vHYd7UBnAAzQU64Y1dIOQvpLR6wLiWfj2Ru8M-YqMhcRyG7_KbYaA5VpOnhnJWoOH5H7BJZDeRW3xTgZSNRQBxU14zcRx-55szBbvZfCvzIGoOeR5tDv1HuADyEHrOzHIBLjeM/https://www.amazon.in/stores/page/2E848CEA-CFF3-43AB-83D6-6442709AF551/?_encoding=UTF8&store_ref=SB_A09425167J3VBMR76S4O-A01386152TJKRBGQBSLVD&pd_rd_plhdr=t&aaxitk=ce5b915b99a9cc58dd558d64f2975a3c&hsa_cr_id=2129419780602&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=Mm3HJIdB68&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                            - generic [ref=e3276]:
+                              - generic [ref=e3277]: Guess Official Licensed iPhone 14/13 Series Cases
+                              - generic [ref=e3278]: Guess Official Licensed iPhone 14/13 Series Cases
+                - generic [ref=e3280]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JPRt1VhYR9BLa_sWZtAW_DUAAAGfHIBP7QoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICCkAm08/clv1c_ek-wBPH3Vcba3TM2mgX3I_BwCrM5kGj0oPFju93Jyp4rvkAuff0eVv6G-y8Uc5JcfgG1ZqmqU5jwdoBlq9NGWV2KMfNXuNQP0yJB6tD_3IwCm3HTgsMBl2nx9LnUZ_J4UDcPkdOa26nOOK1SJmPf_0D7oNO4tlU9wgQzyju_zuonaYL55LpiiqABhIm3yY4bTbSZ9Ge7b2ZIi6b6tf7peNifAW2NSG74gEcA-CX-0QAarHLvJvwU4YiDu84NAi2Lhjwb89sW-Gyo3xQvhPFq5AmtgeNullCp__Eq7M4IWfbyyPodfprsXNrZVcPBLvv-OzgA_MHFHHQ9aGX-gcctUdrj_fxIS0_fLffYy6vi_mEBr4py8RrNG3y_DoORxZIMOpp08gkVhx1xVU7kJrC2gvvxXxCEuNLnGF3KZ1j4v9TOEPGP5tY67XKAVsHM1L5F6UpvpLgDNHTsLYTvlo3X-nejGY83QcFdZtESkNUgQWngSxHHNfvLYENyikWVcl3KYdKKY8FF5HwVabMy7jRGgemFYd4mrC1pbgV2DcaKUchWyWPVOVOHs-s1ZNmcvYeDXdwchj0pYDoFc3Aw9pvWOl00h3Iw3PuP4CnQnWpmzdPhmMxTvJ-RI0JJwa_zzwD_woqbDMVrxljkuDDD1eZrBTlxdH4ArM2bbI22EQxvQ3ASntqYd4rgvvdtwd0E1AIFCVDXJSULeobXmMwntzVzqqI-hBiQyAHIYAYVZnSwa2hfe2gVPnZ4-uAKK2AYTd3leZD30wJuH-FFDqE2eq6mwSOYJOhUZfaFBFLWV0oQI_ftPa1kKR_d-Gll08kOLxfXmRC4ubknSzvpcSc3M1s1ejDg4fYU7rM73PlJPmhm3NNHJlZg6fROuMRz7vifBfSTq0RoHgE7N6r7yaMurvkZ4j6mBNWR5w99Kxh6VNyBq5uR7mMsveIDuh04zNfBEtjjV8pMOWNKnL7DztME-zSghdqXFfxMFHghxiGKtwRCeHVIl5MfRbC708L0gRGL-lAZeCz0fBsl-CfIwdvCXLIBhvIy_c2SyI6vr3hcHGafHykQoMoudiPWcXmKXH1oHVbc2g_xmADrTtBNdNKu_GjPi-V0JMR-q-yL3jeO2pAbbJ55FEGp4QkYJ_NYeKBG84TNmpeSd4G0jZXmOEKPsBbkwZAvAw_uELYtvYVUde3m9DVgXO87J6FObvR80IcVG7sQOc5sSp8Wt8sED768ivBpNlkHZf-r0drd1TAnG89-4yCK6M_1nJkW7d5c_xpXYke3Xz8whVV41ryAlraHHNEsoQqu_82ThOZA_a1fZcdApvcVvHRdzSe4eZJU9OadF4WRcGctiHy6P2y49-gsUjE8N8j5X3TLDoijVhBj6rXX-90ePfouoiIJppnosM7o_KtEt0wnEPaLYe2OrGxW_zpExWXrHFVXv3QGUS6hRR6PICTq7g1q4-PTpwz6DWwH_bqkkBzkZAjLcqHT9D1CTKlaK5HPa1N1x9lGfi_Et2t0SFiUodB6p4cWpKIhh4j9cuzZ1omZe_hvFBh2KREGBaZ_0mf6EtDwM8NX3f0Zqi4IsHwBrHg2_zmJTbnHRI15RxTessS44c2wRmDFECqRMByMz1Qm6lAPMJq-YAAwrVVZnEIp0mhv8328BbtFYpdRcZZ9oOQ3LkLlpvNIN3cyfqc/https://www.amazon.in/stores/page/FF84CF67-3D66-4BCD-BF32-DE2127B5B6B2/?_encoding=UTF8&store_ref=SB_A0178280L1B7Z08RK9KF-A05155141KLNRMPKGSO61&pd_rd_plhdr=t&aaxitk=32996a6bf0dfefdc8efac049087d2d9d&hsa_cr_id=7726131220002&lp_asins=B0B9YQZ289%2CB0B9Z9BNLR&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=EyvkOcU3J6&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                      - link "Ringke" [ref=e3281] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JPRt1VhYR9BLa_sWZtAW_DUAAAGfHIBP7QoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICCkAm08/clv1c_ek-wBPH3Vcba3TM2mgX3I_BwCrM5kGj0oPFju93Jyp4rvkAuff0eVv6G-y8Uc5JcfgG1ZqmqU5jwdoBlq9NGWV2KMfNXuNQP0yJB6tD_3IwCm3HTgsMBl2nx9LnUZ_J4UDcPkdOa26nOOK1SJmPf_0D7oNO4tlU9wgQzyju_zuonaYL55LpiiqABhIm3yY4bTbSZ9Ge7b2ZIi6b6tf7peNifAW2NSG74gEcA-CX-0QAarHLvJvwU4YiDu84NAi2Lhjwb89sW-Gyo3xQvhPFq5AmtgeNullCp__Eq7M4IWfbyyPodfprsXNrZVcPBLvv-OzgA_MHFHHQ9aGX-gcctUdrj_fxIS0_fLffYy6vi_mEBr4py8RrNG3y_DoORxZIMOpp08gkVhx1xVU7kJrC2gvvxXxCEuNLnGF3KZ1j4v9TOEPGP5tY67XKAVsHM1L5F6UpvpLgDNHTsLYTvlo3X-nejGY83QcFdZtESkNUgQWngSxHHNfvLYENyikWVcl3KYdKKY8FF5HwVabMy7jRGgemFYd4mrC1pbgV2DcaKUchWyWPVOVOHs-s1ZNmcvYeDXdwchj0pYDoFc3Aw9pvWOl00h3Iw3PuP4CnQnWpmzdPhmMxTvJ-RI0JJwa_zzwD_woqbDMVrxljkuDDD1eZrBTlxdH4ArM2bbI22EQxvQ3ASntqYd4rgvvdtwd0E1AIFCVDXJSULeobXmMwntzVzqqI-hBiQyAHIYAYVZnSwa2hfe2gVPnZ4-uAKK2AYTd3leZD30wJuH-FFDqE2eq6mwSOYJOhUZfaFBFLWV0oQI_ftPa1kKR_d-Gll08kOLxfXmRC4ubknSzvpcSc3M1s1ejDg4fYU7rM73PlJPmhm3NNHJlZg6fROuMRz7vifBfSTq0RoHgE7N6r7yaMurvkZ4j6mBNWR5w99Kxh6VNyBq5uR7mMsveIDuh04zNfBEtjjV8pMOWNKnL7DztME-zSghdqXFfxMFHghxiGKtwRCeHVIl5MfRbC708L0gRGL-lAZeCz0fBsl-CfIwdvCXLIBhvIy_c2SyI6vr3hcHGafHykQoMoudiPWcXmKXH1oHVbc2g_xmADrTtBNdNKu_GjPi-V0JMR-q-yL3jeO2pAbbJ55FEGp4QkYJ_NYeKBG84TNmpeSd4G0jZXmOEKPsBbkwZAvAw_uELYtvYVUde3m9DVgXO87J6FObvR80IcVG7sQOc5sSp8Wt8sED768ivBpNlkHZf-r0drd1TAnG89-4yCK6M_1nJkW7d5c_xpXYke3Xz8whVV41ryAlraHHNEsoQqu_82ThOZA_a1fZcdApvcVvHRdzSe4eZJU9OadF4WRcGctiHy6P2y49-gsUjE8N8j5X3TLDoijVhBj6rXX-90ePfouoiIJppnosM7o_KtEt0wnEPaLYe2OrGxW_zpExWXrHFVXv3QGUS6hRR6PICTq7g1q4-PTpwz6DWwH_bqkkBzkZAjLcqHT9D1CTKlaK5HPa1N1x9lGfi_Et2t0SFiUodB6p4cWpKIhh4j9cuzZ1omZe_hvFBh2KREGBaZ_0mf6EtDwM8NX3f0Zqi4IsHwBrHg2_zmJTbnHRI15RxTessS44c2wRmDFECqRMByMz1Qm6lAPMJq-YAAwrVVZnEIp0mhv8328BbtFYpdRcZZ9oOQ3LkLlpvNIN3cyfqc/https://www.amazon.in/stores/page/FF84CF67-3D66-4BCD-BF32-DE2127B5B6B2/?_encoding=UTF8&store_ref=SB_A0178280L1B7Z08RK9KF-A05155141KLNRMPKGSO61&pd_rd_plhdr=t&aaxitk=32996a6bf0dfefdc8efac049087d2d9d&hsa_cr_id=7726131220002&lp_asins=B0B9YQZ289%2CB0B9Z9BNLR&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=EyvkOcU3J6&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                        - img "Ringke" [ref=e3282]
+                      - generic [ref=e3284]:
+                        - generic [ref=e3285]:
+                          - link [ref=e3286] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JPRt1VhYR9BLa_sWZtAW_DUAAAGfHIBP7QoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICCkAm08/clv1c_ek-wBPH3Vcba3TM2mgX3I_BwCrM5kGj0oPFju93Jyp4rvkAuff0eVv6G-y8Uc5JcfgG1ZqmqU5jwdoBlq9NGWV2KMfNXuNQP0yJB6tD_3IwCm3HTgsMBl2nx9LnUZ_J4UDcPkdOa26nOOK1SJmPf_0D7oNO4tlU9wgQzyju_zuonaYL55LpiiqABhIm3yY4bTbSZ9Ge7b2ZIi6b6tf7peNifAW2NSG74gEcA-CX-0QAarHLvJvwU4YiDu84NAi2Lhjwb89sW-Gyo3xQvhPFq5AmtgeNullCp__Eq7M4IWfbyyPodfprsXNrZVcPBLvv-OzgA_MHFHHQ9aGX-gcctUdrj_fxIS0_fLffYy6vi_mEBr4py8RrNG3y_DoORxZIMOpp08gkVhx1xVU7kJrC2gvvxXxCEuNLnGF3KZ1j4v9TOEPGP5tY67XKAVsHM1L5F6UpvpLgDNHTsLYTvlo3X-nejGY83QcFdZtESkNUgQWngSxHHNfvLYENyikWVcl3KYdKKY8FF5HwVabMy7jRGgemFYd4mrC1pbgV2DcaKUchWyWPVOVOHs-s1ZNmcvYeDXdwchj0pYDoFc3Aw9pvWOl00h3Iw3PuP4CnQnWpmzdPhmMxTvJ-RI0JJwa_zzwD_woqbDMVrxljkuDDD1eZrBTlxdH4ArM2bbI22EQxvQ3ASntqYd4rgvvdtwd0E1AIFCVDXJSULeobXmMwntzVzqqI-hBiQyAHIYAYVZnSwa2hfe2gVPnZ4-uAKK2AYTd3leZD30wJuH-FFDqE2eq6mwSOYJOhUZfaFBFLWV0oQI_ftPa1kKR_d-Gll08kOLxfXmRC4ubknSzvpcSc3M1s1ejDg4fYU7rM73PlJPmhm3NNHJlZg6fROuMRz7vifBfSTq0RoHgE7N6r7yaMurvkZ4j6mBNWR5w99Kxh6VNyBq5uR7mMsveIDuh04zNfBEtjjV8pMOWNKnL7DztME-zSghdqXFfxMFHghxiGKtwRCeHVIl5MfRbC708L0gRGL-lAZeCz0fBsl-CfIwdvCXLIBhvIy_c2SyI6vr3hcHGafHykQoMoudiPWcXmKXH1oHVbc2g_xmADrTtBNdNKu_GjPi-V0JMR-q-yL3jeO2pAbbJ55FEGp4QkYJ_NYeKBG84TNmpeSd4G0jZXmOEKPsBbkwZAvAw_uELYtvYVUde3m9DVgXO87J6FObvR80IcVG7sQOc5sSp8Wt8sED768ivBpNlkHZf-r0drd1TAnG89-4yCK6M_1nJkW7d5c_xpXYke3Xz8whVV41ryAlraHHNEsoQqu_82ThOZA_a1fZcdApvcVvHRdzSe4eZJU9OadF4WRcGctiHy6P2y49-gsUjE8N8j5X3TLDoijVhBj6rXX-90ePfouoiIJppnosM7o_KtEt0wnEPaLYe2OrGxW_zpExWXrHFVXv3QGUS6hRR6PICTq7g1q4-PTpwz6DWwH_bqkkBzkZAjLcqHT9D1CTKlaK5HPa1N1x9lGfi_Et2t0SFiUodB6p4cWpKIhh4j9cuzZ1omZe_hvFBh2KREGBaZ_0mf6EtDwM8NX3f0Zqi4IsHwBrHg2_zmJTbnHRI15RxTessS44c2wRmDFECqRMByMz1Qm6lAPMJq-YAAwrVVZnEIp0mhv8328BbtFYpdRcZZ9oOQ3LkLlpvNIN3cyfqc/https://www.amazon.in/stores/page/FF84CF67-3D66-4BCD-BF32-DE2127B5B6B2/?_encoding=UTF8&store_ref=SB_A0178280L1B7Z08RK9KF-A05155141KLNRMPKGSO61&pd_rd_plhdr=t&aaxitk=32996a6bf0dfefdc8efac049087d2d9d&hsa_cr_id=7726131220002&lp_asins=B0B9YQZ289%2CB0B9Z9BNLR&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=EyvkOcU3J6&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                          - link "Ringke" [ref=e3287] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JPRt1VhYR9BLa_sWZtAW_DUAAAGfHIBP7QoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICCkAm08/clv1c_ek-wBPH3Vcba3TM2mgX3I_BwCrM5kGj0oPFju93Jyp4rvkAuff0eVv6G-y8Uc5JcfgG1ZqmqU5jwdoBlq9NGWV2KMfNXuNQP0yJB6tD_3IwCm3HTgsMBl2nx9LnUZ_J4UDcPkdOa26nOOK1SJmPf_0D7oNO4tlU9wgQzyju_zuonaYL55LpiiqABhIm3yY4bTbSZ9Ge7b2ZIi6b6tf7peNifAW2NSG74gEcA-CX-0QAarHLvJvwU4YiDu84NAi2Lhjwb89sW-Gyo3xQvhPFq5AmtgeNullCp__Eq7M4IWfbyyPodfprsXNrZVcPBLvv-OzgA_MHFHHQ9aGX-gcctUdrj_fxIS0_fLffYy6vi_mEBr4py8RrNG3y_DoORxZIMOpp08gkVhx1xVU7kJrC2gvvxXxCEuNLnGF3KZ1j4v9TOEPGP5tY67XKAVsHM1L5F6UpvpLgDNHTsLYTvlo3X-nejGY83QcFdZtESkNUgQWngSxHHNfvLYENyikWVcl3KYdKKY8FF5HwVabMy7jRGgemFYd4mrC1pbgV2DcaKUchWyWPVOVOHs-s1ZNmcvYeDXdwchj0pYDoFc3Aw9pvWOl00h3Iw3PuP4CnQnWpmzdPhmMxTvJ-RI0JJwa_zzwD_woqbDMVrxljkuDDD1eZrBTlxdH4ArM2bbI22EQxvQ3ASntqYd4rgvvdtwd0E1AIFCVDXJSULeobXmMwntzVzqqI-hBiQyAHIYAYVZnSwa2hfe2gVPnZ4-uAKK2AYTd3leZD30wJuH-FFDqE2eq6mwSOYJOhUZfaFBFLWV0oQI_ftPa1kKR_d-Gll08kOLxfXmRC4ubknSzvpcSc3M1s1ejDg4fYU7rM73PlJPmhm3NNHJlZg6fROuMRz7vifBfSTq0RoHgE7N6r7yaMurvkZ4j6mBNWR5w99Kxh6VNyBq5uR7mMsveIDuh04zNfBEtjjV8pMOWNKnL7DztME-zSghdqXFfxMFHghxiGKtwRCeHVIl5MfRbC708L0gRGL-lAZeCz0fBsl-CfIwdvCXLIBhvIy_c2SyI6vr3hcHGafHykQoMoudiPWcXmKXH1oHVbc2g_xmADrTtBNdNKu_GjPi-V0JMR-q-yL3jeO2pAbbJ55FEGp4QkYJ_NYeKBG84TNmpeSd4G0jZXmOEKPsBbkwZAvAw_uELYtvYVUde3m9DVgXO87J6FObvR80IcVG7sQOc5sSp8Wt8sED768ivBpNlkHZf-r0drd1TAnG89-4yCK6M_1nJkW7d5c_xpXYke3Xz8whVV41ryAlraHHNEsoQqu_82ThOZA_a1fZcdApvcVvHRdzSe4eZJU9OadF4WRcGctiHy6P2y49-gsUjE8N8j5X3TLDoijVhBj6rXX-90ePfouoiIJppnosM7o_KtEt0wnEPaLYe2OrGxW_zpExWXrHFVXv3QGUS6hRR6PICTq7g1q4-PTpwz6DWwH_bqkkBzkZAjLcqHT9D1CTKlaK5HPa1N1x9lGfi_Et2t0SFiUodB6p4cWpKIhh4j9cuzZ1omZe_hvFBh2KREGBaZ_0mf6EtDwM8NX3f0Zqi4IsHwBrHg2_zmJTbnHRI15RxTessS44c2wRmDFECqRMByMz1Qm6lAPMJq-YAAwrVVZnEIp0mhv8328BbtFYpdRcZZ9oOQ3LkLlpvNIN3cyfqc/https://www.amazon.in/stores/page/FF84CF67-3D66-4BCD-BF32-DE2127B5B6B2/?_encoding=UTF8&store_ref=SB_A0178280L1B7Z08RK9KF-A05155141KLNRMPKGSO61&pd_rd_plhdr=t&aaxitk=32996a6bf0dfefdc8efac049087d2d9d&hsa_cr_id=7726131220002&lp_asins=B0B9YQZ289%2CB0B9Z9BNLR&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=EyvkOcU3J6&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                            - img "Ringke" [ref=e3289]
+                        - generic [ref=e3290]:
+                          - link [ref=e3291] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JPRt1VhYR9BLa_sWZtAW_DUAAAGfHIBP7QoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICCkAm08/clv1c_ek-wBPH3Vcba3TM2mgX3I_BwCrM5kGj0oPFju93Jyp4rvkAuff0eVv6G-y8Uc5JcfgG1ZqmqU5jwdoBlq9NGWV2KMfNXuNQP0yJB6tD_3IwCm3HTgsMBl2nx9LnUZ_J4UDcPkdOa26nOOK1SJmPf_0D7oNO4tlU9wgQzyju_zuonaYL55LpiiqABhIm3yY4bTbSZ9Ge7b2ZIi6b6tf7peNifAW2NSG74gEcA-CX-0QAarHLvJvwU4YiDu84NAi2Lhjwb89sW-Gyo3xQvhPFq5AmtgeNullCp__Eq7M4IWfbyyPodfprsXNrZVcPBLvv-OzgA_MHFHHQ9aGX-gcctUdrj_fxIS0_fLffYy6vi_mEBr4py8RrNG3y_DoORxZIMOpp08gkVhx1xVU7kJrC2gvvxXxCEuNLnGF3KZ1j4v9TOEPGP5tY67XKAVsHM1L5F6UpvpLgDNHTsLYTvlo3X-nejGY83QcFdZtESkNUgQWngSxHHNfvLYENyikWVcl3KYdKKY8FF5HwVabMy7jRGgemFYd4mrC1pbgV2DcaKUchWyWPVOVOHs-s1ZNmcvYeDXdwchj0pYDoFc3Aw9pvWOl00h3Iw3PuP4CnQnWpmzdPhmMxTvJ-RI0JJwa_zzwD_woqbDMVrxljkuDDD1eZrBTlxdH4ArM2bbI22EQxvQ3ASntqYd4rgvvdtwd0E1AIFCVDXJSULeobXmMwntzVzqqI-hBiQyAHIYAYVZnSwa2hfe2gVPnZ4-uAKK2AYTd3leZD30wJuH-FFDqE2eq6mwSOYJOhUZfaFBFLWV0oQI_ftPa1kKR_d-Gll08kOLxfXmRC4ubknSzvpcSc3M1s1ejDg4fYU7rM73PlJPmhm3NNHJlZg6fROuMRz7vifBfSTq0RoHgE7N6r7yaMurvkZ4j6mBNWR5w99Kxh6VNyBq5uR7mMsveIDuh04zNfBEtjjV8pMOWNKnL7DztME-zSghdqXFfxMFHghxiGKtwRCeHVIl5MfRbC708L0gRGL-lAZeCz0fBsl-CfIwdvCXLIBhvIy_c2SyI6vr3hcHGafHykQoMoudiPWcXmKXH1oHVbc2g_xmADrTtBNdNKu_GjPi-V0JMR-q-yL3jeO2pAbbJ55FEGp4QkYJ_NYeKBG84TNmpeSd4G0jZXmOEKPsBbkwZAvAw_uELYtvYVUde3m9DVgXO87J6FObvR80IcVG7sQOc5sSp8Wt8sED768ivBpNlkHZf-r0drd1TAnG89-4yCK6M_1nJkW7d5c_xpXYke3Xz8whVV41ryAlraHHNEsoQqu_82ThOZA_a1fZcdApvcVvHRdzSe4eZJU9OadF4WRcGctiHy6P2y49-gsUjE8N8j5X3TLDoijVhBj6rXX-90ePfouoiIJppnosM7o_KtEt0wnEPaLYe2OrGxW_zpExWXrHFVXv3QGUS6hRR6PICTq7g1q4-PTpwz6DWwH_bqkkBzkZAjLcqHT9D1CTKlaK5HPa1N1x9lGfi_Et2t0SFiUodB6p4cWpKIhh4j9cuzZ1omZe_hvFBh2KREGBaZ_0mf6EtDwM8NX3f0Zqi4IsHwBrHg2_zmJTbnHRI15RxTessS44c2wRmDFECqRMByMz1Qm6lAPMJq-YAAwrVVZnEIp0mhv8328BbtFYpdRcZZ9oOQ3LkLlpvNIN3cyfqc/https://www.amazon.in/stores/page/FF84CF67-3D66-4BCD-BF32-DE2127B5B6B2/?_encoding=UTF8&store_ref=SB_A0178280L1B7Z08RK9KF-A05155141KLNRMPKGSO61&pd_rd_plhdr=t&aaxitk=32996a6bf0dfefdc8efac049087d2d9d&hsa_cr_id=7726131220002&lp_asins=B0B9YQZ289%2CB0B9Z9BNLR&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=EyvkOcU3J6&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                          - link "Ringke Covers And Accessories For iPhone 14" [ref=e3292] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JPRt1VhYR9BLa_sWZtAW_DUAAAGfHIBP7QoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICCkAm08/clv1c_ek-wBPH3Vcba3TM2mgX3I_BwCrM5kGj0oPFju93Jyp4rvkAuff0eVv6G-y8Uc5JcfgG1ZqmqU5jwdoBlq9NGWV2KMfNXuNQP0yJB6tD_3IwCm3HTgsMBl2nx9LnUZ_J4UDcPkdOa26nOOK1SJmPf_0D7oNO4tlU9wgQzyju_zuonaYL55LpiiqABhIm3yY4bTbSZ9Ge7b2ZIi6b6tf7peNifAW2NSG74gEcA-CX-0QAarHLvJvwU4YiDu84NAi2Lhjwb89sW-Gyo3xQvhPFq5AmtgeNullCp__Eq7M4IWfbyyPodfprsXNrZVcPBLvv-OzgA_MHFHHQ9aGX-gcctUdrj_fxIS0_fLffYy6vi_mEBr4py8RrNG3y_DoORxZIMOpp08gkVhx1xVU7kJrC2gvvxXxCEuNLnGF3KZ1j4v9TOEPGP5tY67XKAVsHM1L5F6UpvpLgDNHTsLYTvlo3X-nejGY83QcFdZtESkNUgQWngSxHHNfvLYENyikWVcl3KYdKKY8FF5HwVabMy7jRGgemFYd4mrC1pbgV2DcaKUchWyWPVOVOHs-s1ZNmcvYeDXdwchj0pYDoFc3Aw9pvWOl00h3Iw3PuP4CnQnWpmzdPhmMxTvJ-RI0JJwa_zzwD_woqbDMVrxljkuDDD1eZrBTlxdH4ArM2bbI22EQxvQ3ASntqYd4rgvvdtwd0E1AIFCVDXJSULeobXmMwntzVzqqI-hBiQyAHIYAYVZnSwa2hfe2gVPnZ4-uAKK2AYTd3leZD30wJuH-FFDqE2eq6mwSOYJOhUZfaFBFLWV0oQI_ftPa1kKR_d-Gll08kOLxfXmRC4ubknSzvpcSc3M1s1ejDg4fYU7rM73PlJPmhm3NNHJlZg6fROuMRz7vifBfSTq0RoHgE7N6r7yaMurvkZ4j6mBNWR5w99Kxh6VNyBq5uR7mMsveIDuh04zNfBEtjjV8pMOWNKnL7DztME-zSghdqXFfxMFHghxiGKtwRCeHVIl5MfRbC708L0gRGL-lAZeCz0fBsl-CfIwdvCXLIBhvIy_c2SyI6vr3hcHGafHykQoMoudiPWcXmKXH1oHVbc2g_xmADrTtBNdNKu_GjPi-V0JMR-q-yL3jeO2pAbbJ55FEGp4QkYJ_NYeKBG84TNmpeSd4G0jZXmOEKPsBbkwZAvAw_uELYtvYVUde3m9DVgXO87J6FObvR80IcVG7sQOc5sSp8Wt8sED768ivBpNlkHZf-r0drd1TAnG89-4yCK6M_1nJkW7d5c_xpXYke3Xz8whVV41ryAlraHHNEsoQqu_82ThOZA_a1fZcdApvcVvHRdzSe4eZJU9OadF4WRcGctiHy6P2y49-gsUjE8N8j5X3TLDoijVhBj6rXX-90ePfouoiIJppnosM7o_KtEt0wnEPaLYe2OrGxW_zpExWXrHFVXv3QGUS6hRR6PICTq7g1q4-PTpwz6DWwH_bqkkBzkZAjLcqHT9D1CTKlaK5HPa1N1x9lGfi_Et2t0SFiUodB6p4cWpKIhh4j9cuzZ1omZe_hvFBh2KREGBaZ_0mf6EtDwM8NX3f0Zqi4IsHwBrHg2_zmJTbnHRI15RxTessS44c2wRmDFECqRMByMz1Qm6lAPMJq-YAAwrVVZnEIp0mhv8328BbtFYpdRcZZ9oOQ3LkLlpvNIN3cyfqc/https://www.amazon.in/stores/page/FF84CF67-3D66-4BCD-BF32-DE2127B5B6B2/?_encoding=UTF8&store_ref=SB_A0178280L1B7Z08RK9KF-A05155141KLNRMPKGSO61&pd_rd_plhdr=t&aaxitk=32996a6bf0dfefdc8efac049087d2d9d&hsa_cr_id=7726131220002&lp_asins=B0B9YQZ289%2CB0B9Z9BNLR&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=EyvkOcU3J6&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                            - generic [ref=e3294]:
+                              - generic [ref=e3295]: Ringke Covers And Accessories For iPhone 14
+                              - generic [ref=e3296]: Ringke Covers And Accessories For iPhone 14
+                - generic [ref=e3298]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JIGaJs2mgKXVgw9T3K5x4KwAAAGfHIBP7goAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICALvR0M/clv1c_ek-wBIHXFcbWDn2nI5drJ16WdB1VqvSN8rbmdnyij-NYrmoCDisUUNdv6cowppIb44XbIAR9Zkho0E-B4EdeUehGIWm0lCIJ5xFMCLH7_0gGSRnITDBJfoxi6_BOBhJyUt6bhLVayac3_KUXRFoSPknJSJ2dlUkKEnWwSTehpNI_OauZGHclUz0UHOKSFFdes6UoJFqjzyYIV-5muU2Y6vy3tlV3zIacFWbmgBf2sLzNQDnRwwPsf5TfZ-jwHlZ7mtZwTZpx8ymcyPPTZfCsmsStjaGTgzdz2wxsexhwcDmyCjCzNT8KH1c7nmSUsl6xrNBQky2rjVksmgNnvCFF9JLRa5JRa36B6-abg5Z4awghJz0_Bp8HLjDFtkQmFiZgM7G-Ry_QbZJjG9Xnu17XJq9Du2M9jRa7OC7HI4ckmvuc10j5HrceVKkNntMkt3dCS0uJANAYt0q9-CwmmWJhyR__-D8HUs2lYk-g-heay7m1PGMUgVVHiKXGVfGhHjvhKvAWaUVw6nIsomUfECpmqdY1MJTsWTW3L3aHKvqN6dnx28e3SNKvWIWFt2Fe01FD-c_M8bKaq3Zbx5oIKbOstK16rK_RO1zLe06PxePBBNNCAz39Lu9gEFgcVvP5vHNmJG9MCQneGiIl1Ve3glUugA3yxAYsMdlOPwC35JNL_fy-LvD7T_Wt2RvvtPN_72H36o5mmhN9iAWgCotdogggkxy4LsBNkwHjU7mrv7R0k-FKzTYC5PI4RngU57KsPhJsy5r9yATTT7M1IIVXXYgez0cgkHsI0DHT7tledPNk-8a77zf8U-qEkoxJx_DvZU_gSQSunMJqfnHaNVpAmNzshpdIYN6jtKr00gzGbGQLjSxhwtvbxSBTMe6LXUBxEDAsezGwjtAn9iAFcxX9I0BXXRESsiRFx7q9z_VtTzXrEyYQPfSp1H8mu7dRlT5-Qyo_wXl8aHFZPvBmG7d1yTAzDP6Eq5lLV1r56SVLNVN7aqyu857QqpfoGo0yGc8CJSxnaCDW0I4Ac2BB5TADWt7sDpYBz7axuLWMwTbC9yLNTElAdE7IqiaDcS9DBcdY8zIT9Ku-ws3vAJ608achURAcdkOBZ4fwQDLSVhPtfftBSrnRkN9cl3SgvnBWVDo0Nd_8VZulVqx-EhPFPomOlkJ8_aipyUAPkfz0ksL8UJxZw_pvQ2BD79BaOFAZdbmgKFEPHzThqPc9ZV92Gc_fBjW2Y15v9Lo3lvl8MyNOtB5r3JRT8irWxdqauQaQ3H7skZwSngnhbc0In-83GZrUYrH9ObzOzBKMnlJECrphGd7MogsMYYCXEDYxrmGUlY-t1HYqaJw71TskPthbB2KKZ75Dqo3Q10m9hjKPom_5nFqjebhgZzvJgVbWF4s_LG7Z277fHaP3mMq7Os1apIJiKC0A8LsW-DVBezas5hFRUODtEVm9GvZqUWt2pIYxuWNOnUZ_HK8GXt18pP4p73495Zjv9nfQ4ay_B_zE3hx4Vpc2XmM20KeeII3NSpp6TT-HFk32cOTkRf6a4Urz8UrePv1HiJPKYui6MVB0TyIfqxzUy8qAaA66GpCAbnnlqi3VIq8LrpVOQIl5zqp7AbBmFnlB7AgSfLtXTr7LMxo5yg3H5mjl2kxH2VSPKvojrN5iwYHL7PtTwqLudIhDwvktIKjhxVjqOAmahZztczy9GCOv3bjM/https://www.amazon.in/stores/page/71060E63-60D0-4CFB-BA73-D3BC2D79DC66/?_encoding=UTF8&store_ref=SB_A042498616XZZEA9VVG3F-A059085531N0LZYUSTGJJ&pd_rd_plhdr=t&aaxitk=b8916dc914019a97d60c9d5107796253&hsa_cr_id=0&lp_asins=B0FQJ6GFWH%2CB0FSKXJ7F5%2CB0CN8X7TCD&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=6gNEQ3mso5&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                      - link "Aulumu" [ref=e3299] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JIGaJs2mgKXVgw9T3K5x4KwAAAGfHIBP7goAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICALvR0M/clv1c_ek-wBIHXFcbWDn2nI5drJ16WdB1VqvSN8rbmdnyij-NYrmoCDisUUNdv6cowppIb44XbIAR9Zkho0E-B4EdeUehGIWm0lCIJ5xFMCLH7_0gGSRnITDBJfoxi6_BOBhJyUt6bhLVayac3_KUXRFoSPknJSJ2dlUkKEnWwSTehpNI_OauZGHclUz0UHOKSFFdes6UoJFqjzyYIV-5muU2Y6vy3tlV3zIacFWbmgBf2sLzNQDnRwwPsf5TfZ-jwHlZ7mtZwTZpx8ymcyPPTZfCsmsStjaGTgzdz2wxsexhwcDmyCjCzNT8KH1c7nmSUsl6xrNBQky2rjVksmgNnvCFF9JLRa5JRa36B6-abg5Z4awghJz0_Bp8HLjDFtkQmFiZgM7G-Ry_QbZJjG9Xnu17XJq9Du2M9jRa7OC7HI4ckmvuc10j5HrceVKkNntMkt3dCS0uJANAYt0q9-CwmmWJhyR__-D8HUs2lYk-g-heay7m1PGMUgVVHiKXGVfGhHjvhKvAWaUVw6nIsomUfECpmqdY1MJTsWTW3L3aHKvqN6dnx28e3SNKvWIWFt2Fe01FD-c_M8bKaq3Zbx5oIKbOstK16rK_RO1zLe06PxePBBNNCAz39Lu9gEFgcVvP5vHNmJG9MCQneGiIl1Ve3glUugA3yxAYsMdlOPwC35JNL_fy-LvD7T_Wt2RvvtPN_72H36o5mmhN9iAWgCotdogggkxy4LsBNkwHjU7mrv7R0k-FKzTYC5PI4RngU57KsPhJsy5r9yATTT7M1IIVXXYgez0cgkHsI0DHT7tledPNk-8a77zf8U-qEkoxJx_DvZU_gSQSunMJqfnHaNVpAmNzshpdIYN6jtKr00gzGbGQLjSxhwtvbxSBTMe6LXUBxEDAsezGwjtAn9iAFcxX9I0BXXRESsiRFx7q9z_VtTzXrEyYQPfSp1H8mu7dRlT5-Qyo_wXl8aHFZPvBmG7d1yTAzDP6Eq5lLV1r56SVLNVN7aqyu857QqpfoGo0yGc8CJSxnaCDW0I4Ac2BB5TADWt7sDpYBz7axuLWMwTbC9yLNTElAdE7IqiaDcS9DBcdY8zIT9Ku-ws3vAJ608achURAcdkOBZ4fwQDLSVhPtfftBSrnRkN9cl3SgvnBWVDo0Nd_8VZulVqx-EhPFPomOlkJ8_aipyUAPkfz0ksL8UJxZw_pvQ2BD79BaOFAZdbmgKFEPHzThqPc9ZV92Gc_fBjW2Y15v9Lo3lvl8MyNOtB5r3JRT8irWxdqauQaQ3H7skZwSngnhbc0In-83GZrUYrH9ObzOzBKMnlJECrphGd7MogsMYYCXEDYxrmGUlY-t1HYqaJw71TskPthbB2KKZ75Dqo3Q10m9hjKPom_5nFqjebhgZzvJgVbWF4s_LG7Z277fHaP3mMq7Os1apIJiKC0A8LsW-DVBezas5hFRUODtEVm9GvZqUWt2pIYxuWNOnUZ_HK8GXt18pP4p73495Zjv9nfQ4ay_B_zE3hx4Vpc2XmM20KeeII3NSpp6TT-HFk32cOTkRf6a4Urz8UrePv1HiJPKYui6MVB0TyIfqxzUy8qAaA66GpCAbnnlqi3VIq8LrpVOQIl5zqp7AbBmFnlB7AgSfLtXTr7LMxo5yg3H5mjl2kxH2VSPKvojrN5iwYHL7PtTwqLudIhDwvktIKjhxVjqOAmahZztczy9GCOv3bjM/https://www.amazon.in/stores/page/71060E63-60D0-4CFB-BA73-D3BC2D79DC66/?_encoding=UTF8&store_ref=SB_A042498616XZZEA9VVG3F-A059085531N0LZYUSTGJJ&pd_rd_plhdr=t&aaxitk=b8916dc914019a97d60c9d5107796253&hsa_cr_id=0&lp_asins=B0FQJ6GFWH%2CB0FSKXJ7F5%2CB0CN8X7TCD&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=6gNEQ3mso5&ref_=sbx_be_s_3psl_mbd_mb2_ls&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                        - img "Aulumu" [ref=e3300]
+                      - generic [ref=e3302]:
+                        - generic [ref=e3303]:
+                          - link [ref=e3304] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JIGaJs2mgKXVgw9T3K5x4KwAAAGfHIBP7goAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICALvR0M/clv1c_ek-wBIHXFcbWDn2nI5drJ16WdB1VqvSN8rbmdnyij-NYrmoCDisUUNdv6cowppIb44XbIAR9Zkho0E-B4EdeUehGIWm0lCIJ5xFMCLH7_0gGSRnITDBJfoxi6_BOBhJyUt6bhLVayac3_KUXRFoSPknJSJ2dlUkKEnWwSTehpNI_OauZGHclUz0UHOKSFFdes6UoJFqjzyYIV-5muU2Y6vy3tlV3zIacFWbmgBf2sLzNQDnRwwPsf5TfZ-jwHlZ7mtZwTZpx8ymcyPPTZfCsmsStjaGTgzdz2wxsexhwcDmyCjCzNT8KH1c7nmSUsl6xrNBQky2rjVksmgNnvCFF9JLRa5JRa36B6-abg5Z4awghJz0_Bp8HLjDFtkQmFiZgM7G-Ry_QbZJjG9Xnu17XJq9Du2M9jRa7OC7HI4ckmvuc10j5HrceVKkNntMkt3dCS0uJANAYt0q9-CwmmWJhyR__-D8HUs2lYk-g-heay7m1PGMUgVVHiKXGVfGhHjvhKvAWaUVw6nIsomUfECpmqdY1MJTsWTW3L3aHKvqN6dnx28e3SNKvWIWFt2Fe01FD-c_M8bKaq3Zbx5oIKbOstK16rK_RO1zLe06PxePBBNNCAz39Lu9gEFgcVvP5vHNmJG9MCQneGiIl1Ve3glUugA3yxAYsMdlOPwC35JNL_fy-LvD7T_Wt2RvvtPN_72H36o5mmhN9iAWgCotdogggkxy4LsBNkwHjU7mrv7R0k-FKzTYC5PI4RngU57KsPhJsy5r9yATTT7M1IIVXXYgez0cgkHsI0DHT7tledPNk-8a77zf8U-qEkoxJx_DvZU_gSQSunMJqfnHaNVpAmNzshpdIYN6jtKr00gzGbGQLjSxhwtvbxSBTMe6LXUBxEDAsezGwjtAn9iAFcxX9I0BXXRESsiRFx7q9z_VtTzXrEyYQPfSp1H8mu7dRlT5-Qyo_wXl8aHFZPvBmG7d1yTAzDP6Eq5lLV1r56SVLNVN7aqyu857QqpfoGo0yGc8CJSxnaCDW0I4Ac2BB5TADWt7sDpYBz7axuLWMwTbC9yLNTElAdE7IqiaDcS9DBcdY8zIT9Ku-ws3vAJ608achURAcdkOBZ4fwQDLSVhPtfftBSrnRkN9cl3SgvnBWVDo0Nd_8VZulVqx-EhPFPomOlkJ8_aipyUAPkfz0ksL8UJxZw_pvQ2BD79BaOFAZdbmgKFEPHzThqPc9ZV92Gc_fBjW2Y15v9Lo3lvl8MyNOtB5r3JRT8irWxdqauQaQ3H7skZwSngnhbc0In-83GZrUYrH9ObzOzBKMnlJECrphGd7MogsMYYCXEDYxrmGUlY-t1HYqaJw71TskPthbB2KKZ75Dqo3Q10m9hjKPom_5nFqjebhgZzvJgVbWF4s_LG7Z277fHaP3mMq7Os1apIJiKC0A8LsW-DVBezas5hFRUODtEVm9GvZqUWt2pIYxuWNOnUZ_HK8GXt18pP4p73495Zjv9nfQ4ay_B_zE3hx4Vpc2XmM20KeeII3NSpp6TT-HFk32cOTkRf6a4Urz8UrePv1HiJPKYui6MVB0TyIfqxzUy8qAaA66GpCAbnnlqi3VIq8LrpVOQIl5zqp7AbBmFnlB7AgSfLtXTr7LMxo5yg3H5mjl2kxH2VSPKvojrN5iwYHL7PtTwqLudIhDwvktIKjhxVjqOAmahZztczy9GCOv3bjM/https://www.amazon.in/stores/page/71060E63-60D0-4CFB-BA73-D3BC2D79DC66/?_encoding=UTF8&store_ref=SB_A042498616XZZEA9VVG3F-A059085531N0LZYUSTGJJ&pd_rd_plhdr=t&aaxitk=b8916dc914019a97d60c9d5107796253&hsa_cr_id=0&lp_asins=B0FQJ6GFWH%2CB0FSKXJ7F5%2CB0CN8X7TCD&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=6gNEQ3mso5&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                          - link "Aulumu" [ref=e3305] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JIGaJs2mgKXVgw9T3K5x4KwAAAGfHIBP7goAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICALvR0M/clv1c_ek-wBIHXFcbWDn2nI5drJ16WdB1VqvSN8rbmdnyij-NYrmoCDisUUNdv6cowppIb44XbIAR9Zkho0E-B4EdeUehGIWm0lCIJ5xFMCLH7_0gGSRnITDBJfoxi6_BOBhJyUt6bhLVayac3_KUXRFoSPknJSJ2dlUkKEnWwSTehpNI_OauZGHclUz0UHOKSFFdes6UoJFqjzyYIV-5muU2Y6vy3tlV3zIacFWbmgBf2sLzNQDnRwwPsf5TfZ-jwHlZ7mtZwTZpx8ymcyPPTZfCsmsStjaGTgzdz2wxsexhwcDmyCjCzNT8KH1c7nmSUsl6xrNBQky2rjVksmgNnvCFF9JLRa5JRa36B6-abg5Z4awghJz0_Bp8HLjDFtkQmFiZgM7G-Ry_QbZJjG9Xnu17XJq9Du2M9jRa7OC7HI4ckmvuc10j5HrceVKkNntMkt3dCS0uJANAYt0q9-CwmmWJhyR__-D8HUs2lYk-g-heay7m1PGMUgVVHiKXGVfGhHjvhKvAWaUVw6nIsomUfECpmqdY1MJTsWTW3L3aHKvqN6dnx28e3SNKvWIWFt2Fe01FD-c_M8bKaq3Zbx5oIKbOstK16rK_RO1zLe06PxePBBNNCAz39Lu9gEFgcVvP5vHNmJG9MCQneGiIl1Ve3glUugA3yxAYsMdlOPwC35JNL_fy-LvD7T_Wt2RvvtPN_72H36o5mmhN9iAWgCotdogggkxy4LsBNkwHjU7mrv7R0k-FKzTYC5PI4RngU57KsPhJsy5r9yATTT7M1IIVXXYgez0cgkHsI0DHT7tledPNk-8a77zf8U-qEkoxJx_DvZU_gSQSunMJqfnHaNVpAmNzshpdIYN6jtKr00gzGbGQLjSxhwtvbxSBTMe6LXUBxEDAsezGwjtAn9iAFcxX9I0BXXRESsiRFx7q9z_VtTzXrEyYQPfSp1H8mu7dRlT5-Qyo_wXl8aHFZPvBmG7d1yTAzDP6Eq5lLV1r56SVLNVN7aqyu857QqpfoGo0yGc8CJSxnaCDW0I4Ac2BB5TADWt7sDpYBz7axuLWMwTbC9yLNTElAdE7IqiaDcS9DBcdY8zIT9Ku-ws3vAJ608achURAcdkOBZ4fwQDLSVhPtfftBSrnRkN9cl3SgvnBWVDo0Nd_8VZulVqx-EhPFPomOlkJ8_aipyUAPkfz0ksL8UJxZw_pvQ2BD79BaOFAZdbmgKFEPHzThqPc9ZV92Gc_fBjW2Y15v9Lo3lvl8MyNOtB5r3JRT8irWxdqauQaQ3H7skZwSngnhbc0In-83GZrUYrH9ObzOzBKMnlJECrphGd7MogsMYYCXEDYxrmGUlY-t1HYqaJw71TskPthbB2KKZ75Dqo3Q10m9hjKPom_5nFqjebhgZzvJgVbWF4s_LG7Z277fHaP3mMq7Os1apIJiKC0A8LsW-DVBezas5hFRUODtEVm9GvZqUWt2pIYxuWNOnUZ_HK8GXt18pP4p73495Zjv9nfQ4ay_B_zE3hx4Vpc2XmM20KeeII3NSpp6TT-HFk32cOTkRf6a4Urz8UrePv1HiJPKYui6MVB0TyIfqxzUy8qAaA66GpCAbnnlqi3VIq8LrpVOQIl5zqp7AbBmFnlB7AgSfLtXTr7LMxo5yg3H5mjl2kxH2VSPKvojrN5iwYHL7PtTwqLudIhDwvktIKjhxVjqOAmahZztczy9GCOv3bjM/https://www.amazon.in/stores/page/71060E63-60D0-4CFB-BA73-D3BC2D79DC66/?_encoding=UTF8&store_ref=SB_A042498616XZZEA9VVG3F-A059085531N0LZYUSTGJJ&pd_rd_plhdr=t&aaxitk=b8916dc914019a97d60c9d5107796253&hsa_cr_id=0&lp_asins=B0FQJ6GFWH%2CB0FSKXJ7F5%2CB0CN8X7TCD&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=6gNEQ3mso5&ref_=sbx_be_s_3psl_mbd_mb2_logo&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                            - img "Aulumu" [ref=e3307]
+                        - generic [ref=e3308]:
+                          - link [ref=e3309] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JIGaJs2mgKXVgw9T3K5x4KwAAAGfHIBP7goAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICALvR0M/clv1c_ek-wBIHXFcbWDn2nI5drJ16WdB1VqvSN8rbmdnyij-NYrmoCDisUUNdv6cowppIb44XbIAR9Zkho0E-B4EdeUehGIWm0lCIJ5xFMCLH7_0gGSRnITDBJfoxi6_BOBhJyUt6bhLVayac3_KUXRFoSPknJSJ2dlUkKEnWwSTehpNI_OauZGHclUz0UHOKSFFdes6UoJFqjzyYIV-5muU2Y6vy3tlV3zIacFWbmgBf2sLzNQDnRwwPsf5TfZ-jwHlZ7mtZwTZpx8ymcyPPTZfCsmsStjaGTgzdz2wxsexhwcDmyCjCzNT8KH1c7nmSUsl6xrNBQky2rjVksmgNnvCFF9JLRa5JRa36B6-abg5Z4awghJz0_Bp8HLjDFtkQmFiZgM7G-Ry_QbZJjG9Xnu17XJq9Du2M9jRa7OC7HI4ckmvuc10j5HrceVKkNntMkt3dCS0uJANAYt0q9-CwmmWJhyR__-D8HUs2lYk-g-heay7m1PGMUgVVHiKXGVfGhHjvhKvAWaUVw6nIsomUfECpmqdY1MJTsWTW3L3aHKvqN6dnx28e3SNKvWIWFt2Fe01FD-c_M8bKaq3Zbx5oIKbOstK16rK_RO1zLe06PxePBBNNCAz39Lu9gEFgcVvP5vHNmJG9MCQneGiIl1Ve3glUugA3yxAYsMdlOPwC35JNL_fy-LvD7T_Wt2RvvtPN_72H36o5mmhN9iAWgCotdogggkxy4LsBNkwHjU7mrv7R0k-FKzTYC5PI4RngU57KsPhJsy5r9yATTT7M1IIVXXYgez0cgkHsI0DHT7tledPNk-8a77zf8U-qEkoxJx_DvZU_gSQSunMJqfnHaNVpAmNzshpdIYN6jtKr00gzGbGQLjSxhwtvbxSBTMe6LXUBxEDAsezGwjtAn9iAFcxX9I0BXXRESsiRFx7q9z_VtTzXrEyYQPfSp1H8mu7dRlT5-Qyo_wXl8aHFZPvBmG7d1yTAzDP6Eq5lLV1r56SVLNVN7aqyu857QqpfoGo0yGc8CJSxnaCDW0I4Ac2BB5TADWt7sDpYBz7axuLWMwTbC9yLNTElAdE7IqiaDcS9DBcdY8zIT9Ku-ws3vAJ608achURAcdkOBZ4fwQDLSVhPtfftBSrnRkN9cl3SgvnBWVDo0Nd_8VZulVqx-EhPFPomOlkJ8_aipyUAPkfz0ksL8UJxZw_pvQ2BD79BaOFAZdbmgKFEPHzThqPc9ZV92Gc_fBjW2Y15v9Lo3lvl8MyNOtB5r3JRT8irWxdqauQaQ3H7skZwSngnhbc0In-83GZrUYrH9ObzOzBKMnlJECrphGd7MogsMYYCXEDYxrmGUlY-t1HYqaJw71TskPthbB2KKZ75Dqo3Q10m9hjKPom_5nFqjebhgZzvJgVbWF4s_LG7Z277fHaP3mMq7Os1apIJiKC0A8LsW-DVBezas5hFRUODtEVm9GvZqUWt2pIYxuWNOnUZ_HK8GXt18pP4p73495Zjv9nfQ4ay_B_zE3hx4Vpc2XmM20KeeII3NSpp6TT-HFk32cOTkRf6a4Urz8UrePv1HiJPKYui6MVB0TyIfqxzUy8qAaA66GpCAbnnlqi3VIq8LrpVOQIl5zqp7AbBmFnlB7AgSfLtXTr7LMxo5yg3H5mjl2kxH2VSPKvojrN5iwYHL7PtTwqLudIhDwvktIKjhxVjqOAmahZztczy9GCOv3bjM/https://www.amazon.in/stores/page/71060E63-60D0-4CFB-BA73-D3BC2D79DC66/?_encoding=UTF8&store_ref=SB_A042498616XZZEA9VVG3F-A059085531N0LZYUSTGJJ&pd_rd_plhdr=t&aaxitk=b8916dc914019a97d60c9d5107796253&hsa_cr_id=0&lp_asins=B0FQJ6GFWH%2CB0FSKXJ7F5%2CB0CN8X7TCD&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=6gNEQ3mso5&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                          - link "AULUMU | Choice Means Uniqueness" [ref=e3310] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JIGaJs2mgKXVgw9T3K5x4KwAAAGfHIBP7goAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICALvR0M/clv1c_ek-wBIHXFcbWDn2nI5drJ16WdB1VqvSN8rbmdnyij-NYrmoCDisUUNdv6cowppIb44XbIAR9Zkho0E-B4EdeUehGIWm0lCIJ5xFMCLH7_0gGSRnITDBJfoxi6_BOBhJyUt6bhLVayac3_KUXRFoSPknJSJ2dlUkKEnWwSTehpNI_OauZGHclUz0UHOKSFFdes6UoJFqjzyYIV-5muU2Y6vy3tlV3zIacFWbmgBf2sLzNQDnRwwPsf5TfZ-jwHlZ7mtZwTZpx8ymcyPPTZfCsmsStjaGTgzdz2wxsexhwcDmyCjCzNT8KH1c7nmSUsl6xrNBQky2rjVksmgNnvCFF9JLRa5JRa36B6-abg5Z4awghJz0_Bp8HLjDFtkQmFiZgM7G-Ry_QbZJjG9Xnu17XJq9Du2M9jRa7OC7HI4ckmvuc10j5HrceVKkNntMkt3dCS0uJANAYt0q9-CwmmWJhyR__-D8HUs2lYk-g-heay7m1PGMUgVVHiKXGVfGhHjvhKvAWaUVw6nIsomUfECpmqdY1MJTsWTW3L3aHKvqN6dnx28e3SNKvWIWFt2Fe01FD-c_M8bKaq3Zbx5oIKbOstK16rK_RO1zLe06PxePBBNNCAz39Lu9gEFgcVvP5vHNmJG9MCQneGiIl1Ve3glUugA3yxAYsMdlOPwC35JNL_fy-LvD7T_Wt2RvvtPN_72H36o5mmhN9iAWgCotdogggkxy4LsBNkwHjU7mrv7R0k-FKzTYC5PI4RngU57KsPhJsy5r9yATTT7M1IIVXXYgez0cgkHsI0DHT7tledPNk-8a77zf8U-qEkoxJx_DvZU_gSQSunMJqfnHaNVpAmNzshpdIYN6jtKr00gzGbGQLjSxhwtvbxSBTMe6LXUBxEDAsezGwjtAn9iAFcxX9I0BXXRESsiRFx7q9z_VtTzXrEyYQPfSp1H8mu7dRlT5-Qyo_wXl8aHFZPvBmG7d1yTAzDP6Eq5lLV1r56SVLNVN7aqyu857QqpfoGo0yGc8CJSxnaCDW0I4Ac2BB5TADWt7sDpYBz7axuLWMwTbC9yLNTElAdE7IqiaDcS9DBcdY8zIT9Ku-ws3vAJ608achURAcdkOBZ4fwQDLSVhPtfftBSrnRkN9cl3SgvnBWVDo0Nd_8VZulVqx-EhPFPomOlkJ8_aipyUAPkfz0ksL8UJxZw_pvQ2BD79BaOFAZdbmgKFEPHzThqPc9ZV92Gc_fBjW2Y15v9Lo3lvl8MyNOtB5r3JRT8irWxdqauQaQ3H7skZwSngnhbc0In-83GZrUYrH9ObzOzBKMnlJECrphGd7MogsMYYCXEDYxrmGUlY-t1HYqaJw71TskPthbB2KKZ75Dqo3Q10m9hjKPom_5nFqjebhgZzvJgVbWF4s_LG7Z277fHaP3mMq7Os1apIJiKC0A8LsW-DVBezas5hFRUODtEVm9GvZqUWt2pIYxuWNOnUZ_HK8GXt18pP4p73495Zjv9nfQ4ay_B_zE3hx4Vpc2XmM20KeeII3NSpp6TT-HFk32cOTkRf6a4Urz8UrePv1HiJPKYui6MVB0TyIfqxzUy8qAaA66GpCAbnnlqi3VIq8LrpVOQIl5zqp7AbBmFnlB7AgSfLtXTr7LMxo5yg3H5mjl2kxH2VSPKvojrN5iwYHL7PtTwqLudIhDwvktIKjhxVjqOAmahZztczy9GCOv3bjM/https://www.amazon.in/stores/page/71060E63-60D0-4CFB-BA73-D3BC2D79DC66/?_encoding=UTF8&store_ref=SB_A042498616XZZEA9VVG3F-A059085531N0LZYUSTGJJ&pd_rd_plhdr=t&aaxitk=b8916dc914019a97d60c9d5107796253&hsa_cr_id=0&lp_asins=B0FQJ6GFWH%2CB0FSKXJ7F5%2CB0CN8X7TCD&lp_query=iphone%2014%20case%20cover&lp_slot=desktop-hsa-3psl&aref=6gNEQ3mso5&ref_=sbx_be_s_3psl_mbd_mb2_hl&pd_rd_w=7AuB3&content-id=amzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391%3Aamzn1.sym.302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_p=302b41b4-ce85-4496-a41e-0894a8c89391&pf_rd_r=BEJE559ASWYGH5BBH88N&pd_rd_wg=ru4mS&pd_rd_r=4c2e64b1-c0f1-470b-bbf4-5efd4af08139
+                            - generic [ref=e3312]:
+                              - generic [ref=e3313]: AULUMU | Choice Means Uniqueness
+                              - generic [ref=e3314]: AULUMU | Choice Means Uniqueness
+          - generic [ref=e3320]:
+            - heading "Need help?" [level=2] [ref=e3323]
+            - generic [ref=e3324]:
+              - link "Visit the help section" [ref=e3325] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=201889520
+              - text: or
+              - link "contact us" [ref=e3326] [cursor=pointer]:
+                - /url: /gp/help/customer/contact-us
+          - generic [ref=e3329]:
+            - iframe [ref=e3330]:
+              - generic [ref=f2e4]:
+                - generic [ref=f2e5]: "Click to navigate to product detail page Sponsored Ad. Product image. Branded image. TheGiftKart Shockproof Ultra-Hybrid Back Case Cover for iPhone 13/14 | 360° Protection | Crystal Clear Hard Back Cover Case for iPhone 13/14 (PC & TPU, Transparent Bumper). Price: ₹299.00."
+                - generic [ref=f2e8]:
+                  - img "Brand logo" [ref=f2e13]
+                  - img "Product image" [ref=f2e18]
+                - link "Click to navigate to product detail page" [ref=f2e22] [cursor=pointer]:
+                  - /url: https://aax-eu-zaz.amazon.in/x/c/RB6Uh-A4yYZyDYAAbGEojlwAAAGfHIBPywoAAAH_AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICAp1kiK/clv1c_ek-gg4fSLcbajRDt-RahgTl9Oa4Zfdp87ElR8dkE_4LjdoWYJbj5I3LQw5-gmIBu0Ybwdaqi1ejgFW_NhzmBQX2ho1LQLQYnnQkopK1EIXo2SsEo2uh5f6OWd44QJtKTl7_9vm3tSRnmS5-ppuYAQqWTpMaYBhXvjobxyV0cyGZxtT1RVSr1Xi9oZYp3mw58wChIVUNdTUXc39CPX5i9U2arSUvnRiYWVKyyxnkqCyyxu_Gyoxb49EBVx5iaQLH6V2f3Of0thLi-NO9Kihnh-jNFeoZY8_MU4oVAp-H5vD5J3Yp3dR0c_xMW1MMHFnL236dyL4yv5MUc5XSyJvo9-zVD0zhs6M2RHein1uGYEqwNk5u8cBUf9HDBE631raGgB9YpNgTY37hqQtjZwFEQcs6zQnrjRzgkpnHqVn4lomQKPdPWAJbJ3wxs_sW0n905dwaMFO9nRZKpIdINLCHXH4DF7V5cvKt-BAxSKsy5Iedffj5C2FuzY9A2lvkI52hiSPzHgS8ao57m4O9nw7INgZXtFWSkmDsGA_KJdUaGrm4IP4mHQGwHAI67Ab5t4NaoAc0EdbQp1plAb5Y0ZBW2oFJfbKhii1uuXTMVr679LURs24M_yiJ_TRPpwDlk3sUEaLTNff5WIGe0HiMCunno9kaU_nOkvcDONc6kWBF2XUFiTmgtraCLYEeBcJTzHz0wCGiGHqASa3Ujf3O89AY4n-PyzPPyY9BaZ02BRXxj9w0CRVwONB0wZdUOXcccV3VqtQOdsG27vJrm4jAJjD4QR08vSRh2t5UmsbvwZ14PnQzSxyCjNJc1fN6pfHikmETlW54TpQj4xVZkqLAaEtZBMwlxdLDLJeEotSBfS3mhHNs3yPBabp6XKgu5EMTXMUw66kNsF8JOF7d3EzDV6MfEBAXEcvNAygR8lrdZUoyAi3CkVn1NUfWNEt_Hy5vpPFItzQFj8W125mlJGIx-PJfXu__Ip3Bh0-NZ4u0CcqTuL97sMOMwcTnHwlMtH_gx5pl7dTMdkgtJhUVEwHvWF6t5w_6X8PLk6Ozt/http://www.amazon.in/dp/B0F6K4M842/ref=syn_sd_onsite_desktop_0?ie=UTF8&psc=1&pd_rd_plhdr=t&aref=AudMDh0bDg
+            - button "Leave feedback on Sponsored advertisement" [ref=e3332] [cursor=pointer]:
+              - generic [ref=e3333]: Sponsored
+        - link "Go back to filtering menu" [ref=e3335] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForFilterOptions"
+      - dialog "Filters" [ref=e3336]:
+        - generic [ref=e3337]:
+          - link "Skip to main search results" [ref=e3338] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForMainSearchResults"
+          - generic [ref=e3340]:
+            - generic [ref=e3344]:
+              - group [ref=e3345]:
+                - heading "Popular Shopping Ideas" [level=2] [ref=e3346]
+                - list [ref=e3347]:
+                  - listitem [ref=e3348]:
+                    - link "Magsafe" [ref=e3350] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover+mag+safe&ref=sr_nr_p_rag_integrated_qb_0
+                  - listitem [ref=e3351]:
+                    - link "Slim" [ref=e3353] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+slim+case&ref=sr_nr_p_rag_integrated_qb_1
+                  - listitem [ref=e3354]:
+                    - link "Plus" [ref=e3356] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+plus+case&ref=sr_nr_p_rag_integrated_qb_2
+                  - listitem [ref=e3357]:
+                    - link "Glass Protection" [ref=e3359] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+tempered+glass&ref=sr_nr_p_rag_integrated_qb_3
+                  - listitem [ref=e3360]:
+                    - button "See more" [ref=e3363] [cursor=pointer]: See more
+              - separator [ref=e3365]
+              - group "Eligible for Free Delivery" [ref=e3366]:
+                - heading "Eligible for Free Delivery" [level=2] [ref=e3367]
+                - list "Eligible for Free Delivery" [ref=e3368]:
+                  - listitem "Popular Shopping Ideas" [ref=e3369]:
+                    - link "Apply the filter Free Shipping to narrow results" [ref=e3371] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=205563694031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3A7YmLD4DKxVRQs3KrDCwn1DeNIxcqDBeOAYZi%2F6R92wI
+                      - checkbox [ref=e3374]
+                      - text: Free Shipping
+                      - generic [ref=e3376]: Get FREE Shipping on eligible orders shipped by Amazon
+              - group "Customer Reviews" [ref=e3377]:
+                - heading "Customer Reviews" [level=2] [ref=e3378]
+                - list "Customer Reviews" [ref=e3379]:
+                  - listitem [ref=e3380]:
+                    - link "Apply the filter 4 Stars & Up to narrow results" [ref=e3383] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_72%3A1318476031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=1318475031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_72_1&ds=v1%3AzahH8cjAXdYJRxmjkrdNTLZu7yyKGqlOvedMSt3UyIk
+                      - generic [ref=e3385]: 4 Stars
+                      - text: "& Up"
+              - group "Brands" [ref=e3386]:
+                - heading "Brands" [level=2] [ref=e3387]
+                - list "Brands" [ref=e3388]:
+                  - listitem "Popular Shopping Ideas" [ref=e3389]:
+                    - link "Apply the filter amazon basics to narrow results" [ref=e3391] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_123%3A234478&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=91049095031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_123_1&ds=v1%3ARU6a4b9yTIUGg6pH1bvZm9OCm%2FYoYHoRBS8OdkDUjlo
+                      - checkbox [ref=e3394]
+                      - text: amazon basics
+                  - listitem "Popular Shopping Ideas" [ref=e3396]:
+                    - link "Apply the filter DIZORO to narrow results" [ref=e3398] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_123%3A3554899&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=91049095031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_123_2&ds=v1%3A%2FHqkE394qlK7KwJfUhaQjVn6N4CjNjPYBSNmfW4TOLk
+                      - checkbox [ref=e3401]
+                      - text: DIZORO
+                  - listitem "Popular Shopping Ideas" [ref=e3403]:
+                    - link "Apply the filter Spigen to narrow results" [ref=e3405] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_123%3A2385&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=91049095031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_123_3&ds=v1%3ALyhV5J5eEiIj7atgfyHEyn16iO1DDBSIifSKMGSbuVI
+                      - checkbox [ref=e3408]
+                      - text: Spigen
+                  - listitem "Popular Shopping Ideas" [ref=e3410]:
+                    - link "Apply the filter TheGiftKart to narrow results" [ref=e3412] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_123%3A454086&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=91049095031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_123_4&ds=v1%3Axb%2BSgA460EWJ28KcZAMMkWcAxgUpnZOB9DsgFeTsVLI
+                      - checkbox [ref=e3415]
+                      - text: TheGiftKart
+                  - listitem "Popular Shopping Ideas" [ref=e3417]:
+                    - link "Apply the filter Elzzi to narrow results" [ref=e3419] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_123%3A1702035&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=91049095031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_123_5&ds=v1%3AEjnBvjrxB%2BR6XOgxAk0EmOlnGyyybhaIaq8Qau2KZzg
+                      - checkbox [ref=e3422]
+                      - text: Elzzi
+                  - listitem "Popular Shopping Ideas" [ref=e3424]:
+                    - link "Apply the filter CEDO to narrow results" [ref=e3426] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_123%3A111569&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=91049095031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_123_6&ds=v1%3AbSYFXXFti%2BnpO9Mjx8VTtQPKkdvrr5JOPoDRg6RyCto
+                      - checkbox [ref=e3429]
+                      - text: CEDO
+                  - listitem "Popular Shopping Ideas" [ref=e3431]:
+                    - link "Apply the filter LuxuryKase to narrow results" [ref=e3433] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_123%3A1747832&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=91049095031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_123_7&ds=v1%3AIt4xcDlVxSEVv87KF09QubGHcnbSd6hu6qmIOru5XVc
+                      - checkbox [ref=e3436]
+                      - text: LuxuryKase
+                  - listitem [ref=e3438]:
+                    - button "See more, Brands" [ref=e3441] [cursor=pointer]: See more
+              - group "Colour" [ref=e3443]:
+                - heading "Colour" [level=2] [ref=e3444]
+                - list "Colour" [ref=e3445]:
+                  - listitem [ref=e3446]:
+                    - generic:
+                      - link "Apply the filter Beige to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631643031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_1&ds=v1%3AN1vim%2F5tiQcGzX15cUHJpIUc3IeSMhtLpwv51rrWGuQ
+                  - listitem [ref=e3448]:
+                    - generic:
+                      - link "Apply the filter Black to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631644031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_2&ds=v1%3A39YzGD0gfbEv2WYtWV%2BQmyhKkvC%2BbXVdvEO9EPd%2Fol8
+                  - listitem [ref=e3450]:
+                    - generic:
+                      - link "Apply the filter Blue to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631645031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_3&ds=v1%3AdoSoaloG7WlNOVamdCLjUn%2BzoiBfpPQQ3cVQ8hkYDrU
+                  - listitem [ref=e3452]:
+                    - generic:
+                      - link "Apply the filter Brown to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631646031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_4&ds=v1%3A6EB6yJaQM%2FoRKbK5ra7mFGtFvAwzHI%2FWAOt7cteQyx8
+                  - listitem [ref=e3454]:
+                    - generic:
+                      - link "Apply the filter Gold to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631647031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_5&ds=v1%3ADnVSezNFP1z7xehZAunW%2BkCK8hjPX3ZHLUX9S6dT9Cs
+                  - listitem [ref=e3456]:
+                    - generic:
+                      - link "Apply the filter Green to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631648031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_6&ds=v1%3AdNI6rMBgAox6K%2F1XxKrBMYJ%2BbvrNkjGHK2qe0NXRU%2B4
+                  - listitem [ref=e3458]:
+                    - generic:
+                      - link "Apply the filter Grey to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631649031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_7&ds=v1%3Ap8c3Oi6BuynZfEMjbngMHC5Ymf1X0eKAoW%2FPjoTbQKg
+                  - listitem [ref=e3460]:
+                    - generic:
+                      - link "Apply the filter Multicoloured to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631650031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_8&ds=v1%3AlbEtsVMB%2FmbHPMZuCkozV2lUxeL8n8pneXy4%2BwYzGx4
+                  - listitem [ref=e3462]:
+                    - generic:
+                      - link "Apply the filter Off-White to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631651031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_9&ds=v1%3As79NTZPUHbhbRza6L3v3yLtq9xiUX6gKGbxhywRW6EI
+                  - listitem [ref=e3464]:
+                    - generic:
+                      - link "Apply the filter Orange to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631652031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_10&ds=v1%3A6JsG8rEh7klB5%2BvnLBfgg%2BLPu%2BB5gJP6ks7YA1iltu8
+                  - listitem [ref=e3466]:
+                    - generic:
+                      - link "Apply the filter Pink to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631653031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_11&ds=v1%3AeQkM7NhjSRcOyEc%2Fk2cd0n6iU5s7jRHCLnB6uD0P97s
+                  - listitem [ref=e3468]:
+                    - generic:
+                      - link "Apply the filter Purple to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631654031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_12&ds=v1%3AgvSmKU3cbqz2Srm%2BEXZde3zs9aMZ6QfPSr%2FCQfMdUzk
+                  - listitem [ref=e3470]:
+                    - generic:
+                      - link "Apply the filter Red to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631655031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_13&ds=v1%3AmbeVwNkdvmrLh8LxkTU%2FHQFYuLVH8KU5o6SJGSpDxIY
+                  - listitem [ref=e3472]:
+                    - generic:
+                      - link "Apply the filter Silver to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631656031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_14&ds=v1%3AksGPZBOD0IgAoQJQmerm%2Fi7C%2B0zZfht45wyMfb8Y9dw
+                  - listitem [ref=e3474]:
+                    - generic:
+                      - link "Apply the filter Transparent to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631657031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_15&ds=v1%3AF1EHSb3WAYV9ZflPbiiEQHENuTqp2ywPmXxXCxhY5QQ
+                  - listitem [ref=e3476]:
+                    - generic:
+                      - link "Apply the filter Turquoise to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631658031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_16&ds=v1%3AZ1dx0bnAqaIeZRom%2FBORfd0vPgT7CBdnTANa5lDIjF8
+                  - listitem [ref=e3478]:
+                    - generic:
+                      - link "Apply the filter White to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631659031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_17&ds=v1%3AeYtZ0cHSHb5KEPMCnnnqVhIjz5wo9zKylWS%2BizDMQ9s
+                  - listitem [ref=e3480]:
+                    - generic:
+                      - link "Apply the filter Yellow to narrow results":
+                        - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1004151068091%3A6631660031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=6631642031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1004151068091_18&ds=v1%3A%2BD1mcYLYspiS9FEYCzIacKb%2FkpKns%2Fe21KwZoERrxuw
+              - group [ref=e3482]:
+                - generic [ref=e3483]:
+                  - generic [ref=e3484]: Price
+                  - generic [ref=e3487]:
+                    - generic [ref=e3488]:
+                      - generic [ref=e3489]: ₹92
+                      - generic [ref=e3490]: –
+                      - generic [ref=e3491]: ₹31,300+
+                    - generic [ref=e3493]:
+                      - generic:
+                        - slider "Minimum price": "0"
+                      - generic [ref=e3494]:
+                        - slider "Maximum price": "186"
+                - list [ref=e3495]:
+                  - listitem [ref=e3496]:
+                    - link "Up to ₹250" [ref=e3498] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_36%3A-25000&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=1318502031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_36_1&ds=v1%3ALaD9vdzt8bV3NG%2FknmeWjr%2BLqfqtkuSJ7FjjWTuDimE
+                  - listitem [ref=e3499]:
+                    - link "₹250 - ₹300" [ref=e3501] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_36%3A25000-30000&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=1318502031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_36_2&ds=v1%3AZoXAnLwQxQT6njHTSYP1leQVWSQgyC7nYnXsGy25aus
+                  - listitem [ref=e3502]:
+                    - link "₹300 - ₹500" [ref=e3504] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_36%3A30000-50000&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=1318502031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_36_3&ds=v1%3AjL7SWqTbRfDRJLnKNYy%2FxLSb3tY9SPQOsDR%2BE73Rvw4
+                  - listitem [ref=e3505]:
+                    - link "Over ₹500" [ref=e3507] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_36%3A50000-&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=1318502031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_36_4&ds=v1%3A1sG7eqUppYmuNHIETm42W49ljmQxpLMxLxPGov6256o
+                - heading "Deals & Discounts" [level=2] [ref=e3508]
+                - list "Deals & Discounts" [ref=e3509]:
+                  - listitem [ref=e3510]:
+                    - link "All Discounts" [ref=e3512] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_deal_type%3A26921226031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=26921223031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_deal_type_1&ds=v1%3A2ZavLnSF6X44WAqH39v6sSu7n7s9ICUf%2FazXxt4Z5dg
+                  - listitem [ref=e3513]:
+                    - link "Buy More, Save More" [ref=e3515] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_deal_type%3A210770213031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=26921223031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_deal_type_2&ds=v1%3AZJHUmGlDR7JgC8uu7vuxS8ceuFNaLhm3gcPG1%2BfBPjM
+                  - listitem [ref=e3516]:
+                    - link "Coupons" [ref=e3518] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_deal_type%3A210770212031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=26921223031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_deal_type_3&ds=v1%3ABzxocVJWKi81yBOlSvR7Exhq%2F%2FV10IKjFivA2BBn%2FNw
+                  - listitem [ref=e3519]:
+                    - link "Today's Deals" [ref=e3521] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_deal_type%3A26921224031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=26921223031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_deal_type_4&ds=v1%3AMWkhS%2FgPI8dq7MKmKDcQSXHYgwbDCDN6LNFa6nYg4og
+              - group "Material" [ref=e3522]:
+                - heading "Material" [level=2] [ref=e3523]
+                - list "Material" [ref=e3524]:
+                  - listitem "Popular Shopping Ideas" [ref=e3525]:
+                    - link "Apply the filter Plastic to narrow results" [ref=e3527] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003506632111%3A49875007031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=49874979031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003506632111_1&ds=v1%3AyVsqhYNNpVA30N6BSjQnqpd2rJqc5CqSW4yP1sHCuHY
+                      - checkbox [ref=e3530]
+                      - text: Plastic
+                  - listitem "Popular Shopping Ideas" [ref=e3532]:
+                    - link "Apply the filter Rubber to narrow results" [ref=e3534] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003506632111%3A49875013031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=49874979031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003506632111_2&ds=v1%3A1sED7p5OXx9rDlGWT%2FKvwXNd84jEwNcKxzCdonTXctI
+                      - checkbox [ref=e3537]
+                      - text: Rubber
+                  - listitem "Popular Shopping Ideas" [ref=e3539]:
+                    - link "Apply the filter Polycarbonate to narrow results" [ref=e3541] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003506632111%3A49875006031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=49874979031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003506632111_3&ds=v1%3APlLF2ETWbCmg0Qw8ib5aKQ6KdVzo8W9iDScrreXPdSA
+                      - checkbox [ref=e3544]
+                      - text: Polycarbonate
+                  - listitem "Popular Shopping Ideas" [ref=e3546]:
+                    - link "Apply the filter Acrylic to narrow results" [ref=e3548] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003506632111%3A49875011031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=49874979031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003506632111_4&ds=v1%3A4wEFUoGqkrtWAXpEShUgQ0t9B4fvy3OMj6OpO7d0YYs
+                      - checkbox [ref=e3551]
+                      - text: Acrylic
+                  - listitem "Popular Shopping Ideas" [ref=e3553]:
+                    - link "Apply the filter Faux Leather to narrow results" [ref=e3555] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003506632111%3A49874982031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=49874979031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003506632111_5&ds=v1%3AHZ2chUGGlrEpClMGun1VrpFkmw6JjEn3mRwYkaSu9oI
+                      - checkbox [ref=e3558]
+                      - text: Faux Leather
+                  - listitem "Popular Shopping Ideas" [ref=e3560]:
+                    - link "Apply the filter Leather to narrow results" [ref=e3562] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003506632111%3A49875002031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=49874979031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003506632111_6&ds=v1%3A7W%2FROQLxRVX0i%2FHxMkK07GcZHwPHv9HU24aAr2GqGHU
+                      - checkbox [ref=e3565]
+                      - text: Leather
+                  - listitem "Popular Shopping Ideas" [ref=e3567]:
+                    - link "Apply the filter Metal to narrow results" [ref=e3569] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003506632111%3A49874993031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=49874979031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003506632111_7&ds=v1%3Ai5YW13QF%2Bs1LMTishbyWdnnzp%2FUuVM3%2Fh%2FHJ9X6%2FI3A
+                      - checkbox [ref=e3572]
+                      - text: Metal
+                  - listitem [ref=e3574]:
+                    - button "See more, Material" [ref=e3577] [cursor=pointer]: See more
+              - group "Features" [ref=e3579]:
+                - heading "Features" [level=2] [ref=e3580]
+                - list "Features" [ref=e3581]:
+                  - listitem "Popular Shopping Ideas" [ref=e3582]:
+                    - link "Apply the filter Shockproof to narrow results" [ref=e3584] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003347686111%3A84352424031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28639730031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003347686111_1&ds=v1%3Aivbwio4HP88U0NtAXwLxCiwDtAwsP5cDRo6B%2F97jLIk
+                      - checkbox [ref=e3587]
+                      - text: Shockproof
+                  - listitem "Popular Shopping Ideas" [ref=e3589]:
+                    - link "Apply the filter Lightweight to narrow results" [ref=e3591] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003347686111%3A28639745031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28639730031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003347686111_2&ds=v1%3AOCbgNJc2sM3A1Nb2IakSv0N2LCLgQhwXQFiVD61pxTM
+                      - checkbox [ref=e3594]
+                      - text: Lightweight
+                  - listitem "Popular Shopping Ideas" [ref=e3596]:
+                    - link "Apply the filter Wireless Charging Compatible to narrow results" [ref=e3598] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003347686111%3A28639733031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28639730031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003347686111_3&ds=v1%3AObqAeYjdVuGg64dz9OMBIKnV%2BbJXi9uSwdiBKDCVdvI
+                      - checkbox [ref=e3601]
+                      - text: Wireless Charging Compatible
+                  - listitem "Popular Shopping Ideas" [ref=e3603]:
+                    - link "Apply the filter Anti-Fingerprint to narrow results" [ref=e3605] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003347686111%3A28639743031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28639730031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003347686111_4&ds=v1%3AB23iCWSPj6DJ7D1bY6kvQ3DzSitsbtohm8kQ1Ie9qxc
+                      - checkbox [ref=e3608]
+                      - text: Anti-Fingerprint
+                  - listitem "Popular Shopping Ideas" [ref=e3610]:
+                    - link "Apply the filter Anti-Slip to narrow results" [ref=e3612] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003347686111%3A28639758031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28639730031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003347686111_5&ds=v1%3ALtdUKaPG8z3UyZGtcbV4v7XQ%2F5mN6dHbdIfVxAlRgYg
+                      - checkbox [ref=e3615]
+                      - text: Anti-Slip
+                  - listitem "Popular Shopping Ideas" [ref=e3617]:
+                    - link "Apply the filter Antimicrobial to narrow results" [ref=e3619] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003347686111%3A28639755031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28639730031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003347686111_6&ds=v1%3ACTpm231nNSgTB13EmZX4jqSKyz7p77OEdhzsZ51gJ6Y
+                      - checkbox [ref=e3622]
+                      - text: Antimicrobial
+                  - listitem "Popular Shopping Ideas" [ref=e3624]:
+                    - link "Apply the filter Card Slots to narrow results" [ref=e3626] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003347686111%3A28639735031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28639730031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003347686111_7&ds=v1%3ApcVtwki0WTn0Sby2%2BexnbFU4n6IUQzQHSbo1EgNF%2FGo
+                      - checkbox [ref=e3629]
+                      - text: Card Slots
+                  - listitem [ref=e3631]:
+                    - button "See more, Features" [ref=e3634] [cursor=pointer]: See more
+              - group "Discount" [ref=e3636]:
+                - heading "Discount" [level=2] [ref=e3637]
+                - list "Discount" [ref=e3638]:
+                  - listitem [ref=e3639]:
+                    - link "10% Off or more" [ref=e3641] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_pct-off-with-tax%3A2665399031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=2665398031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3AwdniVTRW4kVXILgI%2FhNpVPKNTPCFRN%2FNCgxVDd0LeYg
+                  - listitem [ref=e3642]:
+                    - link "25% Off or more" [ref=e3644] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_pct-off-with-tax%3A2665400031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=2665398031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_pct-off-with-tax_2&ds=v1%3A9KkQWqzgxAJ70bd36lyVmQ4DQThpkIaxoo6ydD5VANc
+                  - listitem [ref=e3645]:
+                    - link "35% Off or more" [ref=e3647] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_pct-off-with-tax%3A2665402031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=2665398031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_pct-off-with-tax_3&ds=v1%3AGqXHQ1IgW7Txk8bs6o8eeAM3IToGvwTMmzqc5td54Bo
+                  - listitem [ref=e3648]:
+                    - link "50% Off or more" [ref=e3650] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_pct-off-with-tax%3A2665401031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=2665398031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_pct-off-with-tax_4&ds=v1%3AXZf5JMNlYdfcGoUE6PSkqKz4fnuwIREyuiZT8HSXkKs
+                  - listitem [ref=e3651]:
+                    - link "60% Off or more" [ref=e3653] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_pct-off-with-tax%3A27060456031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=2665398031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_pct-off-with-tax_5&ds=v1%3AUL357u4%2BdPPRAzsw%2FoB39VOT9ra5XFzpxT7HuUqLs7Y
+                  - listitem [ref=e3654]:
+                    - link "70% Off or more" [ref=e3656] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_pct-off-with-tax%3A27060457031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=2665398031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_pct-off-with-tax_6&ds=v1%3A2lxRt055fAFL%2FfJxha8wF1ITSsDttaPPsrW7jP0Hq3E
+              - group "Computers & Accessories Brands" [ref=e3657]:
+                - heading "Computers & Accessories Brands" [level=2] [ref=e3658]
+                - list "Computers & Accessories Brands" [ref=e3659]:
+                  - listitem "Popular Shopping Ideas" [ref=e3660]:
+                    - link "Apply the filter Made for Amazon to narrow results" [ref=e3662] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_format_browse-bin%3A30678577031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=30678571031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AYepdeFP6vHhHODsS2quJIWY0JJzYMNccpEghod7yQv0
+                      - checkbox [ref=e3665]
+                      - text: Made for Amazon
+                  - listitem "Popular Shopping Ideas" [ref=e3667]:
+                    - link "Apply the filter Top Brands to narrow results" [ref=e3669] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_format_browse-bin%3A30678576031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=30678571031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_format_browse-bin_2&ds=v1%3AzYtHE%2Bot9X%2B5D2Q29mEqaxMDTzx1k5ChA69ck0KT3lo
+                      - checkbox [ref=e3672]
+                      - text: Top Brands
+              - group "Pattern" [ref=e3674]:
+                - heading "Pattern" [level=2] [ref=e3675]
+                - list "Pattern" [ref=e3676]:
+                  - listitem "Popular Shopping Ideas" [ref=e3677]:
+                    - link "Apply the filter Solid to narrow results" [ref=e3679] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003321051111%3A28467638031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28467618031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003321051111_1&ds=v1%3An6d%2FAylUZh2DXoTyl2z55TB%2Fg7CEF9EXamuJeVEvcUc
+                      - checkbox [ref=e3682]
+                      - text: Solid
+                  - listitem "Popular Shopping Ideas" [ref=e3684]:
+                    - link "Apply the filter Floral to narrow results" [ref=e3686] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003321051111%3A28467640031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28467618031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003321051111_2&ds=v1%3AR3blVkSBPgXRbsHrggSueOL3n7JsAqCeHDNwQK4M9EQ
+                      - checkbox [ref=e3689]
+                      - text: Floral
+                  - listitem "Popular Shopping Ideas" [ref=e3691]:
+                    - link "Apply the filter Geometric to narrow results" [ref=e3693] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003321051111%3A28467626031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28467618031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003321051111_3&ds=v1%3AuMPfjPYRNO36X9l1i6INRnXx2aZgteLIvEQDBMJeBhU
+                      - checkbox [ref=e3696]
+                      - text: Geometric
+                  - listitem "Popular Shopping Ideas" [ref=e3698]:
+                    - link "Apply the filter Animal Print to narrow results" [ref=e3700] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003321051111%3A28467628031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28467618031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003321051111_4&ds=v1%3AhgQcTzMiUkxKWVC31%2F5ytwZ2ekrAEaIyOwpdyg%2B%2BUrc
+                      - checkbox [ref=e3703]
+                      - text: Animal Print
+                  - listitem "Popular Shopping Ideas" [ref=e3705]:
+                    - link "Apply the filter Camouflage to narrow results" [ref=e3707] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003321051111%3A28467622031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28467618031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003321051111_5&ds=v1%3AAvnv6JYw%2F5rD6x8KqC1R9XYD%2FVY9wjpYz2H8WknELBY
+                      - checkbox [ref=e3710]
+                      - text: Camouflage
+                  - listitem "Popular Shopping Ideas" [ref=e3712]:
+                    - link "Apply the filter Checkered to narrow results" [ref=e3714] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003321051111%3A28467631031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28467618031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003321051111_6&ds=v1%3ARBezOjtLEKJeRtqpq4ZPkCbP%2B9JPI7q4xDh94HMxoPI
+                      - checkbox [ref=e3717]
+                      - text: Checkered
+                  - listitem "Popular Shopping Ideas" [ref=e3719]:
+                    - link "Apply the filter Chevron to narrow results" [ref=e3721] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003321051111%3A28467627031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28467618031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003321051111_7&ds=v1%3A28n%2FdWm9V5GHJVsxmhjIHemR9jiw0clzcPLt%2Fwu48CA
+                      - checkbox [ref=e3724]
+                      - text: Chevron
+                  - listitem [ref=e3726]:
+                    - button "See more, Pattern" [ref=e3729] [cursor=pointer]: See more
+              - group "Theme" [ref=e3731]:
+                - heading "Theme" [level=2] [ref=e3732]
+                - list "Theme" [ref=e3733]:
+                  - listitem "Popular Shopping Ideas" [ref=e3734]:
+                    - link "Apply the filter Fantasy to narrow results" [ref=e3736] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003197265111%3A27951449031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27951440031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003197265111_1&ds=v1%3A24qLkaL%2BxTvYc%2BJZrFabBza%2FJXUOH8pfs60Yf3YcleE
+                      - checkbox [ref=e3739]
+                      - text: Fantasy
+                  - listitem "Popular Shopping Ideas" [ref=e3741]:
+                    - link "Apply the filter Transportation to narrow results" [ref=e3743] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003197265111%3A27951457031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27951440031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003197265111_2&ds=v1%3AwdY7bDnfXWXdgAFEUTPTqY4WmJef%2F%2FzI%2B5zpbXuPQT4
+                      - checkbox [ref=e3746]
+                      - text: Transportation
+                  - listitem "Popular Shopping Ideas" [ref=e3748]:
+                    - link "Apply the filter Car to narrow results" [ref=e3750] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003197265111%3A211706245031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27951440031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003197265111_3&ds=v1%3A%2F%2BNARGuqt%2BL4RVdIRgvjxEGKG6ZN6KP9x%2F1zJA0%2Fa2s
+                      - checkbox [ref=e3753]
+                      - text: Car
+                  - listitem "Popular Shopping Ideas" [ref=e3755]:
+                    - link "Apply the filter Aesthetic to narrow results" [ref=e3757] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003197265111%3A211706256031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27951440031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003197265111_4&ds=v1%3AfE%2F3gCpLQnqx29OzTlRPFcYPkW5G%2Byhc7cwImsmpq9g
+                      - checkbox [ref=e3760]
+                      - text: Aesthetic
+                  - listitem "Popular Shopping Ideas" [ref=e3762]:
+                    - link "Apply the filter Alien to narrow results" [ref=e3764] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003197265111%3A211706253031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27951440031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003197265111_5&ds=v1%3AdS5f9RJeN8XVIDrG%2B78fyk1lqxvB%2BEIi1PXzaPNHlF4
+                      - checkbox [ref=e3767]
+                      - text: Alien
+                  - listitem "Popular Shopping Ideas" [ref=e3769]:
+                    - link "Apply the filter Alphabet to narrow results" [ref=e3771] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003197265111%3A78240876031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27951440031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003197265111_6&ds=v1%3AXQFda2PgtZ9%2FhBLFjz9CQFxTZap5AOjDDGDAur0CHcw
+                      - checkbox [ref=e3774]
+                      - text: Alphabet
+                  - listitem "Popular Shopping Ideas" [ref=e3776]:
+                    - link "Apply the filter Animal to narrow results" [ref=e3778] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003197265111%3A27951459031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27951440031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003197265111_7&ds=v1%3A1YC5iTihsEO%2B1GJXdwj9Y6qk2oS0nl%2B0RtYJN3HCeRI
+                      - checkbox [ref=e3781]
+                      - text: Animal
+                  - listitem [ref=e3783]:
+                    - button "See more, Theme" [ref=e3786] [cursor=pointer]: See more
+              - group "Finish Type" [ref=e3788]:
+                - heading "Finish Type" [level=2] [ref=e3789]
+                - list "Finish Type" [ref=e3790]:
+                  - listitem "Popular Shopping Ideas" [ref=e3791]:
+                    - link "Apply the filter Glitter to narrow results" [ref=e3793] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003316141111%3A216962864031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28251395031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003316141111_1&ds=v1%3AitBQs8ni4uSiwTNiijbmcadhQqG39WiznBUl%2BIC8f6Y
+                      - checkbox [ref=e3796]
+                      - text: Glitter
+                  - listitem "Popular Shopping Ideas" [ref=e3798]:
+                    - link "Apply the filter Glossy to narrow results" [ref=e3800] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003316141111%3A28251404031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28251395031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003316141111_2&ds=v1%3A3tyXYbg76%2Fah3cst1s633ptisAy7St29BtXxzxLScb0
+                      - checkbox [ref=e3803]
+                      - text: Glossy
+                  - listitem "Popular Shopping Ideas" [ref=e3805]:
+                    - link "Apply the filter Matte to narrow results" [ref=e3807] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003316141111%3A28251405031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28251395031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003316141111_3&ds=v1%3AKZ4zm6Dk3rxJYEfnaO7zVR3EW0RajggoVAhELPT7qow
+                      - checkbox [ref=e3810]
+                      - text: Matte
+                  - listitem "Popular Shopping Ideas" [ref=e3812]:
+                    - link "Apply the filter Metallic to narrow results" [ref=e3814] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003316141111%3A28251406031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28251395031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003316141111_4&ds=v1%3AT%2FhbTztJp8a910TolUqOsyUev6ItQ7J84RK8kx%2FMkqA
+                      - checkbox [ref=e3817]
+                      - text: Metallic
+                  - listitem "Popular Shopping Ideas" [ref=e3819]:
+                    - link "Apply the filter Smooth to narrow results" [ref=e3821] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003316141111%3A28251403031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=28251395031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003316141111_5&ds=v1%3AWoGXai4q48SRCOWhfqP7B5ksVdIekjDRvwFSaMpxBPk
+                      - checkbox [ref=e3824]
+                      - text: Smooth
+              - group "Pay On Delivery" [ref=e3826]:
+                - heading "Pay On Delivery" [level=2] [ref=e3827]
+                - list "Pay On Delivery" [ref=e3828]:
+                  - listitem "Popular Shopping Ideas" [ref=e3829]:
+                    - link "Apply the filter Eligible for Pay On Delivery to narrow results" [ref=e3831] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_is_cod_eligible%3A4931671031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=4931670031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_is_cod_eligible_1&ds=v1%3AZ%2FE1RcZsGyQV9Egdsv1RiUlp4H7ffzfsdzQP9yFxDp4
+                      - checkbox [ref=e3834]
+                      - text: Eligible for Pay On Delivery
+              - group "Item Condition" [ref=e3836]:
+                - heading "Item Condition" [level=2] [ref=e3837]
+                - list "Item Condition" [ref=e3838]:
+                  - listitem "Popular Shopping Ideas" [ref=e3839]:
+                    - link "Apply the filter New to narrow results" [ref=e3841] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_condition-type%3A8609960031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=8609959031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_condition-type_1&ds=v1%3AEt%2FV4WCpukDaxL78EwY9gejqrM29Pmf5PWM8K%2F7QLRc
+                      - checkbox [ref=e3844]
+                      - text: New
+              - group "New Arrivals" [ref=e3846]:
+                - heading "New Arrivals" [level=2] [ref=e3847]
+                - list "New Arrivals" [ref=e3848]:
+                  - listitem [ref=e3849]:
+                    - link "Last 30 days" [ref=e3851] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_date_first_available_absolute%3A1318487031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=1318486031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_date_first_available_absolute_1&ds=v1%3AhixXjOS6X1Cz0Nj7%2F91aXUQR1JdZqVGeG6kgE4Cuf7U
+                  - listitem [ref=e3852]:
+                    - link "Last 90 days" [ref=e3854] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_date_first_available_absolute%3A1318488031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=1318486031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_date_first_available_absolute_2&ds=v1%3A0nRf3ngAPGkDEAmNtnWI4zRF3G6qlNMg8n4IjhisBqM
+              - group "Embellishment Feature" [ref=e3855]:
+                - heading "Embellishment Feature" [level=2] [ref=e3856]
+                - list "Embellishment Feature" [ref=e3857]:
+                  - listitem "Popular Shopping Ideas" [ref=e3858]:
+                    - link "Apply the filter Crystal to narrow results" [ref=e3860] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002989785111%3A27254918031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27254917031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002989785111_1&ds=v1%3ANgxm0EAhflzUn4ctQHnSUkD3BT4SiyuPYSqekWJvjHI
+                      - checkbox [ref=e3863]
+                      - text: Crystal
+                  - listitem "Popular Shopping Ideas" [ref=e3865]:
+                    - link "Apply the filter Logo to narrow results" [ref=e3867] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002989785111%3A65933740031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27254917031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002989785111_2&ds=v1%3A%2Bf6dm3EBaxrCvrlxeG1WpR%2Fa%2BG0B1C2oiRfXwr23jfA
+                      - checkbox [ref=e3870]
+                      - text: Logo
+                  - listitem "Popular Shopping Ideas" [ref=e3872]:
+                    - link "Apply the filter Glitter to narrow results" [ref=e3874] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002989785111%3A27254919031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27254917031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002989785111_3&ds=v1%3AeQofFu9BzA7u3OY0LHBh4FMTDuQ5IuipwV%2B5%2FFaGXs0
+                      - checkbox [ref=e3877]
+                      - text: Glitter
+                  - listitem "Popular Shopping Ideas" [ref=e3879]:
+                    - link "Apply the filter Bow to narrow results" [ref=e3881] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002989785111%3A67521068031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27254917031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002989785111_4&ds=v1%3AoG0wh9ucxeysMzngEZoM%2BvTO7K%2FiQDfxnwFYm2dI0G8
+                      - checkbox [ref=e3884]
+                      - text: Bow
+                  - listitem "Popular Shopping Ideas" [ref=e3886]:
+                    - link "Apply the filter Keychain to narrow results" [ref=e3888] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002989785111%3A65933739031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27254917031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002989785111_5&ds=v1%3ARZf0Pfqh3KGduUklnuq89XYy4XC%2FrTA7ad4qXGJ1QAs
+                      - checkbox [ref=e3891]
+                      - text: Keychain
+                  - listitem "Popular Shopping Ideas" [ref=e3893]:
+                    - link "Apply the filter Pearl to narrow results" [ref=e3895] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002989785111%3A27363449031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27254917031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002989785111_6&ds=v1%3AV9jTgS94PyHxMMXEIylb8RS0WdAKsqeYR6eHCiM4Euw
+                      - checkbox [ref=e3898]
+                      - text: Pearl
+              - group "Compatibility" [ref=e3900]:
+                - heading "Compatibility" [level=2] [ref=e3901]
+                - list "Compatibility" [ref=e3902]:
+                  - listitem "Popular Shopping Ideas" [ref=e3903]:
+                    - link "Apply the filter Cellphone to narrow results" [ref=e3905] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015163785111%3A93782110031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=93782108031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015163785111_1&ds=v1%3ACQnz3DzN6vGa%2Bzu9GLZdp9gph%2BrGIv%2FZedU2D28TZ5o
+                      - checkbox [ref=e3908]
+                      - text: Cellphone
+              - group "Seller" [ref=e3910]:
+                - heading "Seller" [level=2] [ref=e3911]
+                - list "Seller" [ref=e3912]:
+                  - listitem "Popular Shopping Ideas" [ref=e3913]:
+                    - link "Apply the filter KTM Global to narrow results" [ref=e3915] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_6%3AA1NHNU5JRPAREM&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=1318474031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_6_1&ds=v1%3AxAb1UtGT%2Bkrx4ob2mw62dnZ4Jzn0T8j3AcGqI5wvoiE
+                      - checkbox [ref=e3918]
+                      - text: KTM Global
+                  - listitem "Popular Shopping Ideas" [ref=e3920]:
+                    - link "Apply the filter BazaarKart ☑ to narrow results" [ref=e3922] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_6%3AA2HPAXBY527OIA&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=1318474031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_6_2&ds=v1%3ABllArijWZIq1%2FWhAw3Kq8QRa4fW8It1wxKYyd6VO7Ug
+                      - checkbox [ref=e3925]
+                      - text: BazaarKart ☑
+                  - listitem [ref=e3927]:
+                    - button "See more, Seller" [ref=e3930] [cursor=pointer]: See more
+              - group "Width" [ref=e3932]:
+                - heading "Width" [level=2] [ref=e3933]
+                - list "Width" [ref=e3934]:
+                  - listitem "Popular Shopping Ideas" [ref=e3935]:
+                    - link "Apply the filter Up to 7.9 cm to narrow results" [ref=e3937] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015553540111%3A100718713031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100718692031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015553540111_1&ds=v1%3AMoIVOyLkVybbJxthn4LyTXZ6olMf3KjWMYqZ2jriM04
+                      - checkbox [ref=e3940]
+                      - text: Up to 7.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=e3942]:
+                    - link "Apply the filter 8 to 9.9 cm to narrow results" [ref=e3944] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015553540111%3A100718717031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100718692031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015553540111_2&ds=v1%3ApLD0HdY2srIqvyNhj19UjMf%2Ba350Od243XtwSwazaWs
+                      - checkbox [ref=e3947]
+                      - text: 8 to 9.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=e3949]:
+                    - link "Apply the filter 10 to 12.9 cm to narrow results" [ref=e3951] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015553540111%3A100718711031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100718692031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015553540111_3&ds=v1%3AdctLFKKK6HtxjAGN5RCajlCQrYESUi0BxwgkeeY6ezc
+                      - checkbox [ref=e3954]
+                      - text: 10 to 12.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=e3956]:
+                    - link "Apply the filter 13 cm & above to narrow results" [ref=e3958] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015553540111%3A100718715031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100718692031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015553540111_4&ds=v1%3AxU7vVbGoAu8UMav7bKHeShke9LHOYGdLcWdZbkqL78U
+                      - checkbox [ref=e3961]
+                      - text: 13 cm & above
+              - group "Item Height" [ref=e3963]:
+                - heading "Item Height" [level=2] [ref=e3964]
+                - list "Item Height" [ref=e3965]:
+                  - listitem "Popular Shopping Ideas" [ref=e3966]:
+                    - link "Apply the filter Up to 2.9 cm to narrow results" [ref=e3968] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015553550111%3A100718723031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100718694031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015553550111_1&ds=v1%3Aa%2BlVH6VaeQnUMIrFcxxz39keeCPjfNpDrL6aBAMGm%2BQ
+                      - checkbox [ref=e3971]
+                      - text: Up to 2.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=e3973]:
+                    - link "Apply the filter 3 to 4.9 cm to narrow results" [ref=e3975] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015553550111%3A100718720031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100718694031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015553550111_2&ds=v1%3AdNUNwt45Y4U4FwOwXXujCi3GzETu4%2B01lS8UoQWm2Aw
+                      - checkbox [ref=e3978]
+                      - text: 3 to 4.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=e3980]:
+                    - link "Apply the filter 5 to 7.9 cm to narrow results" [ref=e3982] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015553550111%3A100718726031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100718694031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015553550111_3&ds=v1%3A5J8MTXFEXXXQs31AtiMU1n5LQhQZMD5TzJjCqWX1JNo
+                      - checkbox [ref=e3985]
+                      - text: 5 to 7.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=e3987]:
+                    - link "Apply the filter 8 cm & above to narrow results" [ref=e3989] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015553550111%3A100718728031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100718694031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015553550111_4&ds=v1%3A7ypG0XSOqCwNa8VQgkStvBJ0c0nKMsWhS31wNZ1FQsE
+                      - checkbox [ref=e3992]
+                      - text: 8 cm & above
+              - group "Availability" [ref=e3994]:
+                - heading "Availability" [level=2] [ref=e3995]
+                - list "Availability" [ref=e3996]:
+                  - listitem "Popular Shopping Ideas" [ref=e3997]:
+                    - link "Apply the filter Include Out of Stock to narrow results" [ref=e3999] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_availability%3A1318485031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=1318483031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_availability_2&ds=v1%3AYYxcgGX4Z8MT8So4ufEHEeOG8sWPnokf5%2FNrZGACbgQ
+                      - checkbox [ref=e4002]
+                      - text: Include Out of Stock
+              - group "Customizable Products" [ref=e4004]:
+                - heading "Customizable Products" [level=2] [ref=e4005]
+                - list "Customizable Products" [ref=e4006]:
+                  - listitem "Popular Shopping Ideas" [ref=e4007]:
+                    - link "Apply the filter Customizable to narrow results" [ref=e4009] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_customizable_template_name%3A206762212031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=206762211031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_customizable_template_name_1&ds=v1%3AYadgRiVgiOn2S4k%2Bv%2F0a8vSpCqFTUF87EgRfr3AiaaA
+                      - checkbox [ref=e4012]
+                      - text: Customizable
+              - group "Length" [ref=e4014]:
+                - heading "Length" [level=2] [ref=e4015]
+                - list "Length" [ref=e4016]:
+                  - listitem "Popular Shopping Ideas" [ref=e4017]:
+                    - link "Apply the filter Up to 14.9 cm to narrow results" [ref=e4019] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015556559111%3A100719302031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100719297031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015556559111_1&ds=v1%3A5PRLt5UwQt7BCrUkib3fNJ3mLKZ5x19XYr4155FEEVo
+                      - checkbox [ref=e4022]
+                      - text: Up to 14.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=e4024]:
+                    - link "Apply the filter 15 to 17.9 cm to narrow results" [ref=e4026] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015556559111%3A100719301031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100719297031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015556559111_2&ds=v1%3AQQwvA7h5wqk0J5JaDrnMElWTcyBOl9qRZ2t5vGwR0vY
+                      - checkbox [ref=e4029]
+                      - text: 15 to 17.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=e4031]:
+                    - link "Apply the filter 18 to 19.9 cm to narrow results" [ref=e4033] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015556559111%3A100719299031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100719297031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015556559111_3&ds=v1%3A%2Fnq6b3ao%2FznF1mTTtoSHla02khe3fJZ0r21BAsSMx5s
+                      - checkbox [ref=e4036]
+                      - text: 18 to 19.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=e4038]:
+                    - link "Apply the filter 20 cm & above to narrow results" [ref=e4040] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015556559111%3A100719300031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100719297031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015556559111_4&ds=v1%3AJACKIcmSdxh8maJJE0%2BQpsHufEpNzeaI5IXEo3jRySE
+                      - checkbox [ref=e4043]
+                      - text: 20 cm & above
+              - group "Age Range" [ref=e4045]:
+                - heading "Age Range" [level=2] [ref=e4046]
+                - list "Age Range" [ref=e4047]:
+                  - listitem "Popular Shopping Ideas" [ref=e4048]:
+                    - link "Apply the filter Kid to narrow results" [ref=e4050] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015542802111%3A100689397031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100689356031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015542802111_1&ds=v1%3A6Q8aNw%2FmGVU8VpfkT%2B3sAolIA2JySv%2FyyE1RHIHPi9A
+                      - checkbox [ref=e4053]
+                      - text: Kid
+                  - listitem "Popular Shopping Ideas" [ref=e4055]:
+                    - link "Apply the filter Youth to narrow results" [ref=e4057] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015542802111%3A100689395031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100689356031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015542802111_2&ds=v1%3AtLaBImzCcKMI7LTGINCj%2FHAJjL1rXy7UkEpeOgrdI2c
+                      - checkbox [ref=e4060]
+                      - text: Youth
+                  - listitem "Popular Shopping Ideas" [ref=e4062]:
+                    - link "Apply the filter Adult to narrow results" [ref=e4064] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101015542802111%3A100689399031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=100689356031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101015542802111_3&ds=v1%3AzlmFq9%2FyAIA3z%2B1J1vILLNqC878dtKrTmUfUgtI9yyM
+                      - checkbox [ref=e4067]
+                      - text: Adult
+              - group "Made for Amazon Brands" [ref=e4069]:
+                - heading "Made for Amazon Brands" [level=2] [ref=e4070]
+                - list "Made for Amazon Brands" [ref=e4071]:
+                  - listitem "Popular Shopping Ideas" [ref=e4072]:
+                    - link "Apply the filter Made for Amazon to narrow results" [ref=e4074] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_is_private_label%3A16184648031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=16184647031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_is_private_label_1&ds=v1%3ANXJlsjZQq3rZM8fOx3vL3s1jt1hHeWtrOnf414oodjo
+                      - checkbox [ref=e4077]
+                      - text: Made for Amazon
+              - group "Form Factor" [ref=e4079]:
+                - heading "Form Factor" [level=2] [ref=e4080]
+                - list "Form Factor" [ref=e4081]:
+                  - listitem "Popular Shopping Ideas" [ref=e4082]:
+                    - link "Apply the filter Armband to narrow results" [ref=e4084] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002405510111%3A213319835031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27322113031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002405510111_1&ds=v1%3ApI9tLZc70%2B5Y4BkezwWvbWrv1XlyQSKdUPJ9%2Blrj9rE
+                      - checkbox [ref=e4087]
+                      - text: Armband
+                  - listitem "Popular Shopping Ideas" [ref=e4089]:
+                    - link "Apply the filter Bag to narrow results" [ref=e4091] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002405510111%3A27322115031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27322113031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002405510111_2&ds=v1%3A9FFV7IGTT9bCeQvQuKpCIkT5zVwgb7di0mNfrly%2Fe%2B8
+                      - checkbox [ref=e4094]
+                      - text: Bag
+                  - listitem "Popular Shopping Ideas" [ref=e4096]:
+                    - link "Apply the filter Basic Case to narrow results" [ref=e4098] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002405510111%3A213319838031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27322113031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002405510111_3&ds=v1%3Acz8I%2FkvyCv8LvFmz3z9CDDOmdYJU8795zOweXf5Pwi0
+                      - checkbox [ref=e4101]
+                      - text: Basic Case
+                  - listitem "Popular Shopping Ideas" [ref=e4103]:
+                    - link "Apply the filter Bumper to narrow results" [ref=e4105] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002405510111%3A213319839031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27322113031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002405510111_4&ds=v1%3AKtuNaE8ir%2BtLZ6xWDnUb1FEPssh9PR7WFVvfq9chyDo
+                      - checkbox [ref=e4108]
+                      - text: Bumper
+                  - listitem "Popular Shopping Ideas" [ref=e4110]:
+                    - link "Apply the filter Case to narrow results" [ref=e4112] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002405510111%3A27322114031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27322113031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002405510111_5&ds=v1%3AgBTbjSLumnWBWZ59unHBXOSut7Ctqg2asCpshGY0xQ4
+                      - checkbox [ref=e4115]
+                      - text: Case
+                  - listitem "Popular Shopping Ideas" [ref=e4117]:
+                    - link "Apply the filter Cover to narrow results" [ref=e4119] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002405510111%3A27322118031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27322113031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002405510111_6&ds=v1%3AghbWkTkwm%2F%2BOq9YXTncY2nd04CN9zwJRmBmBS0VfPGM
+                      - checkbox [ref=e4122]
+                      - text: Cover
+                  - listitem "Popular Shopping Ideas" [ref=e4124]:
+                    - link "Apply the filter Dry Bag to narrow results" [ref=e4126] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002405510111%3A213319837031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27322113031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002405510111_7&ds=v1%3AA6nTH%2F7fQkfQouyIbrSJt6keVLRW%2FZoij7HURp4lr5A
+                      - checkbox [ref=e4129]
+                      - text: Dry Bag
+                  - listitem "Popular Shopping Ideas" [ref=e4131]:
+                    - link "Apply the filter Flip to narrow results" [ref=e4133] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002405510111%3A213319840031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27322113031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002405510111_8&ds=v1%3AipFs7E3pW63GaJQomunRyYpE2e2uUAQNGVLmhyGhzmQ
+                      - checkbox [ref=e4136]
+                      - text: Flip
+                  - listitem "Popular Shopping Ideas" [ref=e4138]:
+                    - link "Apply the filter Pouch to narrow results" [ref=e4140] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002405510111%3A27322116031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27322113031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002405510111_9&ds=v1%3ACmSM4yUJd0B%2FjLRftDDxG1VW9qhDaQ63I0SMlnya9XA
+                      - checkbox [ref=e4143]
+                      - text: Pouch
+                  - listitem "Popular Shopping Ideas" [ref=e4145]:
+                    - link "Apply the filter Wallet to narrow results" [ref=e4147] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1002405510111%3A213319841031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27322113031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1002405510111_10&ds=v1%3AxntBDvhuOxIPZ1hFh2KRCwfgsV3Agw0AzBOBXjbct4I
+                      - checkbox [ref=e4150]
+                      - text: Wallet
+              - group "Shell Type" [ref=e4152]:
+                - heading "Shell Type" [level=2] [ref=e4153]
+                - list "Shell Type" [ref=e4154]:
+                  - listitem "Popular Shopping Ideas" [ref=e4155]:
+                    - link "Apply the filter Hard to narrow results" [ref=e4157] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003083826111%3A27347828031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27347825031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003083826111_1&ds=v1%3A5Ilp8bh5%2FLcGpSqG%2BQY%2FC33I9mPJf30uPckTrB2%2FZdc
+                      - checkbox [ref=e4160]
+                      - text: Hard
+                  - listitem "Popular Shopping Ideas" [ref=e4162]:
+                    - link "Apply the filter Hybrid to narrow results" [ref=e4164] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003083826111%3A27347827031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27347825031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003083826111_2&ds=v1%3A37kdsZjcIWHY0cZvL0pYD3hZMSO4vkcavcjj0b%2FTRuQ
+                      - checkbox [ref=e4167]
+                      - text: Hybrid
+                  - listitem "Popular Shopping Ideas" [ref=e4169]:
+                    - link "Apply the filter Soft to narrow results" [ref=e4171] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-1003083826111%3A27347826031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=27347825031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-1003083826111_3&ds=v1%3AXAOA3o11E1aNVYPW94sGptlsj8%2BFgiN7QOkZHuxfXZo
+                      - checkbox [ref=e4174]
+                      - text: Soft
+              - group "Included Components" [ref=e4176]:
+                - heading "Included Components" [level=2] [ref=e4177]
+                - list "Included Components" [ref=e4178]:
+                  - listitem "Popular Shopping Ideas" [ref=e4179]:
+                    - link "Apply the filter Screen Protector to narrow results" [ref=e4181] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101017247352111%3A213783602031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=213783594031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101017247352111_1&ds=v1%3AekXUj50BrPzdoplX4uNi5%2B%2BntLfuEHGQ%2BFwe947GukU
+                      - checkbox [ref=e4184]
+                      - text: Screen Protector
+                  - listitem "Popular Shopping Ideas" [ref=e4186]:
+                    - link "Apply the filter Stand to narrow results" [ref=e4188] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101017247352111%3A213783600031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=213783594031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101017247352111_2&ds=v1%3AHwZzkw9wx0iskl5VFxoYVyz1Pds3hgmydennD6dc4Lw
+                      - checkbox [ref=e4191]
+                      - text: Stand
+              - group "Compatible Models" [ref=e4193]:
+                - heading "Compatible Models" [level=2] [ref=e4194]
+                - list "Compatible Models" [ref=e4195]:
+                  - listitem "Popular Shopping Ideas" [ref=e4196]:
+                    - link "Apply the filter HTC to narrow results" [ref=e4198] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101016656349111%3A207023282031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=207023267031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101016656349111_1&ds=v1%3ANia53hn9HI3KCMYS4G76n4rlXYWdMnvvvrhH8AzeNu4
+                      - checkbox [ref=e4201]
+                      - text: HTC
+                  - listitem "Popular Shopping Ideas" [ref=e4203]:
+                    - link "Apply the filter iPhone to narrow results" [ref=e4205] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101016656349111%3A207023310031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=207023267031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101016656349111_2&ds=v1%3AiyDJMgWfyqMFN4K3sqrDFwm%2FXU0HjAXrE24lWihOLXI
+                      - checkbox [ref=e4208]
+                      - text: iPhone
+                  - listitem "Popular Shopping Ideas" [ref=e4210]:
+                    - link "Apply the filter iPhone 6 to narrow results" [ref=e4212] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101016656349111%3A207023288031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=207023267031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101016656349111_3&ds=v1%3A1bwPSo02DuQSuCclrYInrVg%2FDKX6yOI36%2Bg3TgqQSVo
+                      - checkbox [ref=e4215]
+                      - text: iPhone 6
+                  - listitem "Popular Shopping Ideas" [ref=e4217]:
+                    - link "Apply the filter iPhone 6 Plus to narrow results" [ref=e4219] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101016656349111%3A207023290031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=207023267031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101016656349111_4&ds=v1%3AdgKxnDhFizQjiAUOQZPuDja3R6ZkZ3poVHs92Cx0GjI
+                      - checkbox [ref=e4222]
+                      - text: iPhone 6 Plus
+                  - listitem "Popular Shopping Ideas" [ref=e4224]:
+                    - link "Apply the filter iPhone 6s to narrow results" [ref=e4226] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101016656349111%3A207023297031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=207023267031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101016656349111_5&ds=v1%3AEU842m5dQy9mip3tPqJQ%2F5yAgBR1INmNfaV%2FwgTluZ4
+                      - checkbox [ref=e4229]
+                      - text: iPhone 6s
+                  - listitem "Popular Shopping Ideas" [ref=e4231]:
+                    - link "Apply the filter iPhone 7 to narrow results" [ref=e4233] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101016656349111%3A207023276031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=207023267031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101016656349111_6&ds=v1%3AVW2HxOJohjQsReo1BXRKZLg55%2BdwvuQb%2BpQTqv%2FqX3Q
+                      - checkbox [ref=e4236]
+                      - text: iPhone 7
+                  - listitem "Popular Shopping Ideas" [ref=e4238]:
+                    - link "Apply the filter iPhone 7 Plus to narrow results" [ref=e4240] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+case+cover&rh=p_n_g-101016656349111%3A207023299031&dc&crid=1VKULAD8GTI3F&qid=1782889598&rnid=207023267031&sprefix=iphone+14+case+cover%2Caps%2C2039&ref=sr_nr_p_n_g-101016656349111_7&ds=v1%3A6sgCowgZBL7KD342hC2ti4UXrYUsSZSRZZxEEQRlOio
+                      - checkbox [ref=e4243]
+                      - text: iPhone 7 Plus
+                  - listitem [ref=e4245]:
+                    - button "See more, Compatible Models" [ref=e4248] [cursor=pointer]: See more
+            - generic [ref=e4253]:
+              - iframe [ref=e4254]:
+                - generic [ref=f3e4]:
+                  - generic [ref=f3e5]: "Sponsored Ad. Brand logo. Product image. TheGiftKart Shockproof Ultra-Hybrid Back Case Cover for iPhone 13/14 | 360° Protection | Crystal Clear Hard Back Cover Case for iPhone 13/14 (PC & TPU, Transparent Bumper) Price: ₹299.00 Shop now"
+                  - link "Click to navigate to product detail page" [ref=f3e8] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/RFCv8u0tgGkB5KSXputJlYoAAAGfHIBP7AoAAAH_AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICCvnEuw/clv1c_ek-gg4fWFbbajRDntZcojWn7eGA5uHA12iXN9d2wHyuNTZT_m2djI-Jl0iGlRiAKyIWCAkoZDhCaaQNJKT6sGsvfIOqa-SzCeV2M2ssXJukwCTBzradlKptlGAVZpXZs3Z9MAxAHcxvOLO3I5BpmwBj50tGG8rVLksoGTbs0tsQvz9YJzVKhxWg0zvCORmsHhigCbDN6Z3_LsD6k3s9D2mmXQNUPgkOU6MwtrnUOGwM1L221hklOQ3TB3YA0stjB7rWCyyLPfOmWAMCb-VFweLSIsYWOSf0xNZkgfy3q273HIRxSrcyPN_QKApfkaMIACkNYHsPTMUyBp4e4kAcHG5fsl0xcawRaXNamu7K80uR3z8qDTpqFwwQS_Th8l5_Tr-NO_y5jGBh0tH7xQ8OhLRxkey0a3fGYXw1AMAVZgKDpKFS2KB2H32M88ZrilA13Ed6j4LrY9yrdiD_MGmP_Zb1NrDX0z2Xpx5KvV2GGOPikUlD7ldQNuHB11jkFlNv7zURXjX8ddxUWc1O8lAA-XR6dN92fN-_tsfk7jnmKyNmtVLlHQVg8IydV-dd3tyhm8kZx_If22PEwNEJvr8AqZhU4e98Z42hokhr_unOCUh5aLSzKHCkXaxq7TtvL3Rs9u4xd-9H8QeQHEkae0f4GhHlCWeY59v83jIUrcX1deKy7kj0RmHMXjAm7md-60FEvTR0mByUmJcxjLl_rjBlDcq-1SYoQdWYvg6yVe6TBefsKYC7ZaZnjXg_2yJ1oJJQJ_1IQqoqI4jlPeTpEHqgElWOz_tkIlPt2qsJjVVSSrD-vvAJc8K2pmDFhF4c1an8mG5qXlbDZxiOmJZzljNPPmQApGJSPCnR4uZhfCXM2B_HHsBK4Z1431WoC40P03036H_RVm_8QtJ9O38xqv_yfedOBAyZLliKs386d0skjm45U25RT23NR1J5LR1hAW-GRXoON-y6pHnIYoj5m_zrxOZNK6VPiDmU5bNMd1q1NX6Oz5KxS1dm25i9xS5ipRENAJkAe1CvFgGyIMHCVVsqwaak/http://www.amazon.in/dp/B0F6K4M842/ref=syn_sd_onsite_desktop_0?ie=UTF8&psc=1&pd_rd_plhdr=t&aref=AudMDh0bDg
+                  - generic [ref=f3e9]:
+                    - img "Brand logo" [ref=f3e13]
+                    - img "Product image" [ref=f3e17]
+              - button "Leave feedback on Sponsored advertisement" [ref=e4256] [cursor=pointer]:
+                - generic [ref=e4257]: Sponsored
+            - generic [ref=e4262]:
+              - iframe [ref=e4263]:
+                - generic [ref=f4e4]:
+                  - generic [ref=f4e5]: "Sponsored Ad. Brand logo. Product image. TheGiftKart Shockproof Ultra-Hybrid Back Case Cover for iPhone 13/14 | 360° Protection | Crystal Clear Hard Back Cover Case for iPhone 13/14 (PC & TPU, Transparent Bumper) Price: ₹299.00 Shop now"
+                  - link "Click to navigate to product detail page" [ref=f4e8] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/RGICSSxkY_XH0wuM1ITHW2wAAAGfHIBP7goAAAH_AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICBS1Wu-/clv1c_ek-ggwH2LcTCDQHudZSE_ZuuA4wZl8Lfvu1UDizQtJY8h2F_ErEX5NI6PiFAO33iHrVhKrHpIuen9wrppMWA4a6B4AiwPxtWMR0xromMg8w9CiPncbVZuGRO6OkQgz6vu91fNKweUZJFgw2hyuUscskDgF2YvLX6jdw4rWiuIvSJP7IX0UYPyNAmypBapLy9GasI2YoDm1VFV4ME1tBp8inN35JfhEyxSxRP9Rd4jcY1QTgzZN6-eKITtePTxOaj7wvcDzMntjOAGxSrgHPoBNrGMVj_cL1NtM5y4CG1nnRAsfs3A_6x4IiRPtxxIpvLJc1LI1JjrP8KhMUgiWi-OalBuaRoAltXHJ8OhbdNur-UNL9QuyYIP8djHVd0kSFtbfKMiMj7s6cuS3agYYu-Lq3DJkfMn74KGOTX0X_DVtq-s_Os_gC6-Gy4FNU_FPVNCgofrZhJM2zs9b04tUxbqOKMoNPFZwu6Gke4gvxmcVLKqH0KvL_5u81GWKhkLNpBkUs3B-D7nlZpT1aqI3YpoiO36K5fxUgwRjNrNbGYQBSqOYH3dkwlYzZS2bIpGFIhzTjL4V0epOoUEpE7hH0K2-PvwF12MvlNT45fgHJotb7PD9fMFg1eyWe4plcibFWy83JQKDC7bSU7XGn16pvI3XgGCIEQrefZOs7XmEreWo0HHkrdM80ureuhhKzhkRD_zG1S7rcEftLsta5YUJnCUd_mHdLkmdMJ04M8fhSO7sB-e9hfhJOM2sPEibSOMvkmjIVXEN0YyNK61YvM-Y0n80dfqAVY3847OjDrgfd7UpDTs6tr02b-A37WORzfCnw3kP-dZ8RtLk7rIEmMnvH6gQAhgMQPTqMhhSD_KXg4ed9-xXRYxYF58Wfv4e21c60NRQyKppcXwAWMZaHFcBImKCfU0qJ233FKSAsCcDOVQ7yA26bQUdiYtIjG_qIim3smJYqvf3qIgMVtcjQHDxRQrceRihhwpbrM7nnms9J43BAZmRLKnIlN0DMd2mWlPCJi2pVAtwsotZc0HWn5bUBAPA/http://www.amazon.in/dp/B0F6K4M842/ref=syn_sd_onsite_desktop_0?ie=UTF8&psc=1&pd_rd_plhdr=t&aref=AudMDh0bDg
+                  - generic [ref=f4e9]:
+                    - img "Brand logo" [ref=f4e13]
+                    - img "Product image" [ref=f4e17]
+              - button "Leave feedback on Sponsored advertisement" [ref=e4265] [cursor=pointer]:
+                - generic [ref=e4266]: Sponsored
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=e4268]:
+    - button "Back to top" [ref=e4269] [cursor=pointer]:
+      - generic [ref=e4270]: Back to top
+    - generic [ref=e4271]:
+      - generic [ref=e4272]:
+        - heading "Get to Know Us" [level=6] [ref=e4273]
+        - list [ref=e4274]:
+          - listitem [ref=e4275]:
+            - link "About Amazon" [ref=e4276] [cursor=pointer]:
+              - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e4277]:
+            - link "Careers" [ref=e4278] [cursor=pointer]:
+              - /url: https://amazon.jobs
+          - listitem [ref=e4279]:
+            - link "Press Releases" [ref=e4280] [cursor=pointer]:
+              - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e4281]:
+            - link "Amazon Science" [ref=e4282] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=e4284]:
+        - heading "Connect with Us" [level=6] [ref=e4285]
+        - list [ref=e4286]:
+          - listitem [ref=e4287]:
+            - link "Facebook" [ref=e4288] [cursor=pointer]:
+              - /url: https://www.facebook.com/AmazonIN
+          - listitem [ref=e4289]:
+            - link "Twitter" [ref=e4290] [cursor=pointer]:
+              - /url: https://x.com/AmazonIN
+          - listitem [ref=e4291]:
+            - link "Instagram" [ref=e4292] [cursor=pointer]:
+              - /url: https://www.instagram.com/amazondotin
+      - generic [ref=e4294]:
+        - heading "Make Money with Us" [level=6] [ref=e4295]
+        - list [ref=e4296]:
+          - listitem [ref=e4297]:
+            - link "Sell on Amazon" [ref=e4298] [cursor=pointer]:
+              - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+          - listitem [ref=e4299]:
+            - link "Sell under Amazon Accelerator" [ref=e4300] [cursor=pointer]:
+              - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+          - listitem [ref=e4301]:
+            - link "Protect and Build Your Brand" [ref=e4302] [cursor=pointer]:
+              - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+          - listitem [ref=e4303]:
+            - link "Amazon Global Selling" [ref=e4304] [cursor=pointer]:
+              - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+          - listitem [ref=e4305]:
+            - link "Supply to Amazon" [ref=e4306] [cursor=pointer]:
+              - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+          - listitem [ref=e4307]:
+            - link "Become an Affiliate" [ref=e4308] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+          - listitem [ref=e4309]:
+            - link "Fulfilment by Amazon" [ref=e4310] [cursor=pointer]:
+              - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+          - listitem [ref=e4311]:
+            - link "Advertise Your Products" [ref=e4312] [cursor=pointer]:
+              - /url: https://advertising.amazon.in/?ref=Amz.in
+          - listitem [ref=e4313]:
+            - link "Amazon Pay on Merchants" [ref=e4314] [cursor=pointer]:
+              - /url: https://www.amazonpay.in/merchant
+      - generic [ref=e4316]:
+        - heading "Let Us Help You" [level=6] [ref=e4317]
+        - list [ref=e4318]:
+          - listitem [ref=e4319]:
+            - link "Your Account" [ref=e4320] [cursor=pointer]:
+              - /url: /gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=e4321]:
+            - link "Returns Centre" [ref=e4322] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=e4323]:
+            - link "Recalls and Product Safety Alerts" [ref=e4324] [cursor=pointer]:
+              - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+          - listitem [ref=e4325]:
+            - link "100% Purchase Protection" [ref=e4326] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+          - listitem [ref=e4327]:
+            - link "Amazon App Download" [ref=e4328] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+          - listitem [ref=e4329]:
+            - link "Help" [ref=e4330] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+    - generic [ref=e4332]:
+      - link "Amazon India Home" [ref=e4335] [cursor=pointer]:
+        - /url: /ref=footer_logo
+      - generic [ref=e4338]:
+        - generic [ref=e4339]:
+          - link "Choose a language for shopping. Current selection is English." [ref=e4340] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=e4342]: English
+          - button "Expand to Change Language or Country" [ref=e4343] [cursor=pointer]
+        - button "Choose a country/region for shopping. The current selection is India." [ref=e4344] [cursor=pointer]:
+          - generic [ref=e4346]: India
+    - generic "More on Amazon" [ref=e4347]:
+      - generic "More on Amazon" [ref=e4348]:
+        - list [ref=e4349]:
+          - listitem [ref=e4350]:
+            - link "AbeBooks Books, art & collectibles" [ref=e4351] [cursor=pointer]:
+              - /url: https://www.abebooks.com/
+              - heading "AbeBooks" [level=5] [ref=e4352]
+              - generic [ref=e4353]:
+                - text: Books, art
+                - text: "& collectibles"
+          - listitem [ref=e4354]
+          - listitem [ref=e4355]:
+            - link "Amazon Web Services Scalable Cloud Computing Services" [ref=e4356] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=e4357]
+              - generic [ref=e4358]:
+                - text: Scalable Cloud
+                - text: Computing Services
+          - listitem [ref=e4359]
+          - listitem [ref=e4360]:
+            - link "Audible Download Audio Books" [ref=e4361] [cursor=pointer]:
+              - /url: https://www.audible.in/
+              - heading "Audible" [level=5] [ref=e4362]
+              - generic [ref=e4363]:
+                - text: Download
+                - text: Audio Books
+          - listitem [ref=e4364]
+          - listitem [ref=e4365]:
+            - link "IMDb Movies, TV & Celebrities" [ref=e4366] [cursor=pointer]:
+              - /url: https://www.imdb.com/
+              - heading "IMDb" [level=5] [ref=e4367]
+              - generic [ref=e4368]:
+                - text: Movies, TV
+                - text: "& Celebrities"
+        - list [ref=e4369]:
+          - listitem [ref=e4370]:
+            - link "Shopbop Designer Fashion Brands" [ref=e4371] [cursor=pointer]:
+              - /url: https://www.shopbop.com/
+              - heading "Shopbop" [level=5] [ref=e4372]
+              - generic [ref=e4373]:
+                - text: Designer
+                - text: Fashion Brands
+          - listitem [ref=e4374]
+          - listitem [ref=e4375]:
+            - link "Amazon Business Everything For Your Business" [ref=e4376] [cursor=pointer]:
+              - /url: /business?ref=footer_aingw
+              - heading "Amazon Business" [level=5] [ref=e4377]
+              - generic [ref=e4378]:
+                - text: Everything For
+                - text: Your Business
+          - listitem [ref=e4379]
+          - listitem [ref=e4380]:
+            - link "Amazon Music Stream millions of songs" [ref=e4381] [cursor=pointer]:
+              - /url: /music/player?ref=footer_apm
+              - heading "Amazon Music" [level=5] [ref=e4382]
+              - generic [ref=e4383]: Stream millions of songs
+          - listitem [ref=e4384]
+          - listitem [ref=e4385]
+    - generic [ref=e4386]:
+      - list [ref=e4387]:
+        - listitem [ref=e4388]:
+          - link "Conditions of Use & Sale" [ref=e4389] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+        - listitem [ref=e4390]:
+          - link "Privacy Notice" [ref=e4391] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+        - listitem [ref=e4392]:
+          - link "Interest-Based Ads" [ref=e4393] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+      - generic [ref=e4394]: © 1996-2026, Amazon.com, Inc. or its affiliates
+  - iframe [ref=e4396]:
+    - iframe [ref=f6e2]:
+      - generic [active] [ref=f7e1]:
+        - img [ref=f7e2]
+        - img [ref=f7e3]
+        - img [ref=f7e4]
+        - img [ref=f7e5]
+        - img [ref=f7e6]
+        - img [ref=f7e7]
+        - img [ref=f7e8]
+        - img [ref=f7e9]
+        - img [ref=f7e10]
+        - img [ref=f7e11]
+        - img [ref=f7e12]
+        - img [ref=f7e13]
+        - img [ref=f7e14]
+```
+
+# Test source
+
+```ts
+  1  | import {test, expect} from  '@playwright/test';
+  2  | 
+  3  | test.only('amazon search', async({page})=>{
+  4  |    const input = 'iphone 14 case cover';
+  5  |     await page.goto('https://www.amazon.in/');
+  6  |     await page.fill('#twotabsearchtextbox', input);
+  7  |     const formattedText = input.replaceAll(' ', '+');
+  8  |     await page.locator('.s-suggestion.s-suggestion-ellipsis-direction').first().waitFor()
+  9  |     const els = await page.locator('.s-suggestion.s-suggestion-ellipsis-direction').elementHandles()
+  10 |    for(let el of els){
+  11 |     const text = await el.textContent();
+  12 |     if(text.trim() === 'iphone 14 case cover'){
+  13 |         await el.click();
+  14 |         break;
+  15 |     }
+  16 |    }
+> 17 | await page.waitForURL(url =>
+     |            ^ Error: page.waitForURL: Test timeout of 30000ms exceeded.
+  18 |   url.href.includes(`/mks?k=${formattedText}`)
+  19 | );
+  20 |  console.log(await page.url());
+  21 | await expect(page.locator('body')).toContainText(
+  22 |   /results for "iphone 14 case cover"/i
+  23 | );
+  24 | })
+```

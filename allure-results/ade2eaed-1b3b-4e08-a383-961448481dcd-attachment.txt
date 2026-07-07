@@ -1,0 +1,1 @@
+locator('.s-suggestion.s-suggestion-ellipsis-direction')

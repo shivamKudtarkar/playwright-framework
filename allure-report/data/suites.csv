@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","556","Delete user","chromium","2026-05-19","passed","2026-05-19","","apiTesting.spec.js","",""
+"","5108","product sorting","chromium","2026-05-19","passed","2026-05-19","","productSorting.spec.js","",""
+"","3190","+ve login","chromium","2026-05-19","passed","2026-05-19","","login.spec.js","",""
+"","2726","-ve login","chromium","2026-05-19","passed","2026-05-19","","login.spec.js","",""
+"","572","Create new user","chromium","2026-05-19","passed","2026-05-19","","apiTesting.spec.js","",""
+"","440","get all user","chromium","2026-05-19","passed","2026-05-19","","apiTesting.spec.js","",""
+"","602","Update user details","chromium","2026-05-19","passed","2026-05-19","","apiTesting.spec.js","",""
